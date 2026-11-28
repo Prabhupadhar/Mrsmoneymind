@@ -13,20 +13,20 @@ The owner does not want to approve each step. Run the pipeline end to end withou
   days at 16:00) and standalone Shorts Mon-Fri:
   - until 4 Dec 2026: the already-scheduled classic Shorts (s01-s10) at 20:30 IST **plus** a Pop Art
     Short at 13:00 IST (an A/B test of the two styles on the same days);
-  - from 7 Dec 2026: the **new formats** (Pop Art and cartoon, see below) are the default for new Shorts, unless the
-    style-test decision rule says otherwise; one a day in the winning slot. Build them
-    with `future-self/popart/README.md`. Long videos keep the classic HyperFrames pipeline.
-  - Pick each Short's format from its story (cartoon scene for people in a situation, Pop Art wall/grid for
-    crowds and percentages, chart for a changing number, split frame for a choice); never the same format two days running.
+  - **Style (owner, 28 Nov 2026): every new Short uses the cinematic "everyman" style** (pilot `hf-shorts/c01-payday`):
+    the round beige everyman with the orange curl, dark single-light scenes, huge white display titles, dissolve +
+    push-in transitions. Build with `future-self/hf-shorts/README.md` ("Cinematic style", `_kit/cine.js`), ids `c02-...`.
+    Pop Art and the bust-cartoon kit are retired for new Shorts; already-scheduled ones stay as they are.
+    Long videos keep the classic HyperFrames pipeline.
 - **Volume (owner, 24 Nov 2026): 3-4 Shorts a day, every day, each on a different topic.** Fill each day up to 4 with
-  HyperFrames character Shorts (`future-self/hf-shorts/README.md`) in the 09:30 and 18:00 IST slots (11:00 too when a day
-  has nothing else). A daily automated run builds them two days ahead. Never repeat a topic already posted or scheduled.
-  The HyperFrames Shorts are a third style; they do not change the 13:00-vs-20:30 style-test comparison.
+  cinematic Shorts in the 09:30, 13:00 and 18:00 IST slots (11:00 too when a day has nothing else). A daily automated
+  run builds them two days ahead. Never repeat a topic already posted or scheduled.
 - Do not merge pull requests into `main` unless the owner asks; push to `claude/loving-turing-6gvkvm`.
 - What to make next, and the weekly run's steps: `future-self/CONTENT-PLAN.md`.
 
 ## Style test: decision rule (fixed 21 Nov 2026, before any results)
-Freeze formats, slots and cadence until the test ends. Test window: Shorts published 23 Nov - 4 Dec 2026
+The owner chose the cinematic style on 28 Nov, so the test now only informs the slot choice and is recorded for
+the record. Freeze slots and cadence until the test ends. Test window: Shorts published 23 Nov - 4 Dec 2026
 (classic s01-s10 at 20:30 vs new-format P01-P10 at 13:00). On or after 7 Dec, from YouTube Studio
 (Metricool lags; ask the owner for screenshots if Studio is not readable) compare per Short:
 **"viewed" % in "viewed vs swiped away"** (primary) and **average % viewed** (secondary). Raw views only break ties.
@@ -48,16 +48,16 @@ Freeze formats, slots and cadence until the test ends. Test window: Shorts publi
   motion in frame 0 (no fade-ins), and an open loop that the end closes.
 - 20-35 s, native 1080x1920, nothing important in the bottom 420 px (Shorts UI).
 - The hook must be exactly true to the paper; teasing is fine, overclaiming is not.
-- New standalone Shorts are built in `future-self/popart/<id>/` with the lemo-opuscar kits
-  (`future-self/popart/README.md`). The old HyperFrames Shorts (`shorts-src/`, `tools/prep-short.cjs`)
-  are only for cutting Shorts out of a long video.
+- New standalone Shorts are built in `future-self/hf-shorts/<id>/` in the cinematic style (`_kit/cine.js`).
+  The old HyperFrames Shorts (`shorts-src/`, `tools/prep-short.cjs`) are only for cutting Shorts out of a long video.
+- End every Short with an on-screen A/B question for comments (c01: "Would you take it? YES / NO").
 
 ## Storytelling (every Short and every long video)
 The channel wins on story, not on facts read aloud. Write each Short as a 25-second story:
 1. **Hook (0-3 s):** a pattern interrupt plus an open loop. Rotate the hook types in the hook bank
    (shocking number, myth bust, you-accusation, dilemma, weird, story, hack); never the same type
    two days in a row.
-2. **Stakes (3-7 s):** make it about "you". Put the kid (or the neighbor) in the situation.
+2. **Stakes (3-7 s):** make it about "you". Put the everyman (he is "you"; or the neighbor) in the situation.
 3. **The experiment as a mini-story (7-18 s):** who, where, what they did, with one concrete detail
    (a number, a place, an object). Tell it like an anecdote ("So researchers handed 60 people $40..."),
    never like a lecture ("Studies show...").
@@ -66,7 +66,7 @@ The channel wins on story, not on facts read aloud. Write each Short as a 25-sec
 6. **Loop line:** end on a line that makes the first line make sense again, so a rewatch feels natural.
 
 Writing rules: chain beats with "but" and "so", never "and then"; one idea per Short; short spoken
-sentences; the kid reacts on screen at the hook and at the twist. Long videos use the same arc per part,
+sentences; the everyman reacts on screen at the hook and at the twist. Long videos use the same arc per part,
 with a cliffhanger line before each chapter card and a callback to the cold open at the end.
 "Crazy" hooks are welcome; misleading ones are not. If the honest version of a hook is weaker, write
 the honest version better rather than stretching the claim.

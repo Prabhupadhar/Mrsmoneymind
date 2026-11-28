@@ -3,7 +3,7 @@
 set -e
 K=$(cd "$(dirname "$0")" && pwd); D=$K/../$1; D=$(cd "$D" && pwd)
 export PATH="/opt/ffmpeg7:$PATH"
-cp "$K/kit.js" "$K/base.css" "$D/"; mkdir -p "$D/assets"; cp "$K"/assets/* "$D/assets/"
+cp "$K/kit.js" "$K/cine.js" "$K/base.css" "$D/"; mkdir -p "$D/assets"; cp "$K"/assets/* "$D/assets/"
 python3 "$K/prep.py" "$D"
 cd "$D"
 npx --yes hyperframes@0.9.33 lint . 2>&1 | tail -1

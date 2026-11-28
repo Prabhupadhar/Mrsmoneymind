@@ -22,6 +22,20 @@ Every Short opens with its hook: voice line 1 is the hook (8 words or fewer, sur
 same words are on screen and fully readable in frame 0: `K.hook(tl, "#t1", "the <b>busiest</b> traders earned the <b>least.</b>", V[1] - 0.2)`.
 Check `snapshot --at 0,0.15`: the whole hook must read at 0.0 s.
 
+## Cinematic style (owner's default for ALL new Shorts from 28 Nov 2026; pilot `c01-payday`)
+Inspired by the Day One Films look, with our own character: one faceless everyman ("you"): round beige head, ONE orange
+curl (brand), big tired eyes with bags; dark scenes with one coloured light (rim light + glow), black vignette;
+huge white "Lucky" titles with a thick black outline (`.t` class, keyword in `<b>` = yellow); smooth motion only.
+- Start from `c01-payday/index.html` (copy its `<style>` block and scene skeleton). Load `cine.js` after `kit.js`.
+- `actor(id, x, y, s, base, {expA:{...}, expB:{...}}, "expA")` then `ex(id,"expA","expB",t)` to change expression,
+  `blink`, `breathe` (idle in every scene), `react` (hook and twist). Options of `who()` are listed at the top of `cine.js`.
+- Scenes: `<g id="sN" class="scene"><g id="cN"></g></g>`; change scenes ONLY with `xf("#sA","#sB",t,life)`
+  (dissolve + continuous push-in). No whip pans, no hard cuts.
+- One light colour per scene that matches the emotion (red = loss/alarm, blue = night/worry, magenta neon = temptation,
+  amber = thinking/story, green = the win/twist). Count numbers up with `K.counter`.
+- Last beat: the loop line + an A/B comment question pill ("Would you ...? YES / NO").
+- Inline SVG only, no images; keep text out of the bottom 420 px.
+
 ## Kit (`_kit/kit.js`, global `K`)
 - `K.person(id, look, {x,y,s,flip})` bust characters: `kid`, `neighbor`, `boss`, `friend`.
 - `K.face(tl, id, {m, e, br, look, blush, sweat}, t)` mouths `flat|smile|o|frown`, eyes `n|h(hearts)|d($)|s(swirl)`.
