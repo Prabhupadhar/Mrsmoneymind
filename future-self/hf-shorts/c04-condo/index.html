@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 96px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="33" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+      <g id="sign"><rect x="-8" y="0" width="16" height="260" fill="#5a3a24"/><rect x="-170" y="-110" width="340" height="150" rx="10" fill="#f4efe4" stroke="#1a120c" stroke-width="7"/>
+        <text y="-18" text-anchor="middle" class="ar" font-size="58" fill="#c2273a">FOR SALE</text></g>
+      <g id="hs"><path d="M-24,0 L0,-22 L24,0 L24,30 L-24,30Z"/></g>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s5" class="scene"><g id="c5"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s7" class="scene"><g id="c7"></g></g>
+    <g id="s9" class="scene"><g id="c9"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t5" class="cap t clip" data-start="0" data-duration="33"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+var rain = ""; for (var r = 0; r < 40; r++) rain += '<line x1="' + ((r * 137) % 1080) + '" y1="' + ((r * 293) % 1920) + '" x2="' + ((r * 137) % 1080 - 18) + '" y2="' + ((r * 293) % 1920 + 70) + '" stroke="#9fc4ff" stroke-width="3" opacity=".25"/>';
+// market line: up to a peak, then down 40%
+var mk = "M120,1140 L300,980 L420,860 L520,820 L640,940 L760,1040 L900,1080";
+
+// ---------- S1 HOOK: market falls 40%, the FOR SALE sign's price still goes up ----------
+K.add("#c1", bg("b1", "#16305a", "#04050b", ".5", ".6") + '<g id="rain1">' + rain + '</g>' +
+  '<path d="' + mk + '" fill="none" stroke="#ff5a6a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>' +
+  '<text x="900" y="1150" text-anchor="end" class="lk" font-size="90" fill="#ff5a6a" stroke-width="10">-40%</text>' +
+  actor("a1", 420, 1170, 1.0, { light: [1, -0.2], rim: "#8fc4ff" }, { stub: { lid: 0.25, brow: 0.55, mouth: "flat", look: [22, 0] } }, "stub") +
+  '<g transform="translate(820,1180)"><g id="sg1"><use href="#sign"/><g id="up"><path d="M0,-260 L0,-150 M-40,-210 L0,-262 L40,-210" fill="none" stroke="#7dff9a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>');
+K.show(tl, "#s1", 0);
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "prices fell <b>40%.</b> sellers still asked <b>more.</b>", V[1] - 0.25);
+tl.fromTo("#rain1", { y: -60 }, { y: 60, duration: V[1], ease: "none" }, 0);
+tl.fromTo("#sg1", { y: 300, rotation: 6 }, { y: 0, rotation: 0, duration: 0.6, ease: "back.out(1.8)" }, 0);
+tl.fromTo("#up", { y: 20 }, { y: -30, duration: 0.35, repeat: 3, yoyo: true, ease: "sine.inOut" }, 0.4);
+breathe("a1", 0, V[1]);
+
+// ---------- S2: you bought at the top ----------
+K.add("#c2", bg("b2", "#22304a", "#040507", ".5", ".5") +
+  '<line x1="120" y1="1160" x2="960" y2="1160" stroke="#c9d0e0" stroke-width="4" opacity=".5"/>' +
+  '<path id="ln" d="' + mk + '" fill="none" stroke="#ff5a6a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1200" stroke-dashoffset="1200"/>' +
+  '<g transform="translate(520,820)"><g id="dot" opacity="0"><circle r="22" fill="#ffd23b" stroke="#1a120c" stroke-width="5"/><text y="-44" text-anchor="middle" class="ar" font-size="40" fill="#ffd23b">YOU BOUGHT</text></g></g>' +
+  actor("a2", 540, 1440, 0.75, { light: [0, -1], rim: "#8fc4ff" }, { look: { lid: 0.3, brow: -0.4, mouth: "frown", look: [0, -26], sweat: 1 } }, "look"));
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+tl.to("#ln", { strokeDashoffset: 560, duration: 0.8, ease: "power2.out" }, V[1] + 0.1);
+K.pop(tl, "#dot", V[1] + 0.8, 0.4);
+tl.to("#ln", { strokeDashoffset: 0, duration: 1.0, ease: "power2.in" }, V[1] + 1.4);
+react("a2", V[1] + 2.3); breathe("a2", V[1], V[2]);
+
+// ---------- S3: 5,785 listings, Boston 1990-97; 55% faced a loss ----------
+var hs = ""; for (var i = 0; i < 100; i++) hs += '<g transform="translate(' + (180 + (i % 10) * 80) + ',' + (560 + Math.floor(i / 10) * 66) + ')"><g class="hx" fill="#3a3a44"><use href="#hs"/></g></g>';
+K.add("#c3", bg("b3", "#2a2440", "#050407", ".5", ".45") + hs +
+  '<text id="nl" x="540" y="1300" text-anchor="middle" class="ar" font-size="48" fill="#ffd27a" opacity="0">5,785 LISTINGS · BOSTON · 1990-97</text>' +
+  '<text id="p55" x="540" y="1420" text-anchor="middle" class="lk" font-size="96" fill="#ff5a6a" stroke-width="10" opacity="0">55% FACED A LOSS</text>');
+xf("#s2", "#s3", V[2] - 0.3, V[4] - V[2] + 0.6);
+tl.to(".hx", { fill: "#ffd27a", duration: 0.05, stagger: 1.6 / 100 }, V[2] + 0.4);
+K.pop(tl, "#nl", V[2] + 1.6, 0.6);
+var hx = Array.prototype.slice.call(document.querySelectorAll(".hx")).slice(0, 55);
+tl.to(hx, { fill: "#ff5a6a", duration: 0.05, stagger: 1.0 / 55 }, V[3] + 0.3);
+K.pop(tl, "#p55", V[3] + 1.2, 0.6);
+
+// ---------- S5: priced above the market by 25-35% of the loss ----------
+K.add("#c5", bg("b5", "#3a2410", "#060403", ".5", ".5") +
+  '<line x1="140" y1="1250" x2="940" y2="1250" stroke="#e6dccb" stroke-width="6"/>' +
+  '<line x1="140" y1="600" x2="940" y2="600" stroke="#ffd23b" stroke-width="6" stroke-dasharray="20 16"/><text x="150" y="580" class="ar" font-size="40" fill="#ffd23b">what they paid</text>' +
+  '<rect id="mkt" x="210" y="900" width="260" height="350" fill="#7a8aa8" stroke="#1a120c" stroke-width="6"/>' +
+  '<rect id="ask" x="610" y="810" width="260" height="440" fill="#ff8a3a" stroke="#1a120c" stroke-width="6"/>' +
+  '<g class="ar" font-size="38" fill="#e6dccb" text-anchor="middle"><text x="340" y="1310">market price</text><text x="740" y="1310">their asking</text></g>' +
+  '<g id="gap" opacity="0"><path d="M900,600 L920,600 L920,900 L900,900" fill="none" stroke="#ff5a6a" stroke-width="6"/><text x="960" y="750" class="ar" font-size="34" fill="#ff5a6a" transform="rotate(90 960 750)" text-anchor="middle">LOSS</text></g>' +
+  '<text id="q" x="560" y="740" text-anchor="middle" class="lk" font-size="48" fill="#ff8a3a" stroke-width="8" opacity="0">+25-35% of the loss</text>');
+xf("#s3", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
+tl.set(["#mkt", "#ask"], { scaleY: 0, svgOrigin: "0 1250" }, 0);
+tl.to("#mkt", { scaleY: 1, svgOrigin: "0 1250", duration: 0.6, ease: "expo.out" }, V[4] + 0.2);
+K.pop(tl, "#gap", V[4] + 0.8, 0.5);
+tl.to("#ask", { scaleY: 1, svgOrigin: "0 1250", duration: 0.8, ease: "expo.out" }, V[4] + 1.6);
+K.pop(tl, "#q", V[4] + 2.4, 0.5);
+
+// ---------- S6: owners who live there: about twice as much as investors ----------
+K.add("#c6", bg("b6", "#1e2a3a", "#040507", ".5", ".5") +
+  actor("a6a", 320, 900, 0.8, { light: [1, -0.4], rim: "#ffd27a" }, { own: { lid: 0.2, brow: 0.5, mouth: "flat", look: [20, 0] } }, "own") +
+  actor("a6b", 760, 900, 0.8, { light: [-1, -0.4], rim: "#8fc4ff" }, { inv: { lid: 0.25, brow: 0.2, mouth: "flat", look: [-20, 0] } }, "inv") +
+  '<path d="M720,1010 L760,1060 L800,1010 L760,1130Z" fill="#2f4a8a" stroke="#1a120c" stroke-width="5"/>' +
+  '<g class="ar" font-size="42" fill="#e6eaf5" text-anchor="middle"><text x="320" y="1250">owner who lives there</text><text x="760" y="1250">investor</text></g>' +
+  '<text id="x2" x="320" y="640" text-anchor="middle" class="lk" font-size="140" fill="#ffd23b" stroke-width="12" opacity="0">×2</text>' +
+  '<text id="x1" x="760" y="640" text-anchor="middle" class="lk" font-size="110" fill="#8fc4ff" stroke-width="10" opacity="0">×1</text>');
+xf("#s5", "#s6", V[5] - 0.3, V[6] - V[5] + 0.6);
+K.pop(tl, "#x1", V[5] + 1.2, 0.5); K.pop(tl, "#x2", V[5] + 1.7, 0.4);
+react("a6a", V[5] + 1.75); breathe("a6a", V[5], V[6]); breathe("a6b", V[5], V[6]);
+
+// ---------- S7 TWIST: still for sale; calendar pages fly; buyers don't care what you paid ----------
+var pages = ""; for (var p = 0; p < 6; p++) pages += '<g transform="translate(' + (260 + p * 110) + ',620)"><g class="pg" opacity="0"><rect x="-50" y="-60" width="100" height="120" rx="8" fill="#e9e2d2" stroke="#1a120c" stroke-width="5"/><rect x="-50" y="-60" width="100" height="30" rx="8" fill="#c2273a"/></g></g>';
+K.add("#c7", bg("b7", "#16305a", "#04050b", ".5", ".55") + '<g id="rain7">' + rain + '</g>' + pages +
+  '<g transform="translate(820,1150)"><use href="#sign"/></g>' +
+  actor("a7", 420, 1130, 1.0, { light: [1, -0.2], rim: "#8fc4ff" }, { wide: { lid: 0.0, brow: -0.6, mouth: "o", pupil: 8, sweat: 1, look: [24, -10] }, sigh: { lid: 0.4, brow: -0.5, mouth: "frown", look: [24, 10] } }, "wide") +
+  '<g transform="translate(820,1080)"><g id="paid" opacity="0"><rect x="-150" y="-200" width="300" height="90" rx="10" fill="#ffd23b" stroke="#1a120c" stroke-width="6"/><text y="-138" text-anchor="middle" class="ar" font-size="40" fill="#1a120c">WHAT I PAID</text><path d="M-160,-210 L160,-100" stroke="#d61f36" stroke-width="12" stroke-linecap="round"/></g></g>');
+xf("#s6", "#s7", V[6] - 0.4, V[8] - V[6] + 0.6);
+txt("#t2", "still <b>unsold.</b>", V[6] + 0.1, V[7] - 0.2);
+tl.fromTo(".pg", { opacity: 0, y: 200, rotation: 0 }, { opacity: 1, y: 0, rotation: 12, duration: 0.3, stagger: 0.15, ease: "power2.out", immediateRender: false }, V[6] + 0.1);
+tl.fromTo("#rain7", { y: -60 }, { y: 60, duration: V[8] - V[6], ease: "none", immediateRender: false }, V[6] - 0.4);
+react("a7", V[6] + 0.15); breathe("a7", V[6], V[8]);
+tl.to(".pg", { opacity: 0, duration: 0.3 }, V[7] - 0.1);
+K.pop(tl, "#paid", V[7] + 0.4, 0.5);
+ex("a7", "wide", "sigh", V[7] + 0.4);
+txt("#t3", "buyers <b>don't care.</b>", V[7] + 1.4, V[8] - 0.25);
+
+// ---------- S9: payoff + loop: today's price ----------
+K.add("#c9", bg("b9", "#5a3a0c", "#060403", ".5", ".6") +
+  actor("a9", 400, 1100, 1.05, { light: [1, 0.2], rim: "#ffd27a" }, { firm: { lid: 0.2, brow: 0.4, mouth: "flat", look: [22, 0] }, sure: { lid: 0.15, brow: 0.1, mouth: "smile", look: [22, 0] } }, "firm") +
+  '<g transform="translate(820,1130)"><use href="#sign"/><g id="today" opacity="0"><rect x="-190" y="-260" width="380" height="100" rx="10" fill="#7dff9a" stroke="#1a120c" stroke-width="6"/><text y="-195" text-anchor="middle" class="ar" font-size="36" fill="#0d3a1e">TODAY\'S VALUE</text></g></g>' +
+  '<g id="cta" opacity="0"><rect x="130" y="470" width="820" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="550" text-anchor="middle" class="ar" font-size="44" fill="#fff">Would you sell at a loss? <tspan fill="#7dff9a">YES</tspan> / <tspan fill="#ff5a6a">NO</tspan></text></g>');
+xf("#s7", "#s9", V[8] - 0.3, D - V[8] + 0.6);
+K.pop(tl, "#today", V[8] + 1.0, 0.5);
+ex("a9", "firm", "sure", V[8] + 1.1); react("a9", V[8] + 1.2);
+txt("#t4", "it never asks <b>what you paid.</b>", V[9] + 0.6);
+K.pop(tl, "#cta", V[9] + 1.6, 0.6);
+breathe("a9", V[8], D); blink("a9", V[9] + 0.3);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

@@ -281,3 +281,21 @@ Read in full: July 2010 working-paper version (J-PAL copy; published J. Finance 
   joint test of all info treatments p = 0.053 with store-clustered errors. Savings planner: no effect.
 - Caveats: one lender only (but same effect in stores with no nearby competitor); one-time exposure; 21% consent rate.
 - "Broke by the 20th", the calendar and the low-balance phone are a fictional set-up, not paper data.
+
+## c02-minimum: Stewart (2009), "The Cost of Anchoring on Credit Card Minimum Payments", Psychological Science 20: 39-41
+Read in full (Warwick repository author copy).
+- Experiment (hypothetical): 413 participants (97 campus, 215 web, 101 market-research panel), UK; mock statement,
+  balance £435.76; half saw a minimum payment of £5.42, half did not.
+- Full repayment unchanged: 54.8% without vs 55.1% with ("about 55% either way").
+- Partial repayments: mean £99 (23% of balance) with the minimum vs £175 (40%) without: removing it raised repayments 70%;
+  showing it = 43% less (99/175). The hook "43% less" refers to part-payers' mean repayment; the voice says so.
+- Paper notes round £200 repayments are common, so "I'll pay £200" on screen is a fitting illustration, not a result.
+- Survey part (248 UK cardholders) shows a correlation only; not used.
+
+## c04-condo: Genesove & Mayer, "Loss Aversion and Seller Behavior: Evidence from the Housing Market" (NBER w8143, 2001; QJE 2001)
+Read in full (NBER working paper, OCR of the scanned PDF).
+- Downtown Boston condos, weekly listings 1990-1997 (LINK service); 5,785 listings (Table I). Nominal prices fell more than
+  40% after 1989 ("prices fell 40%"). 55% of listed units had an expected price below the owner's purchase price.
+- Sellers facing a nominal loss set asking prices higher by 25-35% of the gap between expected price and purchase price;
+  sale prices 3-18% of the gap; a 10% prospective loss cut the weekly sale hazard 3-6% ("sat unsold, longer").
+- Owner-occupants' list-price effect about twice investors' (0.50 vs 0.24).

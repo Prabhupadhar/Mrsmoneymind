@@ -1,0 +1,62 @@
+[
+ {
+  "text": "Prices fell forty percent. Sellers still asked more.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 2.211
+ },
+ {
+  "text": "You bought at the top. Now the market says it's worth less.",
+  "mood": "curious",
+  "start": 2.511,
+  "end": 5.106
+ },
+ {
+  "text": "Economists tracked over five thousand seven hundred condo listings in downtown Boston, through the nineties slump.",
+  "mood": "neutral",
+  "start": 5.406,
+  "end": 10.803
+ },
+ {
+  "text": "More than half the sellers faced a loss on paper.",
+  "mood": "neutral",
+  "start": 11.153,
+  "end": 13.39
+ },
+ {
+  "text": "So they priced above the market, adding about a quarter to a third of their loss.",
+  "mood": "curious",
+  "start": 13.74,
+  "end": 17.286
+ },
+ {
+  "text": "Owners living there did it about twice as much as investors.",
+  "mood": "neutral",
+  "start": 17.586,
+  "end": 20.548
+ },
+ {
+  "text": "And their homes sat unsold, longer.",
+  "mood": "shocked",
+  "start": 21.048,
+  "end": 22.556
+ },
+ {
+  "text": "The price they once paid meant nothing to buyers. Only to them.",
+  "mood": "curious",
+  "start": 22.906,
+  "end": 25.917
+ },
+ {
+  "text": "So ask what it's worth today, not what you paid.",
+  "mood": "warm",
+  "start": 26.267,
+  "end": 28.57
+ },
+ {
+  "text": "Because the market never asks what you paid.",
+  "mood": "warm",
+  "start": 28.92,
+  "end": 31.1
+ }
+]
