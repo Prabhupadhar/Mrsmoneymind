@@ -17,6 +17,9 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 1 | Mon 7 Dec | $45 in fees. Then $270. | ready |
 | 2 | Tue 8 Dec | Show the minimum. They repay 43% LESS. | ready |
 | 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
+| 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
+| 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | rendering |
+| 21 | Sun 27 Dec | You sell your winners. You keep your losers. | rendering |
 
 ---
 
@@ -52,3 +55,36 @@ Source: Genesove & Mayer, Loss Aversion and Seller Behavior: Evidence from the H
 
 #money #psychology #shorts
 **Tags:** loss aversion, housing market, selling a house, money psychology, behavioral economics
+
+## 9. Tue 15 Dec, 13:00: c09-match
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c09-match/c09-match.mp4
+**Title:** Triple the match. SAME money. #money
+**Description:**
+A charity mailed 50,083 past donors. A third got the usual letter; the rest were told a fellow member would match their gift 1:1, 2:1 or 3:1. The match worked: 22% more people gave and the charity raised 19% more per letter. But the bigger ratios added nothing: about 94 cents per letter at 1:1, and about 94 cents at 3:1. Does a match make you give? YES or NO?
+
+Source: Karlan & List, Does Price Matter in Charitable Giving? Evidence from a Large-Scale Natural Field Experiment (American Economic Review, 2007).
+
+#money #psychology #shorts
+**Tags:** charity, donations, matching gifts, money psychology, behavioral economics
+
+## 17. Wed 23 Dec, 13:00: c17-raise
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c17-raise/c17-raise.mp4
+**Title:** A surprise raise. It worked for 90 minutes. #money
+**Description:**
+Students were hired for a one-day, six-hour library data-entry job at a promised $12 an hour. On arrival, some were told: you'll get $20. In the first 90 minutes they entered about 25% more books; after that, no difference. Door-to-door fundraisers paid double raised 70% more before lunch, then about the same as everyone else. Small samples (19 and 23 workers), so hold it loosely. Would a raise make you work harder? YES or NO?
+
+Source: Gneezy & List, Putting Behavioral Economics to Work: Testing for Gift Exchange in Labor Markets Using Field Experiments (Econometrica, 2006).
+
+#money #psychology #shorts
+**Tags:** salary raise, motivation, work, money psychology, behavioral economics
+
+## 21. Sun 27 Dec, 13:00: c21-winners
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c21-winners/c21-winners.mp4
+**Title:** You sell your winners. You keep your losers. #investing
+**Description:**
+An economist went through 10,000 accounts at a US discount broker (1987-1993). On days people sold, a stock that was up was about 50% more likely to be sold than one that was down. And the winners they sold beat the losers they kept by 3.4 percentage points over the next year. Ask: would I buy it today? Holding a loser right now? YES or NO?
+
+Source: Terrance Odean, Are Investors Reluctant to Realize Their Losses? (Journal of Finance, 1998). Not financial advice.
+
+#investing #money #psychology
+**Tags:** investing psychology, disposition effect, stocks, money psychology, behavioral finance

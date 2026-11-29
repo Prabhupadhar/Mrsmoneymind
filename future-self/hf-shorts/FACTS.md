@@ -318,3 +318,11 @@ Read in full (NBER working paper).
 - Fundraising: door-to-door, $10/hour promised, Gift group got $20; 23 solicitors (10 vs 13). Before lunch $11.00 vs
   $6.40 per hour (70% more); after lunch $7.03 vs $6.63.
 - Authors: small samples; with the same budget, paying the market wage would have produced more.
+
+## c21-winners: Odean, "Are Investors Reluctant to Realize Their Losses?" (Journal of Finance 53(5), 1998)
+Read in full (author copy).
+- 10,000 randomly selected accounts at a large US discount broker, trades Jan 1987 - Dec 1993 (162,948 trade records).
+- On days a sale happened: proportion of gains realized 0.148 vs losses realized 0.098; the paper: a stock that is up in
+  value is "more than 50 percent more likely to be sold" than one that is down ("about fifty percent more likely").
+- Winners sold went on to beat the losers kept: average excess return over the following year 3.4 percentage points higher.
+- Bars on screen are PGR 0.148 vs PLR 0.098 (labelled up / down, no raw numbers).
