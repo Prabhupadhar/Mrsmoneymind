@@ -21,6 +21,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
 | 22 | Mon 28 Dec | 61% paid more. For NOTHING. | ready |
+| 24 | Wed 30 Dec | 131 countries. Richer ones were MORE satisfied. | ready |
 
 ---
 
@@ -100,3 +101,14 @@ Source: Bhargava, Loewenstein & Sydnor, Choose to Lose: Health Plan Choices from
 
 #money #psychology #shorts
 **Tags:** health insurance, deductible, money mistakes, money psychology, behavioral economics
+
+## 24. Wed 30 Dec, 13:00: c24-easterlin
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c24-easterlin/c24-easterlin.mp4
+**Title:** 131 countries. Richer ones were MORE satisfied. #money
+**Description:**
+The famous "money stops making you happier" idea grew from early comparisons of just a handful of countries. When economists re-checked it with a 2006 Gallup poll covering 131 countries, average life ratings rose with national income (correlation above 0.8), with no cut-off even among the richest countries, and richer people within each country rated their lives higher too. Money isn't everything, but it isn't nothing. Would more money make you happier? YES or NO?
+
+Source: Stevenson & Wolfers, Economic Growth and Subjective Well-Being: Reassessing the Easterlin Paradox (Brookings Papers on Economic Activity, 2008).
+
+#money #happiness #psychology
+**Tags:** money and happiness, easterlin paradox, life satisfaction, money psychology, economics

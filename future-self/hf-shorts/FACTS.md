@@ -335,3 +335,13 @@ Read: introduction, design and main results in full; the later online-experiment
   35 of the 36 low-deductible plans were financially dominated.
 - 61% chose a transparently dominated plan before tax considerations (55% after adjusting for premium tax deductibility).
 - Average employee in a dominated plan could have saved $373 a year (42% of the average employee-paid premium).
+
+## c24-easterlin: Stevenson & Wolfers, "Economic Growth and Subjective Well-Being: Reassessing the Easterlin Paradox" (NBER w14282, 2008; Brookings Papers 2008)
+Read: abstract, introduction, cross-country sections (early surveys, Easterlin 1974, WVS, Pew, Gallup), satiation section.
+- Easterlin (1974) and other early cross-country comparisons used only four to nine countries (one set of 14).
+- 2006 Gallup World Poll: 132 countries; across the 131 with usable GDP data, correlation of average life evaluation
+  (ladder question) with log GDP per capita exceeds 0.8.
+- No satiation point: the gradient is, if anything, stronger above $15,000 GDP per head ("no cut-off").
+- Within-country gradient similar to between-country ("inside each country, richer people were more satisfied too").
+- The scatter on screen is illustrative (131 dots, rising cloud), not the paper's data points; the voice/labels say
+  "life rating / richer country" only.
