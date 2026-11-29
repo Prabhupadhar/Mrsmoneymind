@@ -529,3 +529,16 @@ the fixed-hours earnings calculation.
 - Driving the same number of hours every day (their own average) would have raised earnings by 5.0% on average.
 - Later research (e.g. Farber 2005, 2015) disputes how widespread income targeting is; the wording stays at
   "seemed". Bar heights are illustrative.
+
+## c23-lockbox (replaces the planned Halpern 2015 deposit-contract topic: NEJM full text not obtainable)
+Ashraf, Karlan & Yin, "Tying Odysseus to the Mast: Evidence from a Commitment Savings Product in the Philippines"
+(working paper, Sept 2004; QJE 2006). Read: abstract, introduction, product design (section 2), experimental design.
+- Green Bank of Caraga, Mindanao. Baseline survey of 1,777 clients; the SEED commitment account offered to a random
+  710 ("seven hundred clients"); 202 (28.4%) opened it ("more than one in four said yes").
+- Same 4% interest as a normal savings account ("no extra interest"). Clients could not withdraw until a goal date or
+  goal amount they chose (emergency exceptions only) ("no withdrawals until you hit your goal").
+- Optional locked "ganansiya" box for a small fee; only the bank had the key (167 of 202 took one).
+- After twelve months, average bank savings of the group offered the account rose 80% relative to the control group
+  (abstract; the text's estimate is 82.5%); for those who opened it, 337% ("that group had eighty percent more").
+- "They knew future them would be tempted": the paper links take-up (among women) to hyperbolic time preferences,
+  i.e. a demand for commitment; the line paraphrases that motive. Bar heights illustrative.

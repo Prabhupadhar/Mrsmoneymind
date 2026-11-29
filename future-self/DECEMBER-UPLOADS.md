@@ -36,6 +36,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 20 | Sat 26 Dec | Best day to earn? They quit early. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
 | 22 | Mon 28 Dec | 61% paid more. For NOTHING. | ready |
+| 23 | Tue 29 Dec | A money box they couldn't open. | ready |
 | 24 | Wed 30 Dec | 131 countries. Richer ones were MORE satisfied. | ready |
 
 ---
@@ -292,3 +293,14 @@ Source: Camerer, Babcock, Loewenstein & Thaler, Labor Supply of New York City Ca
 
 #money #work #psychology
 **Tags:** income target, gig work, taxi drivers, money psychology, behavioral economics
+
+## 23. Tue 29 Dec, 13:00: c23-lockbox
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c23-lockbox/c23-lockbox.mp4
+**Title:** A money box they couldn't open. #money
+**Description:**
+A bank in the Philippines offered 710 clients a new savings account: no extra interest, and no withdrawals until they hit a goal date or amount they chose. Many also took a locked cash box that only the bank could open. More than 1 in 4 said yes. A year later, the group offered the account had about 80% more savings at the bank. They knew future them would be tempted, so they took the choice away. Would you lock your savings away? YES or NO?
+
+Source: Ashraf, Karlan & Yin, Tying Odysseus to the Mast: Evidence from a Commitment Savings Product in the Philippines (Quarterly Journal of Economics, 2006).
+
+#money #saving #psychology
+**Tags:** commitment savings, saving money, self control, money psychology, behavioral economics

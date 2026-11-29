@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Best day to earn? Cab drivers quit early.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.8
+ },
+ {
+  "text": "You'd work longer when the money's flowing, right?",
+  "mood": "curious",
+  "start": 2.1,
+  "end": 4.028
+ },
+ {
+  "text": "Economists studied thousands of New York cab drivers' trip sheets.",
+  "mood": "neutral",
+  "start": 4.328,
+  "end": 7.573
+ },
+ {
+  "text": "Drivers rent the cab for a twelve-hour shift and choose when to quit.",
+  "mood": "neutral",
+  "start": 7.873,
+  "end": 10.904
+ },
+ {
+  "text": "On rainy, busy days, every hour pays more.",
+  "mood": "curious",
+  "start": 11.254,
+  "end": 13.628
+ },
+ {
+  "text": "But on those days, they drove fewer hours. Pay up, hours down.",
+  "mood": "shocked",
+  "start": 14.128,
+  "end": 17.299
+ },
+ {
+  "text": "Many seemed to aim for a daily target, then go home.",
+  "mood": "curious",
+  "start": 17.649,
+  "end": 20.167
+ },
+ {
+  "text": "Driving the same hours every day would have earned them about five percent more.",
+  "mood": "warm",
+  "start": 20.517,
+  "end": 24.53
+ },
+ {
+  "text": "That's why on the best days, they quit early.",
+  "mood": "warm",
+  "start": 24.88,
+  "end": 26.939
+ }
+]
