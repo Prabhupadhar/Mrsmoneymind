@@ -19,7 +19,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
-| 21 | Sun 27 Dec | You sell your winners. You keep your losers. | rendering |
+| 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
 | 22 | Mon 28 Dec | 61% paid more. For NOTHING. | rendering |
 
 ---
