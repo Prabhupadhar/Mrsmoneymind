@@ -20,6 +20,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
 | 5 | Fri 11 Dec | 80% chose the smaller prize. Then FLIPPED. | ready |
 | 6 | Sat 12 Dec | Paid more? They didn't USE it more. | ready |
+| 7 | Sun 13 Dec | One warm week. Convertible sales JUMPED. | rendering |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
 | 14 | Sun 20 Dec | 60 cents scared off 60% of them. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
@@ -160,3 +161,14 @@ Source: Cohen & Dupas, Free Distribution or Cost-Sharing? Evidence from a Random
 
 #money #psychology #shorts
 **Tags:** free, pricing, zero price effect, money psychology, behavioral economics
+
+## 7. Sun 13 Dec, 13:00: c07-weather
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c07-weather/c07-weather.mp4
+**Title:** One warm week. Convertible sales JUMPED. #money
+**Description:**
+Economists looked at more than 40 million US car sales. In a week 20 degrees (F) warmer than normal, convertibles' share of sales rose about 8.5%. After a snowstorm of about 10 inches, four-wheel drives' share rose about 6% for the next 2-3 weeks. And cars bought on unusual-weather days were more likely to be traded in quickly. We assume tomorrow will feel like today. Ever bought something because of the weather? YES or NO?
+
+Source: Busse, Pope, Pope & Silva-Risso, The Psychological Effect of Weather on Car Purchases (Quarterly Journal of Economics, 2015; NBER WP 18212).
+
+#money #psychology #cars
+**Tags:** projection bias, car buying, weather, money psychology, behavioral economics

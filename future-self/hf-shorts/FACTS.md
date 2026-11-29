@@ -382,3 +382,12 @@ Read: abstract and introduction in full (design, findings, caveats); later secti
 - Usage: no evidence that women who got free nets used them less; usage measured on home visits a few months later
   (smaller sample, less precise; authors flag this). Free recipients no more likely to resell.
 - Bars on screen are illustrative (takers 100 vs 40 for -60%; equal usage bars, no numbers).
+
+## c07-weather (replaces the planned denomination-effect topic: Raghubir & Srivastava 2009 not openly available)
+Busse, Pope, Pope & Silva-Risso, "Projection Bias in the Car and Housing Markets" (NBER w18212, 2012; QJE 2015).
+Read: abstract and introduction in full (all car-market numbers used); housing and robustness sections skimmed.
+- More than 40 million new and used vehicle transactions at US dealerships.
+- A week 20 degrees (F) warmer than normal: +0.22 percentage points in the share of vehicles sold that are convertibles,
+  on a 2.6% base = +8.5% ("convertibles' share of sales rose about eight and a half percent").
+- A snowstorm of about 10 inches: 4-wheel-drive share +2 points over the next 2-3 weeks, about 6% over a 33.5% base.
+- Vehicles bought on days with abnormal weather were more likely to be traded in quickly (evidence of projection bias).
