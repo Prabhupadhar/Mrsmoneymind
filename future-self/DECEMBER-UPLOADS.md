@@ -31,6 +31,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 15 | Mon 21 Dec | Undercover clients met real advisers. | ready |
 | 16 | Tue 22 Dec | Add a match: 3% to 14%. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
+| 18 | Thu 24 Dec | Your friend invested. You want in. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
 | 22 | Mon 28 Dec | 61% paid more. For NOTHING. | ready |
 | 24 | Wed 30 Dec | 131 countries. Richer ones were MORE satisfied. | ready |
@@ -256,3 +257,14 @@ Source: Mullainathan, Noeth & Schoar, The Market for Financial Advice: An Audit 
 
 #investing #money #psychology
 **Tags:** financial advisers, index funds, investing fees, money psychology, behavioral finance
+
+## 18. Thu 24 Dec, 13:00: c18-friend
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c18-friend/c18-friend.mp4
+**Title:** Your friend invested. You want in. #investing
+**Description:**
+A brokerage in Brazil offered a new investment to 150 pairs of friends and relatives (minimum: about half a month's income). People who heard nothing about their friend: 42% bought. Told their friend wanted it but lost a lottery and couldn't buy: 71%. Told their friend actually got it: 93%. We copy what friends choose, and we want what they own. Before you copy a friend's investment, ask: would I buy this alone? Ever invested because a friend did? YES or NO? Send this to the friend who got you into crypto.
+
+Source: Bursztyn, Ederer, Ferman & Yuchtman, Understanding Mechanisms Underlying Peer Effects: Evidence from a Field Experiment on Financial Decisions (Econometrica, 2014). Not financial advice.
+
+#investing #money #psychology
+**Tags:** peer pressure, investing, FOMO, money psychology, behavioral finance

@@ -484,3 +484,16 @@ introduction, design, results section 4.2.
   "usually toward actively managed funds, with higher fees" summarizes the authors' finding of a bias toward active
   management. Advisers in the study are mostly paid on the fees they generate ("ask how the adviser gets paid").
 - US retail market, 2008; small cells (49 index visits). Hat and sunglasses are a visual device.
+
+## c18-friend (replaces the planned jam-study topic; swapped for a paper with open full text)
+Bursztyn, Ederer, Ferman & Yuchtman, "Understanding Peer Effects in Financial Decisions: Evidence from a Field
+Experiment" (NBER w18241, 2012; Econometrica 2014). Read: abstract, introduction, design section (sample).
+- A large brokerage in Brazil offered a new financial asset, designed for the study, to 150 pairs of clients who were
+  friends or family (300 clients), January-April 2012. Minimum investment R$2,000 (over US$1,000, about 50% of the
+  median investor's monthly income).
+- Among investor 2s whose peer chose to buy: no information, 42% bought; told the peer wanted it but lost the lottery
+  that decided who could buy, 71%; told the peer wanted it and got it, 93%.
+- Interpretation from the paper: both social learning (inferring quality from a friend's choice) and social utility
+  (a friend's possession) matter ("we copy what friends choose, and we want what they own").
+- Small sample (cells of roughly 50); the authors call the possession effect a lower bound because 93% is near 100%.
+- The beanie friend and the "INVESTED" certificate are illustrative.
