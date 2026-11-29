@@ -326,3 +326,12 @@ Read in full (author copy).
   value is "more than 50 percent more likely to be sold" than one that is down ("about fifty percent more likely").
 - Winners sold went on to beat the losers kept: average excess return over the following year 3.4 percentage points higher.
 - Bars on screen are PGR 0.148 vs PLR 0.098 (labelled up / down, no raw numbers).
+
+## c22-plans: Bhargava, Loewenstein & Sydnor, "Choose to Lose: Health Plan Choices from a Menu with Dominated Option" (NBER w21160, 2015; QJE 2017)
+Read: introduction, design and main results in full; the later online-experiment sections skimmed (not used).
+- Large US firm; over 50,000 employees (51,192 in the analysis) built a plan from a 48-plan menu (deductible,
+  out-of-pocket max, copay, coinsurance), same insurer and coverage otherwise.
+- Example: lowering the deductible from $1,000 to $750 typically cost more than $500 a year in premium, to save at most $250.
+  35 of the 36 low-deductible plans were financially dominated.
+- 61% chose a transparently dominated plan before tax considerations (55% after adjusting for premium tax deductibility).
+- Average employee in a dominated plan could have saved $373 a year (42% of the average employee-paid premium).

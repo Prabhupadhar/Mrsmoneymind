@@ -18,8 +18,9 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 2 | Tue 8 Dec | Show the minimum. They repay 43% LESS. | ready |
 | 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
-| 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | rendering |
+| 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | rendering |
+| 22 | Mon 28 Dec | 61% paid more. For NOTHING. | rendering |
 
 ---
 
@@ -88,3 +89,14 @@ Source: Terrance Odean, Are Investors Reluctant to Realize Their Losses? (Journa
 
 #investing #money #psychology
 **Tags:** investing psychology, disposition effect, stocks, money psychology, behavioral finance
+
+## 22. Mon 28 Dec, 13:00: c22-plans
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c22-plans/c22-plans.mp4
+**Title:** 61% paid more. For NOTHING. #money
+**Description:**
+At one large US company, over 50,000 employees built their own health plan from a menu of 48 options. Lowering the deductible from $1,000 to $750 typically cost more than $500 a year, to save at most $250, so 35 of the 36 low-deductible plans were simply worse than another option. Still, 61% chose one of them; on average they could have saved $373 a year. Do you pick the lowest deductible? YES or NO?
+
+Source: Bhargava, Loewenstein & Sydnor, Choose to Lose: Health Plan Choices from a Menu with Dominated Option (Quarterly Journal of Economics, 2017).
+
+#money #psychology #shorts
+**Tags:** health insurance, deductible, money mistakes, money psychology, behavioral economics
