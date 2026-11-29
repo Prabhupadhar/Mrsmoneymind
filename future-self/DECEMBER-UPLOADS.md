@@ -32,6 +32,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 16 | Tue 22 Dec | Add a match: 3% to 14%. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
 | 18 | Thu 24 Dec | Your friend invested. You want in. | ready |
+| 19 | Fri 25 Dec | Free cash. Alcohol didn't go up. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
 | 22 | Mon 28 Dec | 61% paid more. For NOTHING. | ready |
 | 24 | Wed 30 Dec | 131 countries. Richer ones were MORE satisfied. | ready |
@@ -262,9 +263,20 @@ Source: Mullainathan, Noeth & Schoar, The Market for Financial Advice: An Audit 
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c18-friend/c18-friend.mp4
 **Title:** Your friend invested. You want in. #investing
 **Description:**
-A brokerage in Brazil offered a new investment to 150 pairs of friends and relatives (minimum: about half a month's income). People who heard nothing about their friend: 42% bought. Told their friend wanted it but lost a lottery and couldn't buy: 71%. Told their friend actually got it: 93%. We copy what friends choose, and we want what they own. Before you copy a friend's investment, ask: would I buy this alone? Ever invested because a friend did? YES or NO? Send this to the friend who got you into crypto.
+A brokerage in Brazil offered a new investment to 150 pairs of friends and relatives (minimum: about half a month's income). People who heard nothing about their friend: 42% bought. Told their friend wanted it but lost a lottery and couldn't buy: 71%. Told their friend actually got it: 93%. We copy what friends choose, and we want what they own. Before you copy a friend's investment, ask: would I buy this alone? Ever invested because a friend did? YES or NO? Send this to the friend whose picks you copy.
 
 Source: Bursztyn, Ederer, Ferman & Yuchtman, Understanding Mechanisms Underlying Peer Effects: Evidence from a Field Experiment on Financial Decisions (Econometrica, 2014). Not financial advice.
 
 #investing #money #psychology
 **Tags:** peer pressure, investing, FOMO, money psychology, behavioral finance
+
+## 19. Fri 25 Dec, 13:00: c19-cash
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c19-cash/c19-cash.mp4
+**Title:** Free cash. Alcohol didn't go up. #money
+**Description:**
+In rural Kenya, a charity sent cash by mobile phone to poor families picked at random: at least $404 (in local purchasing power), no rules. Researchers followed about 1,400 households. Spending rose, on food, medicine and school. Spending on alcohol and tobacco did not go up. Metal-roof ownership jumped 23 percentage points. Would you give cash, no strings? YES or NO? Send this to someone who thinks free cash gets wasted.
+
+Source: Haushofer & Shapiro, The Short-Term Impact of Unconditional Cash Transfers to the Poor: Experimental Evidence from Kenya (Quarterly Journal of Economics, 2016); numbers from the 2013 working paper.
+
+#money #giving #psychology
+**Tags:** cash transfers, giving, poverty, money psychology, economics

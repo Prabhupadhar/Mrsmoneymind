@@ -497,3 +497,19 @@ Experiment" (NBER w18241, 2012; Econometrica 2014). Read: abstract, introduction
   (a friend's possession) matter ("we copy what friends choose, and we want what they own").
 - Small sample (cells of roughly 50); the authors call the possession effect a lower bound because 93% is near 100%.
 - The beanie friend and the "INVESTED" certificate are illustrative.
+
+## c19-cash (Christmas Day; the plan's "time or money" topic moved out; Haushofer & Shapiro, from the hook bank H27)
+Haushofer & Shapiro, "Household Response to Income Changes: Evidence from an Unconditional Cash Transfer Program in
+Kenya" (working paper, 15 Nov 2013; published as "The Short-Term Impact of Unconditional Cash Transfers to the Poor",
+QJE 2016). The QJE version is paywalled; the 2013 working paper (IPA site) was read: abstract, introduction, results
+on expenditure and alcohol/tobacco. Numbers are from that version.
+- 2011-2013, the NGO GiveDirectly sent unconditional transfers of at least USD 404 (PPP) via mobile money (M-Pesa) to
+  randomly chosen poor households in rural Kenya (eligibility: thatched roof); some got USD 1,520. Described as
+  fully unconditional ("no rules").
+- 1,440 households surveyed (1,372 at endline) ("about fourteen hundred").
+- Monthly consumption rose from USD 157 to 194; elasticities: food 0.83, medical 1.47, education 0.84
+  ("spending rose, on food, medicine and school").
+- Alcohol and tobacco: elasticities negative and not significantly different from zero; a list-randomization check
+  also found no treatment effect ("no increase", "NO RISE" on screen).
+- Metal-roof ownership up 23 percentage points over a control mean of 16%.
+- The bottle, cigarette and huts are illustrative.
