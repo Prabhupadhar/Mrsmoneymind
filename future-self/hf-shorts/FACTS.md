@@ -402,3 +402,40 @@ Conservation" (NBER w18492, rev. 2014; AER 2014). Read: abstract, introduction a
 - Reports discontinued after about two years: effects decay only 10-20% per year. Continued reports: effects in years 3-5
   are 50-60% stronger than if discontinued.
 - The usage line on screen is an illustrative shape (no numbers).
+
+## c10-friday (replaces the planned "future you eats fruit" topic; swapped for a paper with open full text)
+DellaVigna & Pollet, "Investor Inattention, Firm Reaction, and Friday Earnings Announcements" (NBER w11683, 2005;
+Journal of Finance 2009). Read: abstract, introduction, data section (sample construction, Table 1 summary).
+- 121,381 earnings announcements in the final sample, January 1995 to June 2004 ("over 120,000", "nine years").
+- Only 5.7% of announcements fall on a Friday ("about one in twenty").
+- Friday announcements: 45% higher probability of a negative earnings surprise, i.e. missing analyst expectations
+  (abstract); 25% more likely to report negative earnings.
+- Immediate stock response 15% lower on Friday; delayed response is 60% of the total on Friday vs 40% on other days
+  ("most of the reaction came after the weekend"); trading volume 10-20% lower.
+- "Save their bad news for Friday" / "it seems companies know it": the authors read the pattern as strategic release
+  in response to investor inattention; it is a correlation in observational data (they add firm fixed effects and
+  controls), so the narration says "it seems". The price line on screen is an illustrative shape.
+
+## c11-fees (replaces the planned "checking your investments" topic; swapped for a paper with open full text)
+Choi, Laibson & Madrian, "Why Does the Law of One Price Fail? An Experiment on Index Mutual Funds" (NBER w12261, rev.
+2008; Review of Financial Studies 2010). Read: abstract and introduction in full.
+- 730 subjects each allocated $10,000 across four S&P 500 index funds (prospectuses); paid by the portfolio's later
+  return, unbundled from fund services, so the optimal choice is 100% in the cheapest fund.
+- Subjects: Harvard staff, Wharton MBA students and Harvard college students (the narration names the first two).
+- Without help almost none minimized fees. With a one-page fee summary, 90% of staff and college students and 81% of
+  MBAs still failed to minimize fees ("eight or nine in ten still skipped the cheapest").
+- Subjects put high weight on historical returns since inception, which were irrelevant (menus built so past returns
+  correlated with fees). "$" tags on screen are relative, not the funds' actual fees.
+
+## c16-taxmatch (replaces the planned gift-value topic; swapped for a paper with open full text; moved from 16 to 22 Dec so it
+is not next to c09-match)
+Duflo, Gale, Liebman, Orszag & Saez, "Saving Incentives for Low- and Middle-Income Families: Evidence from a Field
+Experiment with H&R Block" (NBER w11680, 2005; QJE 2006). Read: abstract, introduction, Saver's Credit section and
+conclusion.
+- About 14,000 H&R Block clients in 60 offices in low- and middle-income St. Louis neighborhoods, randomly offered a
+  20% match, a 50% match or no match on IRA contributions at tax time.
+- Take-up 3% (no match), 8% (20%), 14% (50%); average contributions 4x and 7x the control.
+- The existing Saver's Credit gives an effective match of up to 100% through the tax code; going from a 25% to a 100%
+  effective match raised take-up by only 1.4 points (1.9% to 3.3%; upper bound 1.3 points in the conclusion)
+  ("barely moved anyone", "+1 point" on screen). The authors suspect its complexity and presentation.
+- The $1,000 refund check on screen is illustrative.

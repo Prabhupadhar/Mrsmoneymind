@@ -23,7 +23,10 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 7 | Sun 13 Dec | One warm week. Convertible sales JUMPED. | ready |
 | 8 | Mon 14 Dec | One letter compared them to 100 neighbors. | ready |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
+| 10 | Wed 16 Dec | Companies save bad news for Friday. | ready |
+| 11 | Thu 17 Dec | 4 identical funds. Smart people paid more. | ready |
 | 14 | Sun 20 Dec | 60 cents scared off 60% of them. | ready |
+| 16 | Tue 22 Dec | Add a match: 3% to 14%. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
 | 22 | Mon 28 Dec | 61% paid more. For NOTHING. | ready |
@@ -184,3 +187,36 @@ Source: Allcott & Rogers, The Short-Run and Long-Run Effects of Behavioral Inter
 
 #money #psychology #shorts
 **Tags:** social comparison, neighbors, energy bill, habits, behavioral economics
+
+## 10. Wed 16 Dec, 13:00: c10-friday
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c10-friday/c10-friday.mp4
+**Title:** Companies save bad news for Friday. #investing
+**Description:**
+Two economists checked 121,381 US company earnings reports from 1995 to 2004. Only about 1 in 20 came out on a Friday, but those Friday reports were 45% more likely to miss analysts' expectations. And the market reacted less at first: on Fridays most of the price reaction came after the weekend. Investors look away before the weekend, and it seems companies know it. Do you read money news on Fridays? YES or NO?
+
+Source: DellaVigna & Pollet, Investor Inattention and Friday Earnings Announcements (Journal of Finance, 2009). Not financial advice.
+
+#investing #money #psychology
+**Tags:** stock market, earnings, investor attention, money psychology, behavioral finance
+
+## 11. Thu 17 Dec, 13:00: c11-fees
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c11-fees/c11-fees.mp4
+**Title:** 4 identical funds. Smart people paid more. #investing
+**Description:**
+Researchers gave 730 people (Harvard staff, Wharton MBA students and Harvard college students) $10,000 to split across four S&P 500 index funds. Same stocks inside; the only real difference was the fee. Almost no one picked only the cheapest. Even with every fee summarised on one page, 81-90% still didn't. Many chased past returns, which meant nothing here. Do you check fund fees? YES or NO?
+
+Source: Choi, Laibson & Madrian, Why Does the Law of One Price Fail? An Experiment on Index Mutual Funds (Review of Financial Studies, 2010). Not financial advice.
+
+#investing #money #psychology
+**Tags:** index funds, fund fees, investing mistakes, money psychology, behavioral finance
+
+## 16. Tue 22 Dec, 13:00: c16-taxmatch
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c16-taxmatch/c16-taxmatch.mp4
+**Title:** Add a match: 3% to 14%. #money
+**Description:**
+At 60 H&R Block tax offices in St. Louis, about 14,000 people were randomly offered no match, a 20% match or a 50% match on money they put into a retirement account. 3% saved with no match, 8% with 20%, 14% with 50%. But the US tax code already offered a match of up to 100% (the Saver's Credit), and it barely moved anyone: about one percentage point. One match was simple and clear; the other was buried in tax rules. Would a match make you save? YES or NO?
+
+Source: Duflo, Gale, Liebman, Orszag & Saez, Saving Incentives for Low- and Middle-Income Families: Evidence from a Field Experiment with H&R Block (Quarterly Journal of Economics, 2006).
+
+#money #saving #psychology
+**Tags:** retirement savings, matching, saving money, money psychology, behavioral economics
