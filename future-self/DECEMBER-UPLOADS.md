@@ -21,6 +21,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 5 | Fri 11 Dec | 80% chose the smaller prize. Then FLIPPED. | ready |
 | 6 | Sat 12 Dec | Paid more? They didn't USE it more. | rendering |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
+| 14 | Sun 20 Dec | 60 cents scared off 60% of them. | rendering |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
 | 22 | Mon 28 Dec | 61% paid more. For NOTHING. | ready |
@@ -148,3 +149,14 @@ Source: Ashraf, Berry & Shapiro, Can Higher Prices Stimulate Product Use? Eviden
 
 #money #psychology #shorts
 **Tags:** sunk cost, pricing, field experiment, money psychology, behavioral economics
+
+## 14. Sun 20 Dec, 13:00: c14-free
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c14-free/c14-free.mp4
+**Title:** 60 cents scared off 60% of them. #money
+**Description:**
+In Kenya, 20 prenatal clinics offered pregnant women anti-malaria bed nets at randomly assigned prices, from free up to 40 shillings (60 cents). Going from free to 60 cents, the number of women taking a net fell by 60%. And the women who got a net free used it just as much as those who paid. Free didn't mean wasted. Would you grab something free you'd never pay for? YES or NO?
+
+Source: Cohen & Dupas, Free Distribution or Cost-Sharing? Evidence from a Randomized Malaria Prevention Experiment (Quarterly Journal of Economics, 2010).
+
+#money #psychology #shorts
+**Tags:** free, pricing, zero price effect, money psychology, behavioral economics

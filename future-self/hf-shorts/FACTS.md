@@ -372,3 +372,13 @@ Ashraf, Berry & Shapiro, "Can Higher Prices Stimulate Product Use? Evidence from
 - Strong screening effect: households willing to pay more were more likely to use it. No evidence of a sunk-cost effect:
   paying a higher transaction price did not raise use (even among people who show sunk-cost choices in hypotheticals).
 - Bars on screen are illustrative (equal for paid less / paid more; higher for "would pay more"), no numbers.
+
+## c14-free (replaces the planned Thaler & Johnson house-money topic: no open full text)
+Cohen & Dupas, "Free Distribution or Cost-Sharing? Evidence from a Malaria Prevention Experiment" (NBER w14406, 2008; QJE 2010).
+Read: abstract and introduction in full (design, findings, caveats); later sections skimmed.
+- Kenya, 20 prenatal clinics: 4 controls, 16 assigned random insecticide-treated-net prices from 0 (free) to 40 shillings ($0.60).
+- Demand drops by 60% when the price rises from zero to 40Ksh ($0.60) ("60 cents scared off 60%"); no large drop from
+  0 to $0.15. At the prevailing $0.75 cost-sharing price the authors estimate 25 of 100 would buy (abstract: -75%).
+- Usage: no evidence that women who got free nets used them less; usage measured on home visits a few months later
+  (smaller sample, less precise; authors flag this). Free recipients no more likely to resell.
+- Bars on screen are illustrative (takers 100 vs 40 for -60%; equal usage bars, no numbers).
