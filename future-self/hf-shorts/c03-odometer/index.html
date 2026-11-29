@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 92px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="33" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+      <g id="car"><path d="M-230,0 Q-220,-70 -120,-80 L-60,-140 Q20,-160 110,-140 L170,-80 Q240,-70 240,0 Z" fill="#2f6ad8" stroke="#1a120c" stroke-width="7"/><path d="M-50,-128 L90,-128 L140,-82 L-100,-82Z" fill="#9fd0ff" stroke="#1a120c" stroke-width="5"/>
+        <circle cx="-120" cy="0" r="42" fill="#111" stroke="#666" stroke-width="10"/><circle cx="140" cy="0" r="42" fill="#111" stroke="#666" stroke-width="10"/></g>
+      <g id="minicar"><path d="M-30,0 Q-29,-9 -16,-10 L-8,-18 Q3,-21 14,-18 L22,-10 Q31,-9 31,0Z" fill="#8fc4ff"/><circle cx="-16" r="6" fill="#111"/><circle cx="18" r="6" fill="#111"/></g>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s4" class="scene"><g id="c4"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s7" class="scene"><g id="c7"></g></g>
+    <g id="s8" class="scene"><g id="c8"></g></g>
+    <g id="s9" class="scene"><g id="c9"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="33"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+function odo(id, w) { return '<rect x="' + (-w / 2) + '" y="-70" width="' + w + '" height="140" rx="14" fill="#111" stroke="#c9d0e0" stroke-width="6"/><text id="' + id + '" y="34" text-anchor="middle" class="ar" font-size="96" fill="#f4efe4">79,900</text>'; }
+var miles = function (v) { return Math.round(v).toLocaleString("en-US"); };
+
+// ---------- S1 HOOK: odometer rolls to 80,000; value drops about $200 ----------
+K.add("#c1", bg("b1", "#4a0a18", "#060407", ".5", ".6") +
+  '<g transform="translate(540,620)">' + odo("o1", 560) + '</g>' +
+  '<text id="v1" x="540" y="820" text-anchor="middle" class="lk" font-size="120" fill="#ff5a6a" stroke-width="12">-$0</text>' +
+  actor("a1", 540, 1120, 0.95, { light: [0, -1], rim: "#ff6b7a" }, { shock: { lid: 0.02, brow: -0.5, mouth: "o", pupil: 9, sweat: 1, look: [0, -26] } }, "shock"));
+K.show(tl, "#s1", 0);
+document.querySelector("#o1").textContent = "79,990";
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "cross <b>80,000</b> miles. lose about <b>$200.</b>", V[1] - 0.25);
+K.counter(tl, "#o1", 79990, 80000, 0, 0.9, miles);
+tl.fromTo("#v1", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.9);
+K.counter(tl, "#v1", 0, 200, 0.9, 0.8, function (v) { return "-$" + Math.round(v); });
+react("a1", 1.0); breathe("a1", 0, V[1]);
+
+// ---------- S2: you're selling your car at 79,900 ----------
+K.add("#c2", bg("b2", "#16305a", "#04050b", ".5", ".6") +
+  '<g transform="translate(560,1250)"><g id="cr2"><use href="#car"/></g></g>' +
+  '<g transform="translate(540,700)">' + odo("o2", 500) + '</g>' +
+  actor("a2", 230, 1100, 0.65, { light: [1, -0.3], rim: "#8fc4ff" }, { n: { lid: 0.25, brow: 0.1, mouth: "smile", look: [20, 0] } }, "n") +
+  '<g transform="translate(860,1020)"><rect x="-90" y="-50" width="180" height="100" rx="10" fill="#f4efe4" stroke="#1a120c" stroke-width="5"/><text y="16" text-anchor="middle" class="ar" font-size="40" fill="#c2273a">SELL</text></g>');
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+tl.fromTo("#cr2", { x: -700 }, { x: 0, duration: 0.8, ease: "power3.out", immediateRender: false }, V[1] + 0.1);
+breathe("a2", V[1], V[2]); blink("a2", V[1] + 1.4);
+
+// ---------- S3: 22 million used-car auction sales ----------
+var mc = ""; for (var i = 0; i < 70; i++) mc += '<g transform="translate(' + (150 + (i % 10) * 87) + ',' + (520 + Math.floor(i / 10) * 70) + ')"><g class="mc"><use href="#minicar"/></g></g>';
+K.add("#c3", bg("b3", "#16305a", "#04050b", ".5", ".45") + mc +
+  '<text id="n22" x="540" y="1080" text-anchor="middle" class="lk" font-size="96" fill="#8fc4ff" stroke-width="10" opacity="0">22,000,000+</text>' +
+  '<text x="540" y="1160" text-anchor="middle" class="ar" font-size="44" fill="#c9d0e0">used-car auction sales</text>');
+xf("#s2", "#s3", V[2] - 0.3, V[3] - V[2] + 0.6);
+tl.fromTo(".mc", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.2, stagger: 0.02, ease: "power2.out", immediateRender: false }, V[2] + 0.2);
+K.pop(tl, "#n22", V[2] + 1.6, 0.6);
+
+// ---------- S4: just under 80k: +$210 vs just over; only $10 less than 100 miles earlier ----------
+// heights illustrate the paper's differences only: bar A = base + 10, bar B = base, bar C = base - 210 (base drawn arbitrarily)
+var base = 470, sc = 1.0;
+function bar(id, x, h, col, lab) { return '<rect id="' + id + '" x="' + x + '" y="' + (1200 - h) + '" width="220" height="' + h + '" fill="' + col + '" stroke="#1a120c" stroke-width="6"/><text x="' + (x + 110) + '" y="1250" text-anchor="middle" class="ar" font-size="30" fill="#c9d0e0">' + lab + '</text>'; }
+K.add("#c4", bg("b4", "#2a2440", "#050407", ".5", ".5") +
+  '<text x="540" y="470" text-anchor="middle" class="ar" font-size="42" fill="#e6e8ff">AVERAGE SALE PRICE, BY MILES</text>' +
+  '<line x1="120" y1="1200" x2="960" y2="1200" stroke="#c9d0e0" stroke-width="6"/>' +
+  bar("ba", 150, base + 10 * sc, "#8fc4ff", "79,800-79,899") + bar("bb", 430, base, "#8fc4ff", "79,900-79,999") + bar("bc", 710, base - 210 * sc, "#ff5a6a", "80,000-80,100") +
+  '<text id="d210" x="820" y="' + (1200 - base - 30) + '" text-anchor="middle" class="lk" font-size="80" fill="#ff5a6a" stroke-width="10" opacity="0">-$210</text>' +
+  '<text id="d10" x="260" y="' + (1200 - base - 10 * sc - 30) + '" text-anchor="middle" class="lk" font-size="64" fill="#8fc4ff" stroke-width="8" opacity="0">+$10</text>');
+xf("#s3", "#s4", V[3] - 0.3, V[5] - V[3] + 0.6);
+tl.set(["#ba", "#bb", "#bc"], { scaleY: 0, svgOrigin: "0 1200" }, 0);
+tl.to("#bb", { scaleY: 1, svgOrigin: "0 1200", duration: 0.5, ease: "expo.out" }, V[3] + 0.4);
+tl.to("#bc", { scaleY: 1, svgOrigin: "0 1200", duration: 0.5, ease: "expo.out" }, V[3] + 2.6);
+K.pop(tl, "#d210", V[3] + 3.4, 0.5);
+tl.to("#ba", { scaleY: 1, svgOrigin: "0 1200", duration: 0.5, ease: "expo.out" }, V[4] + 0.3);
+K.pop(tl, "#d10", V[4] + 1.0, 0.5);
+
+// ---------- S6 TWIST: every 10,000-mile mark: the same cliff ----------
+var st = "M140,620"; for (var k = 0; k < 10; k++) { var x = 140 + k * 80; st += " L" + (x + 80) + "," + (620 + k * 52) + " L" + (x + 80) + "," + (620 + k * 52 + 40); }
+K.add("#c6", bg("b6", "#4a0a18", "#060407", ".5", ".45") +
+  '<text x="540" y="470" text-anchor="middle" class="ar" font-size="42" fill="#f5e6e8">PRICE AS MILES GO UP</text>' +
+  '<path id="stair" d="' + st + '" fill="none" stroke="#ffd23b" stroke-width="12" stroke-linejoin="round" stroke-dasharray="2400" stroke-dashoffset="2400"/>' +
+  '<g class="ar" font-size="26" fill="#c9c0b0">' + [10, 30, 50, 70, 90].map(function (m, i) { return '<text x="' + (220 + i * 160) + '" y="1260" text-anchor="middle">' + m + 'k</text>'; }).join("") + '</g>' +
+  '<text id="cl" x="540" y="1340" text-anchor="middle" class="lk" font-size="70" fill="#ff5a6a" stroke-width="8" opacity="0">$150-200 EACH TIME</text>' +
+  actor("a6", 540, 1560, 0.5, { light: [0, -1], rim: "#ff7a8a" }, { wide: { lid: 0.0, brow: -0.6, mouth: "o", look: [0, -26], pupil: 8 } }, "wide"));
+xf("#s4", "#s6", V[5] - 0.4, V[6] - V[5] + 0.6);
+tl.to("#stair", { strokeDashoffset: 0, duration: 1.6, ease: "none" }, V[5] + 0.1);
+K.pop(tl, "#cl", V[5] + 1.6, 0.5);
+react("a6", V[5] + 0.2); breathe("a6", V[5], V[6]);
+
+// ---------- S7: our brains read the first digit, and stop ----------
+K.add("#c7", bg("b7", "#2a2440", "#050407", ".5", ".45") +
+  '<text x="540" y="900" text-anchor="middle" class="lk" font-size="230" stroke-width="16"><tspan id="fd" fill="#ffd23b">7</tspan><tspan id="rest" fill="#f4efe4">9,999</tspan></text>' +
+  actor("a7", 540, 1280, 0.8, { light: [0, -1], rim: "#b8a4ff" }, { read: { lid: 0.3, brow: 0.2, mouth: "flat", look: [-30, -26] } }, "read"));
+xf("#s6", "#s7", V[6] - 0.3, V[7] - V[6] + 0.6);
+tl.to("#rest", { opacity: 0.18, duration: 0.5 }, V[6] + 0.8);
+breathe("a7", V[6], V[7]);
+
+// ---------- S8: sellers noticed: volume spikes just before each mark ----------
+var vb = ""; for (var j = 0; j < 30; j++) { var h = 120 + (j % 10 === 8 ? 300 : (j % 10) * 6); vb += '<rect class="vb" x="' + (150 + j * 26) + '" y="' + (1150 - h) + '" width="20" height="' + h + '" fill="' + (j % 10 === 8 ? "#ffd23b" : "#7a8aa8") + '"/>'; }
+K.add("#c8", bg("b8", "#16305a", "#04050b", ".5", ".5") +
+  '<text x="540" y="560" text-anchor="middle" class="ar" font-size="42" fill="#e6eaf5">CARS BROUGHT TO AUCTION</text>' + vb +
+  '<line x1="140" y1="1150" x2="940" y2="1150" stroke="#e6eaf5" stroke-width="5"/>' +
+  '<text x="540" y="1210" text-anchor="middle" class="ar" font-size="34" fill="#ffd23b">spikes just before each mark</text>');
+xf("#s7", "#s8", V[7] - 0.3, V[8] - V[7] + 0.6);
+tl.set(".vb", { scaleY: 0, svgOrigin: "0 1150" }, 0);
+tl.to(".vb", { scaleY: 1, svgOrigin: "0 1150", duration: 0.3, stagger: 0.04, ease: "expo.out" }, V[7] + 0.3);
+
+// ---------- S9: payoff + loop ----------
+K.add("#c9", bg("b9", "#5a3a0c", "#060403", ".5", ".6") +
+  '<g transform="translate(540,1330)"><g id="cr9"><use href="#car"/></g></g>' +
+  actor("a9", 540, 920, 0.95, { light: [0, 1], rim: "#ffd27a" }, { firm: { lid: 0.2, brow: 0.4, mouth: "flat" }, sure: { lid: 0.15, brow: 0.1, mouth: "smile" } }, "firm") +
+  '<g id="cta" opacity="0"><rect x="50" y="470" width="980" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="550" text-anchor="middle" class="ar" font-size="36" fill="#fff">Do you only read the first digit? <tspan fill="#ff5a6a">YES</tspan> / <tspan fill="#7dff9a">NO</tspan></text></g>');
+xf("#s8", "#s9", V[8] - 0.3, D - V[8] + 0.6);
+txt("#t2", "sell <b>before</b> it flips.", V[8] + 0.2);
+ex("a9", "firm", "sure", V[8] + 1.4); react("a9", V[8] + 1.5);
+K.pop(tl, "#cta", V[8] + 1.9, 0.6);
+breathe("a9", V[8], D); blink("a9", V[8] + 0.6);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

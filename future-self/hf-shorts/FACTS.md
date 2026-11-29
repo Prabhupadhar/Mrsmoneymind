@@ -345,3 +345,12 @@ Read: abstract, introduction, cross-country sections (early surveys, Easterlin 1
 - Within-country gradient similar to between-country ("inside each country, richer people were more satisfied too").
 - The scatter on screen is illustrative (131 dots, rising cloud), not the paper's data points; the voice/labels say
   "life rating / richer country" only.
+
+## c03-odometer (replaces the planned Thomas & Morwitz left-digit price study: no open full text)
+Lacetera, Pope & Sydnor, "Heuristic Thinking and Limited Attention in the Car Market" (NBER w17030, 2011; AER 2012).
+Read: abstract, introduction and results summary in full; the formal model section skimmed (not used).
+- More than 22 million wholesale used-car auction transactions.
+- Cars with 79,900-79,999 miles sold on average for about $210 more than cars with 80,000-80,100 miles, but only about
+  $10 less than cars with 79,800-79,899. Drops at each 10,000-mile threshold (10k to 100k) on the order of $150-$200.
+- Large volume spikes in cars brought to auction just before 10,000-mile thresholds (volume chart on screen is
+  illustrative, no numbers). Bars in the price scene show only the paper's differences (+$10, -$210), heights illustrative.

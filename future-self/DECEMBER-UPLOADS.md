@@ -16,6 +16,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 |---|---|---|---|
 | 1 | Mon 7 Dec | $45 in fees. Then $270. | ready |
 | 2 | Tue 8 Dec | Show the minimum. They repay 43% LESS. | ready |
+| 3 | Wed 9 Dec | Cross 80,000 miles. Lose about $200. | rendering |
 | 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
@@ -112,3 +113,14 @@ Source: Stevenson & Wolfers, Economic Growth and Subjective Well-Being: Reassess
 
 #money #happiness #psychology
 **Tags:** money and happiness, easterlin paradox, life satisfaction, money psychology, economics
+
+## 3. Wed 9 Dec, 13:00: c03-odometer
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c03-odometer/c03-odometer.mp4
+**Title:** Cross 80,000 miles. Lose about $200. #money
+**Description:**
+Economists studied more than 22 million used-car auction sales. Cars with 79,900-79,999 miles sold for about $210 more than cars with 80,000-80,100 miles, but only about $10 less than cars with 79,800-79,899. The same $150-200 drop shows up at every 10,000-mile mark: we read the first digit and stop. Sellers noticed, and more cars arrive at auction just before each mark. Do you only read the first digit? YES or NO?
+
+Source: Lacetera, Pope & Sydnor, Heuristic Thinking and Limited Attention in the Car Market (American Economic Review, 2012).
+
+#money #psychology #cars
+**Tags:** used cars, left digit bias, car prices, money psychology, behavioral economics
