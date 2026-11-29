@@ -1,0 +1,62 @@
+[
+ {
+  "text": "A surprise raise. It worked for ninety minutes.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.983
+ },
+ {
+  "text": "Your boss pays you more than promised. So you'd work harder, right?",
+  "mood": "curious",
+  "start": 2.283,
+  "end": 5.091
+ },
+ {
+  "text": "Researchers hired students for a six-hour library job, at twelve dollars an hour.",
+  "mood": "neutral",
+  "start": 5.391,
+  "end": 9.559
+ },
+ {
+  "text": "On arrival, some were told: actually, you'll get twenty.",
+  "mood": "neutral",
+  "start": 9.909,
+  "end": 12.587
+ },
+ {
+  "text": "In the first ninety minutes, they entered about twenty-five percent more books.",
+  "mood": "curious",
+  "start": 12.937,
+  "end": 16.277
+ },
+ {
+  "text": "Then the extra effort vanished. Same output as the twelve-dollar group.",
+  "mood": "shocked",
+  "start": 16.777,
+  "end": 20.296
+ },
+ {
+  "text": "Fundraisers paid double did the same: big morning, back to normal after lunch.",
+  "mood": "neutral",
+  "start": 20.646,
+  "end": 24.819
+ },
+ {
+  "text": "Small groups, so hold it loosely. But the thank-you faded fast.",
+  "mood": "curious",
+  "start": 25.169,
+  "end": 28.305
+ },
+ {
+  "text": "So a raise buys a burst, not a habit.",
+  "mood": "warm",
+  "start": 28.655,
+  "end": 30.804
+ },
+ {
+  "text": "Ninety minutes. That's how long the thank-you lasted.",
+  "mood": "warm",
+  "start": 31.154,
+  "end": 33.72
+ }
+]

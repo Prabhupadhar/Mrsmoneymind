@@ -309,3 +309,12 @@ Read in full (NBER working paper; tables summarised in the text).
   (distributions across ratios not significantly different). On screen: 81¢ / 94¢ / 94¢ (2:1 not shown; voice says
   "bigger ratios added nothing" was cut, the 1:1 vs 3:1 comparison stands).
 - Not used: the red-state/blue-state split (keeps the Short global and non-political).
+
+## c17-raise: Gneezy & List, "Putting Behavioral Economics to Work: Testing for Gift Exchange in Labor Markets Using Field Experiments" (NBER w12063, 2006; Econometrica 2006)
+Read in full (NBER working paper).
+- Library task: posters promised one-time 6-hour work at $12/hour; on arrival the Gift group was told $20/hour. 19 workers
+  (10 noGift, 9 Gift). First 90 minutes: 51.7 vs 40.7 books (~25% more, p<.05); after that no significant difference.
+  Later 90-minute blocks are drawn as equal bars without numbers (paper: indistinguishable).
+- Fundraising: door-to-door, $10/hour promised, Gift group got $20; 23 solicitors (10 vs 13). Before lunch $11.00 vs
+  $6.40 per hour (70% more); after lunch $7.03 vs $6.63.
+- Authors: small samples; with the same budget, paying the market wage would have produced more.

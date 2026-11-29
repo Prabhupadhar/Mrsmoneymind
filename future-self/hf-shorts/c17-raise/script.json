@@ -1,0 +1,12 @@
+[
+ ["A surprise raise. It worked for ninety minutes.", 0.1, 1.24, "excited"],
+ ["Your boss pays you more than promised. So you'd work harder, right?", 0.3, 1.24, "curious"],
+ ["Researchers hired students for a six-hour library job, at twelve dollars an hour.", 0.3, 1.24, "neutral"],
+ ["On arrival, some were told: actually, you'll get twenty.", 0.35, 1.24, "neutral"],
+ ["In the first ninety minutes, they entered about twenty-five percent more books.", 0.35, 1.24, "curious"],
+ ["Then the extra effort vanished. Same output as the twelve-dollar group.", 0.5, 1.24, "shocked"],
+ ["Fundraisers paid double did the same: big morning, back to normal after lunch.", 0.35, 1.24, "neutral"],
+ ["Small groups, so hold it loosely. But the thank-you faded fast.", 0.35, 1.24, "curious"],
+ ["So a raise buys a burst, not a habit.", 0.35, 1.24, "warm"],
+ ["Ninety minutes. That's how long the thank-you lasted.", 0.35, 1.24, "warm"]
+]

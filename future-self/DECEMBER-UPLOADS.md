@@ -16,7 +16,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 |---|---|---|---|
 | 1 | Mon 7 Dec | $45 in fees. Then $270. | ready |
 | 2 | Tue 8 Dec | Show the minimum. They repay 43% LESS. | ready |
-| 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | rendering |
+| 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
 
 ---
 
