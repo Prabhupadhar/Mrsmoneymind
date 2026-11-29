@@ -362,3 +362,13 @@ Read: method and the "Certainty, Probability, and Possibility" section (the Shor
 - Problem 3 (N=95): (4,000 with p .80) chosen by 20%, 3,000 for sure by 80%.
 - Problem 4 (N=95): (4,000, .20) chosen by 65%, (3,000, .25) by 35%.
 - Expected value of the gamble in Problem 3: 0.8 x 4,000 = 3,200 (arithmetic, stated on screen as "averaged 3,200").
+
+## c06-sunk (replaces the planned money-priming topic: Vohs 2006 / Rohrer 2015 full texts not available)
+Ashraf, Berry & Shapiro, "Can Higher Prices Stimulate Product Use? Evidence from a Field Experiment in Zambia"
+(NBER w13247, rev. 2008; AER 2010). Read: abstract and introduction in full (design, findings, caveats); model and tables skimmed.
+- Door-to-door sale of Clorin (chlorine water treatment) to about 1,000 households in Lusaka; each offered one bottle
+  at a random offer price at or below retail; buyers then got an unanticipated random discount, so transaction prices varied.
+- About two weeks later: follow-up survey plus chemical test of stored drinking water.
+- Strong screening effect: households willing to pay more were more likely to use it. No evidence of a sunk-cost effect:
+  paying a higher transaction price did not raise use (even among people who show sunk-cost choices in hypotheticals).
+- Bars on screen are illustrative (equal for paid less / paid more; higher for "would pay more"), no numbers.

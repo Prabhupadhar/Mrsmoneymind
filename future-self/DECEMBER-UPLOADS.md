@@ -18,7 +18,8 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 2 | Tue 8 Dec | Show the minimum. They repay 43% LESS. | ready |
 | 3 | Wed 9 Dec | Cross 80,000 miles. Lose about $200. | ready |
 | 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
-| 5 | Fri 11 Dec | 80% chose the smaller prize. Then FLIPPED. | rendering |
+| 5 | Fri 11 Dec | 80% chose the smaller prize. Then FLIPPED. | ready |
+| 6 | Sat 12 Dec | Paid more? They didn't USE it more. | rendering |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
@@ -136,3 +137,14 @@ Source: Kahneman & Tversky, Prospect Theory: An Analysis of Decision under Risk 
 
 #money #psychology #shorts
 **Tags:** certainty effect, prospect theory, decision making, money psychology, behavioral economics
+
+## 6. Sat 12 Dec, 13:00: c06-sunk
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c06-sunk/c06-sunk.mp4
+**Title:** Paid more? They didn't USE it more. #money
+**Description:**
+"You paid a lot, so you'll use it." In Lusaka, Zambia, researchers sold a chlorine water-treatment bottle door to door to about 1,000 households at random prices, then gave buyers a random surprise discount. Two weeks later they tested the drinking water. Paying more did not make people use it more. Who used it? The households that were willing to pay more in the first place. Do you use things just because you paid a lot? YES or NO?
+
+Source: Ashraf, Berry & Shapiro, Can Higher Prices Stimulate Product Use? Evidence from a Field Experiment in Zambia (American Economic Review, 2010).
+
+#money #psychology #shorts
+**Tags:** sunk cost, pricing, field experiment, money psychology, behavioral economics
