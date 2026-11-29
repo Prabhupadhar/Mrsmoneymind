@@ -299,3 +299,13 @@ Read in full (NBER working paper, OCR of the scanned PDF).
 - Sellers facing a nominal loss set asking prices higher by 25-35% of the gap between expected price and purchase price;
   sale prices 3-18% of the gap; a 10% prospective loss cut the weekly sale hazard 3-6% ("sat unsold, longer").
 - Owner-occupants' list-price effect about twice investors' (0.50 vs 0.24).
+
+## c09-match: Karlan & List, "Does Price Matter in Charitable Giving? Evidence from a Large-Scale Natural Field Experiment" (NBER w12338, 2006; AER 2007)
+Read in full (NBER working paper; tables summarised in the text).
+- 50,083 prior donors of a US non-profit (all who gave since 1991); 67% got a match letter, 33% the usual letter (control);
+  match ratio randomised among $1:$1, $2:$1, $3:$1 (plus match cap and example amount, which did not matter).
+- Match vs control: revenue per solicitation +19%, probability of giving +22%.
+- Revenue per letter: control $0.813, 1:1 $0.937, 2:1 $1.026, 3:1 $0.938; larger ratios had no additional impact
+  (distributions across ratios not significantly different). On screen: 81¢ / 94¢ / 94¢ (2:1 not shown; voice says
+  "bigger ratios added nothing" was cut, the 1:1 vs 3:1 comparison stands).
+- Not used: the red-state/blue-state split (keeps the Short global and non-political).

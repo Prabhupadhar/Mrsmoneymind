@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Triple the match. They raised the same as single.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.951
+ },
+ {
+  "text": "You see it: every dollar you give, matched three to one. Feels huge.",
+  "mood": "curious",
+  "start": 2.251,
+  "end": 5.462
+ },
+ {
+  "text": "So a charity mailed fifty thousand past donors, and economists picked the letters at random.",
+  "mood": "neutral",
+  "start": 5.762,
+  "end": 10.384
+ },
+ {
+  "text": "A third got the usual letter. The rest got a match: one-to-one, two-to-one, or three-to-one.",
+  "mood": "neutral",
+  "start": 10.734,
+  "end": 15.162
+ },
+ {
+  "text": "The match worked. Twenty-two percent more people gave.",
+  "mood": "curious",
+  "start": 15.512,
+  "end": 18.065
+ },
+ {
+  "text": "But three-to-one raised ninety-four cents a letter. One-to-one? Also ninety-four.",
+  "mood": "shocked",
+  "start": 18.565,
+  "end": 22.606
+ },
+ {
+  "text": "People reacted to the word match, not the size.",
+  "mood": "neutral",
+  "start": 22.956,
+  "end": 25.325
+ },
+ {
+  "text": "So when you see a giant multiplier, let the cause decide, not the math.",
+  "mood": "warm",
+  "start": 25.675,
+  "end": 29.418
+ },
+ {
+  "text": "Because to your brain, triple and single look the same.",
+  "mood": "warm",
+  "start": 29.768,
+  "end": 32.273
+ }
+]
