@@ -1,0 +1,56 @@
+[
+ [
+  "One letter compared them to a hundred neighbors.",
+  0.1,
+  1.24,
+  "excited"
+ ],
+ [
+  "Your power use, printed next to your neighbors'. And you're above average.",
+  0.3,
+  1.24,
+  "curious"
+ ],
+ [
+  "An energy company mailed these, and researchers tracked two hundred thirty-four thousand homes.",
+  0.3,
+  1.24,
+  "neutral"
+ ],
+ [
+  "Within days of each report, people cut their electricity. Then slowly slid back.",
+  0.35,
+  1.24,
+  "neutral"
+ ],
+ [
+  "But each new report pushed them down again, and the slide got smaller.",
+  0.35,
+  1.24,
+  "curious"
+ ],
+ [
+  "After two years, some letters stopped. The savings barely faded.",
+  0.5,
+  1.24,
+  "shocked"
+ ],
+ [
+  "Keep them coming, and later years were fifty to sixty percent stronger.",
+  0.35,
+  1.24,
+  "curious"
+ ],
+ [
+  "A neighbor comparison can drain you, or train you.",
+  0.35,
+  1.24,
+  "warm"
+ ],
+ [
+  "All from one letter about a hundred neighbors.",
+  0.35,
+  1.24,
+  "warm"
+ ]
+]

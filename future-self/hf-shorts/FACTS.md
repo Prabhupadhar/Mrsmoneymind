@@ -391,3 +391,14 @@ Read: abstract and introduction in full (all car-market numbers used); housing a
   on a 2.6% base = +8.5% ("convertibles' share of sales rose about eight and a half percent").
 - A snowstorm of about 10 inches: 4-wheel-drive share +2 points over the next 2-3 weeks, about 6% over a 33.5% base.
 - Vehicles bought on days with abnormal weather were more likely to be traded in quickly (evidence of projection bias).
+
+## c08-neighbors (replaces the planned Gal & McShane debt-snowball topic: not openly available)
+Allcott & Rogers, "The Short-Run and Long-Run Effects of Behavioral Interventions: Experimental Evidence from Energy
+Conservation" (NBER w18492, rev. 2014; AER 2014). Read: abstract, introduction and experiment overview (OCR of the PDF).
+- Opower home energy reports compare a household's recent use to 100 neighbors with similar homes; mailed to 6.2 million
+  households at 85 US utilities.
+- The three longest-running programs: randomized trials at a total of 234,000 households.
+- "Action and backsliding": use falls within days of each initial report then decays; the cycle attenuates over time.
+- Reports discontinued after about two years: effects decay only 10-20% per year. Continued reports: effects in years 3-5
+  are 50-60% stronger than if discontinued.
+- The usage line on screen is an illustrative shape (no numbers).

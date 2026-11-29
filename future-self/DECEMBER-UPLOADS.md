@@ -21,6 +21,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 5 | Fri 11 Dec | 80% chose the smaller prize. Then FLIPPED. | ready |
 | 6 | Sat 12 Dec | Paid more? They didn't USE it more. | ready |
 | 7 | Sun 13 Dec | One warm week. Convertible sales JUMPED. | ready |
+| 8 | Mon 14 Dec | One letter compared them to 100 neighbors. | ready |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
 | 14 | Sun 20 Dec | 60 cents scared off 60% of them. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
@@ -172,3 +173,14 @@ Source: Busse, Pope, Pope & Silva-Risso, The Psychological Effect of Weather on 
 
 #money #psychology #cars
 **Tags:** projection bias, car buying, weather, money psychology, behavioral economics
+
+## 8. Mon 14 Dec, 13:00: c08-neighbors
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c08-neighbors/c08-neighbors.mp4
+**Title:** One letter compared them to 100 neighbors. #money
+**Description:**
+A home energy report put your electricity use next to 100 similar neighbors. In randomized trials with 234,000 homes, people cut their use within days of each report, then slowly slid back, and each new report pushed them down again. After about two years some households stopped getting letters, and the savings faded only 10-20% a year; when the letters kept coming, later-year savings were 50-60% stronger. Would your neighbor's bill change your habits? YES or NO?
+
+Source: Allcott & Rogers, The Short-Run and Long-Run Effects of Behavioral Interventions: Experimental Evidence from Energy Conservation (American Economic Review, 2014).
+
+#money #psychology #shorts
+**Tags:** social comparison, neighbors, energy bill, habits, behavioral economics
