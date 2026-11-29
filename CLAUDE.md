@@ -6,9 +6,10 @@ Faceless YouTube channel on psychology and money. Production lives in `future-se
 ## Automation policy (set by the owner, 20 Nov 2026)
 The owner does not want to approve each step. Run the pipeline end to end without pausing:
 - No approval stops for topic research, scripts, voice, check renders, Shorts or thumbnails.
-- Schedule finished posts in Metricool directly (`draft: false`), at least **48 hours ahead**,
-  so the owner can still move or cancel them in the Metricool calendar. Tell the owner what
-  was scheduled, with the planner links.
+- **No Metricool (owner, 29 Nov 2026):** do NOT schedule anything in Metricool (its free plan stops at ~20 posts a
+  month). Build, render and push each video to `claude/loving-turing-6gvkvm`, then add it to the month's upload sheet
+  (`future-self/DECEMBER-UPLOADS.md` style: video link, title, description, tags, date and time). The owner uploads
+  and schedules in YouTube Studio. Old Metricool posts dated 1-11 Dec may still exist; never re-schedule them.
 - Default cadence: one long video every two weeks (Wednesday 16:00 IST, its Shorts on the next two
   days at 16:00) and standalone Shorts Mon-Fri:
   - until 4 Dec 2026: the already-scheduled classic Shorts (s01-s10) at 20:30 IST **plus** a Pop Art
