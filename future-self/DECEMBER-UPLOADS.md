@@ -25,7 +25,10 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
 | 10 | Wed 16 Dec | Companies save bad news for Friday. | ready |
 | 11 | Thu 17 Dec | 4 identical funds. Smart people paid more. | ready |
+| 12 | Fri 18 Dec | 5% interest lost to a meeting. | ready |
+| 13 | Sat 19 Dec | Rice got cheaper. Some bought less. | ready |
 | 14 | Sun 20 Dec | 60 cents scared off 60% of them. | ready |
+| 15 | Mon 21 Dec | Undercover clients met real advisers. | ready |
 | 16 | Tue 22 Dec | Add a match: 3% to 14%. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
@@ -220,3 +223,36 @@ Source: Duflo, Gale, Liebman, Orszag & Saez, Saving Incentives for Low- and Midd
 
 #money #saving #psychology
 **Tags:** retirement savings, matching, saving money, money psychology, behavioral economics
+
+## 12. Fri 18 Dec, 13:00: c12-checkin
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c12-checkin/c12-checkin.mp4
+**Title:** 5% interest lost to a meeting. #money
+**Description:**
+In Chile, researchers opened savings accounts for 2,687 small business owners. Some got 5% interest instead of 0.3%. Others announced a savings goal at their weekly group meeting. The group savers made 3.5 times as many deposits and saved almost twice as much; most of the high-interest savers didn't react at all. Then a weekly text message worked almost as well, with no meeting. Would a weekly check-in help you save? YES or NO?
+
+Source: Kast, Meier & Pomeranz, Under-Savers Anonymous: Evidence on Self-Help Groups and Peer Pressure as a Savings Commitment Device (NBER Working Paper 18417, 2012).
+
+#money #saving #psychology
+**Tags:** saving money, savings habits, accountability, money psychology, behavioral economics
+
+## 13. Sat 19 Dec, 13:00: c13-rice
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c13-rice/c13-rice.mp4
+**Title:** Rice got cheaper. Some bought less. #money
+**Description:**
+Cheaper means you buy more, the oldest rule in economics. In Hunan, China, researchers gave very poor families coupons that took up to a quarter off the price of rice for five months. Many of the families in the middle of the group bought LESS rice: the money they saved went to what they really wanted, a little meat. Economists had looked for real proof of this since 1895. Would you buy more if it got cheaper? YES or NO?
+
+Source: Jensen & Miller, Giffen Behavior and Subsistence Consumption (American Economic Review, 2008).
+
+#money #economics #psychology
+**Tags:** giffen good, economics, prices, money psychology, behavioral economics
+
+## 15. Mon 21 Dec, 13:00: c15-adviser
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c15-adviser/c15-adviser.mp4
+**Title:** Undercover clients met real advisers. #investing
+**Description:**
+In Boston, researchers sent trained actors posing as clients on 284 visits to real financial advisers. Some brought a cheap, diversified index-fund portfolio, the kind textbooks recommend. At first, advisers praised it more than any other portfolio. Then in 85% of those visits they suggested changing it, usually toward actively managed funds with higher fees. Before you take advice, ask how the adviser gets paid. Do you trust money advisers? YES or NO?
+
+Source: Mullainathan, Noeth & Schoar, The Market for Financial Advice: An Audit Study (NBER Working Paper 17929, 2012). Not financial advice.
+
+#investing #money #psychology
+**Tags:** financial advisers, index funds, investing fees, money psychology, behavioral finance

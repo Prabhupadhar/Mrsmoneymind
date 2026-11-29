@@ -439,3 +439,48 @@ conclusion.
   effective match raised take-up by only 1.4 points (1.9% to 3.3%; upper bound 1.3 points in the conclusion)
   ("barely moved anyone", "+1 point" on screen). The authors suspect its complexity and presentation.
 - The $1,000 refund check on screen is illustrative.
+
+## c12-checkin (replaces the planned "call it a bonus" topic; swapped for a paper with open full text)
+Kast, Meier & Pomeranz, "Under-Savers Anonymous: Evidence on Self-Help Groups and Peer Pressure as a Savings
+Commitment Device" (NBER w18417, 2012). Read: abstract and introduction in full; design section skimmed.
+- 2,687 low-income micro-entrepreneurs in Chile, members of a microcredit association, offered a formal savings
+  account; randomly assigned to: basic account; self-help peer group (publicly announce a savings goal, monitored at
+  the weekly meetings); or a 5% real interest rate instead of 0.3%.
+- Peer group: 3.5 times as many deposits; average balance almost twice the control's.
+- High interest: average savings rose somewhat, but quantile analysis shows most participants did not respond at all
+  ("most high-interest savers didn't react"). By linear extrapolation the peer-group effect equals an interest-rate
+  rise of about 8 points ("five percent interest lost to a weekly meeting").
+- Second experiment, a year later: weekly feedback text messages raised savings almost as much as the peer groups,
+  with no meetings; adding a "savings buddy" (peer pressure) did not add to it.
+- The on-screen "This week: saved?" text and 4-week calendar are illustrative.
+
+## c13-rice (replaces the planned "researchers handed villagers cash" topic; swapped for a paper with open full text)
+Jensen & Miller, "Giffen Behavior: Theory and Evidence" (NBER w13243, Dec 2007 version; AER 2008). Read: abstract,
+introduction, experimental design, Hunan results.
+- 1,300 "urban poor" households (650 per province) in 11 county seats of Hunan and Gansu; in Hunan rice is the staple
+  (on average 64% of calories). For five months, random households got vouchers taking 0.10, 0.20 or 0.30 yuan off
+  each jin of rice (average price 1.2 yuan/jin, so up to 25% off: "up to a quarter off").
+- Result: "strong evidence" of Giffen behavior for rice in Hunan: lowering the price caused households to reduce rice
+  demand; removing the subsidy did the opposite. Caveat: in the full sample without controls the elasticity (+0.22) is
+  not significant (p = 0.14); the effect is clear for the moderately poor middle group the theory predicts (the very
+  poorest and least poor behave normally). Hence "some families" and "many families", never "families".
+- Meat: for households eating at least some meat, a 1% rise in the rice price cut meat consumption by 1.13%
+  (significant), i.e. a cheaper rice price let them buy more meat ("a little meat").
+- Marshall publicized the Giffen idea in 1895, with no convincing real-world evidence until this study ("over a hundred
+  years"). The 1895 date on screen comes from the paper.
+
+## c15-adviser (replaces the planned "five funds, split five ways" topic; swapped for a paper with open full text)
+Mullainathan, Noeth & Schoar, "The Market for Financial Advice: An Audit Study" (NBER w17929, 2012). Read: abstract,
+introduction, design, results section 4.2.
+- Trained auditors (actors posing as clients) made 284 visits to retail financial advisers (banks, brokerages,
+  advisory firms) in the Boston/Cambridge area in 2008; four randomly assigned portfolios.
+- Index scenario (49 visits): a diversified, low-fee portfolio of index funds and bonds, "closest to an allocation
+  recommended in most finance textbooks".
+- Advisers' initial reaction was most likely to be positive for the index portfolio (24.4%, vs 16.5% returns-chasing,
+  12.9% company stock) ("at first, advisers praised it more than any other portfolio").
+- Yet they suggested changing the strategy in 85.4% of index-portfolio cases (vs 59.2% for returns-chasing) and
+  supported it only 2.4% of the time ("eighty-five percent of those visits, they said to change it").
+- Across all visits advisers encouraged actively managed funds in about 50% and index funds in 7.5% (21 visits);
+  "usually toward actively managed funds, with higher fees" summarizes the authors' finding of a bias toward active
+  management. Advisers in the study are mostly paid on the fees they generate ("ask how the adviser gets paid").
+- US retail market, 2008; small cells (49 index visits). Hat and sunglasses are a visual device.
