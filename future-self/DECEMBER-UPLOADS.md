@@ -21,7 +21,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 5 | Fri 11 Dec | 80% chose the smaller prize. Then FLIPPED. | ready |
 | 6 | Sat 12 Dec | Paid more? They didn't USE it more. | ready |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
-| 14 | Sun 20 Dec | 60 cents scared off 60% of them. | rendering |
+| 14 | Sun 20 Dec | 60 cents scared off 60% of them. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
 | 22 | Mon 28 Dec | 61% paid more. For NOTHING. | ready |
