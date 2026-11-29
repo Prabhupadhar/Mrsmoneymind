@@ -18,6 +18,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 2 | Tue 8 Dec | Show the minimum. They repay 43% LESS. | ready |
 | 3 | Wed 9 Dec | Cross 80,000 miles. Lose about $200. | ready |
 | 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
+| 5 | Fri 11 Dec | 80% chose the smaller prize. Then FLIPPED. | rendering |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
@@ -124,3 +125,14 @@ Source: Lacetera, Pope & Sydnor, Heuristic Thinking and Limited Attention in the
 
 #money #psychology #cars
 **Tags:** used cars, left digit bias, car prices, money psychology, behavioral economics
+
+## 5. Fri 11 Dec, 13:00: c05-sure
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c05-sure/c05-sure.mp4
+**Title:** 80% chose the smaller prize. Then FLIPPED. #money
+**Description:**
+Kahneman and Tversky asked 95 people: a sure 3,000 (Israeli pounds, about a month's family income), or an 80% chance at 4,000? 80% took the sure thing, though the gamble averaged 3,200. Then both chances were cut to a quarter: 25% for 3,000 or 20% for 4,000. Now 65% took the bigger prize. Certainty pulls hard. Hypothetical choices. Sure thing or gamble? Tell me SURE or GAMBLE.
+
+Source: Kahneman & Tversky, Prospect Theory: An Analysis of Decision under Risk (Econometrica, 1979).
+
+#money #psychology #shorts
+**Tags:** certainty effect, prospect theory, decision making, money psychology, behavioral economics

@@ -354,3 +354,11 @@ Read: abstract, introduction and results summary in full; the formal model secti
   $10 less than cars with 79,800-79,899. Drops at each 10,000-mile threshold (10k to 100k) on the order of $150-$200.
 - Large volume spikes in cars brought to auction just before 10,000-mile thresholds (volume chart on screen is
   illustrative, no numbers). Bars in the price scene show only the paper's differences (+$10, -$210), heights illustrative.
+
+## c05-sure: Kahneman & Tversky, "Prospect Theory: An Analysis of Decision under Risk" (Econometrica 47(2), 1979)
+Read: method and the "Certainty, Probability, and Possibility" section (the Short uses only Problems 3 and 4).
+- Hypothetical questionnaire choices by students and university faculty (Israel; similar pattern in Stockholm and Michigan).
+  Amounts in Israeli pounds; the median net monthly family income was about 3,000 pounds.
+- Problem 3 (N=95): (4,000 with p .80) chosen by 20%, 3,000 for sure by 80%.
+- Problem 4 (N=95): (4,000, .20) chosen by 65%, (3,000, .25) by 35%.
+- Expected value of the gamble in Problem 3: 0.8 x 4,000 = 3,200 (arithmetic, stated on screen as "averaged 3,200").

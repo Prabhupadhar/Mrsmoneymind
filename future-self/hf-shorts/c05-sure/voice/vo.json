@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Eighty percent chose the smaller prize. Then they flipped.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 2.256
+ },
+ {
+  "text": "Pick one: a sure three thousand, or an eighty percent shot at four thousand?",
+  "mood": "curious",
+  "start": 2.556,
+  "end": 6.069
+ },
+ {
+  "text": "Kahneman and Tversky asked ninety-five people in Israel. Three thousand pounds was about a month's family income.",
+  "mood": "neutral",
+  "start": 6.369,
+  "end": 12.717
+ },
+ {
+  "text": "Eighty percent took the sure thing, though the gamble was worth more on average.",
+  "mood": "neutral",
+  "start": 13.067,
+  "end": 16.547
+ },
+ {
+  "text": "Then they cut both chances to a quarter: twenty-five percent for three thousand, or twenty percent for four.",
+  "mood": "curious",
+  "start": 16.897,
+  "end": 22.114
+ },
+ {
+  "text": "Now sixty-five percent took the bigger prize.",
+  "mood": "shocked",
+  "start": 22.614,
+  "end": 24.756
+ },
+ {
+  "text": "Once nothing was certain, certainty stopped pulling.",
+  "mood": "curious",
+  "start": 25.106,
+  "end": 27.268
+ },
+ {
+  "text": "So when a sure thing feels great, check what it's really worth.",
+  "mood": "warm",
+  "start": 27.618,
+  "end": 30.387
+ },
+ {
+  "text": "That's why eighty percent chose the smaller prize.",
+  "mood": "warm",
+  "start": 30.737,
+  "end": 33.216
+ }
+]
