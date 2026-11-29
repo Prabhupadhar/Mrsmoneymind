@@ -20,7 +20,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
 | 5 | Fri 11 Dec | 80% chose the smaller prize. Then FLIPPED. | ready |
 | 6 | Sat 12 Dec | Paid more? They didn't USE it more. | ready |
-| 7 | Sun 13 Dec | One warm week. Convertible sales JUMPED. | rendering |
+| 7 | Sun 13 Dec | One warm week. Convertible sales JUMPED. | ready |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
 | 14 | Sun 20 Dec | 60 cents scared off 60% of them. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
