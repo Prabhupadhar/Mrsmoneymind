@@ -33,6 +33,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
 | 18 | Thu 24 Dec | Your friend invested. You want in. | ready |
 | 19 | Fri 25 Dec | Free cash. Alcohol didn't go up. | ready |
+| 20 | Sat 26 Dec | Best day to earn? They quit early. | ready |
 | 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
 | 22 | Mon 28 Dec | 61% paid more. For NOTHING. | ready |
 | 24 | Wed 30 Dec | 131 countries. Richer ones were MORE satisfied. | ready |
@@ -280,3 +281,14 @@ Source: Haushofer & Shapiro, The Short-Term Impact of Unconditional Cash Transfe
 
 #money #giving #psychology
 **Tags:** cash transfers, giving, poverty, money psychology, economics
+
+## 20. Sat 26 Dec, 13:00: c20-cabs
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c20-cabs/c20-cabs.mp4
+**Title:** Best day to earn? They quit early. #money
+**Description:**
+Economists studied thousands of New York cab drivers' trip sheets. Drivers rent the cab for a 12-hour shift and choose when to quit. On rainy, busy days every hour pays more, but on those days drivers worked fewer hours. Many seemed to aim for a daily income target, then go home. Simply driving the same hours every day would have earned them about 5% more. Hit your target, then stop? YES or NO?
+
+Source: Camerer, Babcock, Loewenstein & Thaler, Labor Supply of New York City Cabdrivers: One Day at a Time (Quarterly Journal of Economics, 1997).
+
+#money #work #psychology
+**Tags:** income target, gig work, taxi drivers, money psychology, behavioral economics

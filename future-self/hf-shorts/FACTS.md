@@ -513,3 +513,19 @@ on expenditure and alcohol/tobacco. Numbers are from that version.
   also found no treatment effect ("no increase", "NO RISE" on screen).
 - Metal-roof ownership up 23 percentage points over a control mean of 16%.
 - The bottle, cigarette and huts are illustrative.
+
+## c20-cabs (replaces the planned "raise that loses money" topic; Shafir, Diamond & Tversky's PDF text layer is unreadable)
+Camerer, Babcock, Loewenstein & Thaler, "Labor Supply of New York City Cab Drivers: One Day at a Time" (Caltech Social
+Science Working Paper 960, April 1996; QJE 1997). Read: abstract, introduction, discussion of income targeting and
+the fixed-hours earnings calculation.
+- Three samples of NYC trip sheets: 192 (TRIP), 1,719 from 752 drivers (TLC1), 712 usable of 750 (TLC2)
+  ("thousands of trip sheets").
+- Most drivers rent the cab for a fixed fee for a 12-hour shift and choose when to quit.
+- Wages are high on days with demand shocks such as rain and conventions ("rainy, busy days").
+- Wage elasticity of hours is negative: about -0.5, close to -1 with the instrument; hours fall as the day's hourly
+  wage rises ("pay up, hours down"). Experienced drivers are closer to zero (not mentioned on screen).
+- Some drivers told the authors they quit on reaching a daily income target; the paper interprets the pattern as
+  income targeting ("many seemed to aim for a daily target").
+- Driving the same number of hours every day (their own average) would have raised earnings by 5.0% on average.
+- Later research (e.g. Farber 2005, 2015) disputes how widespread income targeting is; the wording stays at
+  "seemed". Bar heights are illustrative.
