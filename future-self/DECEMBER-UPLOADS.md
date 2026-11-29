@@ -16,7 +16,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 |---|---|---|---|
 | 1 | Mon 7 Dec | $45 in fees. Then $270. | ready |
 | 2 | Tue 8 Dec | Show the minimum. They repay 43% LESS. | ready |
-| 3 | Wed 9 Dec | Cross 80,000 miles. Lose about $200. | rendering |
+| 3 | Wed 9 Dec | Cross 80,000 miles. Lose about $200. | ready |
 | 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
 | 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
 | 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
