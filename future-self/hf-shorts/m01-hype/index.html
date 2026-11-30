@@ -81,22 +81,29 @@ function draw(t) {
   s += '<path d="M-80,' + gy(-80) + ' L' + EDGE + ',' + gy(EDGE) + ' L' + EDGE + ',1920 L-80,1920Z" fill="url(#land)"/>';
   s += '<path d="M-80,' + gy(-80) + ' L' + EDGE + ',' + gy(EDGE) + '" stroke="#e8b54a" stroke-width="4" filter="url(#glow)"/>';
   s += '<path d="M' + EDGE + ',' + gy(EDGE) + ' L' + (EDGE + 6) + ',1920" stroke="#2c2c2c" stroke-width="3"/><circle cx="' + EDGE + '" cy="' + gy(EDGE) + '" r="7" fill="#e8b54a" filter="url(#glow)"/>';
-  var price = Math.round(120 * Math.pow(980 / 120, cl(t / 8.6, 0, 1)));
-  s += '<text x="' + (EDGE + 40) + '" y="' + (gy(EDGE) - 470) + '" text-anchor="start" font-family="Inter" font-weight="600" font-size="44" fill="#e8b54a" letter-spacing="2">$' + price + '</text>';
+  var up = Math.round(120 * Math.pow(980 / 120, cl(t / 4.8, 0, 1))), cr = sm(4.8, 5.3, t), price = Math.round(mix(up, 96, cr));
+  var pc = cr > .5 ? '#8a8a8a' : '#e8b54a';
+  s += '<text x="' + (EDGE + 40) + '" y="' + (gy(EDGE) - 470) + '" text-anchor="start" font-family="Inter" font-weight="600" font-size="44" fill="' + pc + '" letter-spacing="2">$' + price + '</text>';
   s += '<text x="' + (EDGE + 42) + '" y="' + (gy(EDGE) - 526) + '" text-anchor="start" font-family="Inter" font-weight="500" font-size="20" fill="#7a6a48" letter-spacing="5">PRICE</text>';
+  s += '<text x="' + (EDGE + 42) + '" y="' + (gy(EDGE) - 424) + '" text-anchor="start" font-family="Inter" font-weight="600" font-size="24" fill="#8a8a8a" letter-spacing="3" opacity="' + sm(5.1, 5.4, t).toFixed(2) + '">−90%</text>';
   // crowd behind the hero
   for (var i = 0; i < CROWD.length; i++) { var c = CROWD[i], a = crowdAt(c, t);
     if (a.op <= 0 || a.x < -200) continue;
     s += fig(a.x, a.y, S, pose(a.ph, a.walk, 1 - a.fall, a.fall), c.c, a.rot, a.op, c.f, 1 - a.fall, false); }
   // hero in front, warm and glowing once he stops
-  var hj = pose(hr.ph, hr.walk, hr.phone, 0), hc = lit > .5 ? '#f3eee4' : '#8d8a84';
+  var hj = pose(hr.ph, hr.walk, hr.phone, 0), rz = sm(5.3, 5.8, t);
+  hj.ha = [mix(hj.ha[0], .17, rz), mix(hj.ha[1], -.64, rz)]; hj.ea = [mix(hj.ea[0], .11, rz), mix(hj.ea[1], -.54, rz)];
+  var hc = lit > .5 ? '#f3eee4' : '#8d8a84';
   s += '<g' + (lit > .3 ? ' filter="url(#glow)"' : '') + '>' + fig(hr.x, hr.y, S * 1.06, hj, lit > .02 ? 'rgb(' + Math.round(mix(110, 243, lit)) + ',' + Math.round(mix(108, 238, lit)) + ',' + Math.round(mix(104, 228, lit)) + ')' : '#6e6c68', 0, 1, null, hr.phone, true) + '</g>';
+  if (rz > 0.01) { var cx = hr.x + hj.ha[0] * S * 1.06 + 14, cy = hr.y + hj.ha[1] * S * 1.06 - 10;
+    s += '<g opacity="' + rz.toFixed(2) + '" filter="url(#glow)"><circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (26 + 6 * rz).toFixed(1) + '" fill="#e8b54a"/><circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (17 + 4 * rz).toFixed(1) + '" fill="none" stroke="#fff3cf" stroke-width="3" opacity=".7"/></g>'; }
   // labels
   s += '<text x="200" y="' + (gy(200) - S - 50).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="500" font-size="26" fill="#6d6d6d" letter-spacing="6" opacity="' + sm(0.2, 0.6, t).toFixed(2) + '">BUYS THE HYPE</text>';
-  s += '<text x="' + (hr.x + 10).toFixed(0) + '" y="' + (hr.y - S * 1.06 - 70).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" fill="#e8b54a" letter-spacing="6" opacity="' + sm(2.0, 2.4, t).toFixed(2) + '">ASKS WHY</text>';
+  s += '<text x="' + (hr.x + 10).toFixed(0) + '" y="' + (hr.y - S * 1.06 - 70).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" fill="#e8b54a" letter-spacing="6" opacity="' + (sm(2.0, 2.4, t) * (1 - sm(5.2, 5.4, t))).toFixed(2) + '">ASKS WHY</text>';
+  s += '<text x="' + (hr.x + 10).toFixed(0) + '" y="' + (hr.y - S * 1.06 - 70).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" fill="#e8b54a" letter-spacing="6" opacity="' + sm(5.5, 5.8, t).toFixed(2) + '">KEPT HIS MONEY</text>';
   // caption: line 1 from frame 0, gold payoff at 11 s
   s += '<text x="540" y="330" text-anchor="middle" font-family="Inter Display" font-weight="300" font-size="56" fill="#f1ede4" letter-spacing="1">Everyone was buying.</text>';
-  var p = sm(5.6, 6.1, t);
+  var p = sm(6.0, 6.5, t);
   s += '<text x="540" y="' + (408 + 14 * (1 - p)).toFixed(0) + '" text-anchor="middle" font-family="Inter Display" font-weight="500" font-size="56" fill="#e8b54a" letter-spacing="1" opacity="' + p.toFixed(2) + '">That’s why it was expensive.</text>';
   document.getElementById("scene").innerHTML = s;
   var z = 1 + .04 * (t / D); document.getElementById("cam").setAttribute("transform", "translate(" + (540 - 540 * z).toFixed(1) + "," + (1000 - 1000 * z).toFixed(1) + ") scale(" + z.toFixed(4) + ")");
