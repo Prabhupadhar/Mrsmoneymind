@@ -304,3 +304,16 @@ Source: Ashraf, Karlan & Yin, Tying Odysseus to the Mast: Evidence from a Commit
 
 #money #saving #psychology
 **Tags:** commitment savings, saving money, self control, money psychology, behavioral economics
+
+---
+## Wordless series (test): w03-payfirst, post when you like (good at 18:00 IST)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/w03-payfirst/w03-payfirst.mp4
+**Title:** Same paycheck. Different order. #money
+**Description:**
+Two people, same paycheck. One saves what's left. One pays himself first. Five years later, the same $2,500 car repair hits both. Which one are you? TOP or BOTTOM? Send this to someone who just got paid.
+
+Illustration only: saving $20 vs $300 a month for 5 years. Not financial advice.
+
+#money #savingmoney #shorts
+**Tags:** pay yourself first, saving money, emergency fund, budgeting, money habits
+**Tip:** this one has its own music. If you'd rather use a trending sound, lower the original audio in the Shorts editor and add one.
