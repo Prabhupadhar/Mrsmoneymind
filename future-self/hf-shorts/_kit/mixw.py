@@ -39,6 +39,17 @@ for e in E['ev']:
     if ty == 'stage': add(fo, whoosh(.45, .22), t, 1, .2); add(fo, thump(.35, 60)[:int(.4 * SR)], t + .05, 1, 0)
     elif ty == 'pop': add(fo, pop(.25), t, 1, e.get('pan', 0))
     elif ty == 'reveal': add(fo, whoosh(.8, .25), t - .3, 1, 0)
+# earshot (or any) wav files: 'beds' loop under everything, 'sfx' events play once
+def wav(f):
+    x, sr = sf.read(os.path.join(D, f), dtype='float32'); x = x.mean(1) if x.ndim > 1 else x
+    if sr != SR:
+        import soxr; x = soxr.resample(x, sr, SR)
+    return x
+for b in E.get('beds', []):
+    x = wav(b['file']); x = np.tile(x, N // len(x) + 1)[:N] * b.get('gain', .15)
+    r = np.minimum(1, np.arange(N) / (.6 * SR)); add(fo, x * r, 0, 1, 0)
+for e in E['ev']:
+    if e['type'] == 'sfx' and e['t'] < DUR: add(fo, wav(e['file']) * e.get('v', .5), e['t'], 1, e.get('pan', 0))
 fade = np.ones(N); n = int(1.5 * SR); fade[-n:] = np.linspace(1, 0, n)
 mix = (mu * .8 + fo * .6) * fade[:, None]
 mix = limit(mix / (np.abs(mix).max() + 1e-9) * .85, ceil=.89)
