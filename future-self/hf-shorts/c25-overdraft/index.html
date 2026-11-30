@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 88px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="32" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="32" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s4" class="scene"><g id="c4"></g></g>
+    <g id="s5" class="scene"><g id="c5"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s7" class="scene"><g id="c7"></g></g>
+    <g id="s8" class="scene"><g id="c8"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t5" class="cap t clip" data-start="0" data-duration="32"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+function survey(id, hi) { var q = ""; for (var i = 0; i < 4; i++) q += '<g transform="translate(-170,' + (-70 + i * 70) + ')"><rect x="0" y="-22" width="40" height="40" rx="6" fill="#fff" stroke="#1a120c" stroke-width="5"/>' + (i == 2 && hi ? '<rect class="hl" x="56" y="-26" width="290" height="48" rx="8" fill="#ffd23b"/>' : '') + '<rect x="64" y="-8" width="' + (i == 2 && hi ? 270 : 200 + (i % 2) * 60) + '" height="14" fill="#9a8a7a"/><path class="ck" d="M6,-2 L18,12 L36,-14" fill="none" stroke="#1a8a4a" stroke-width="8" opacity="0"/></g>';
+  return '<g id="' + id + '"><rect x="-220" y="-200" width="440" height="400" rx="16" fill="#efe8da" stroke="#1a120c" stroke-width="7"/><rect x="-80" y="-224" width="160" height="50" rx="10" fill="#8a6a4a" stroke="#1a120c" stroke-width="5"/><text y="-130" text-anchor="middle" class="ar" font-size="34" fill="#1a120c">BANKING SURVEY</text>' + q + '</g>'; }
+function fee(id) { return '<g id="' + id + '"><rect x="-200" y="-110" width="400" height="220" rx="14" fill="#fff" stroke="#1a120c" stroke-width="7"/><rect x="-200" y="-110" width="400" height="60" rx="14" fill="#c2273a"/><text y="-68" text-anchor="middle" class="ar" font-size="30" fill="#fff">YOUR BANK</text><text y="30" text-anchor="middle" class="lk" font-size="58" fill="#c2273a" stroke-width="0">OVERDRAFT FEE</text></g>'; }
+
+// ---------- S1 HOOK: survey vs fee ----------
+K.add("#c1", bg("b1", "#0c2a5a", "#030407", ".5", ".55") +
+  '<g transform="translate(300,800) scale(.85)">' + survey("sv1", false) + '</g>' +
+  '<g transform="translate(780,820) scale(.75)">' + fee("fe1") + '<g id="x1" opacity="0"><line x1="-220" y1="-130" x2="220" y2="130" stroke="#7dff9a" stroke-width="22" stroke-linecap="round"/><line x1="220" y1="-130" x2="-220" y2="130" stroke="#7dff9a" stroke-width="22" stroke-linecap="round"/></g></g>' +
+  actor("a1", 540, 1300, 0.8, { light: [0, -1], rim: "#8ab4ff" }, { shock: { lid: 0.02, brow: -0.5, mouth: "o", pupil: 9, look: [0, -26] } }, "shock"));
+K.show(tl, "#s1", 0);
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "answer a few questions. <b>pay fewer fees.</b>", V[1] - 0.25);
+tl.to("#sv1 .ck", { opacity: 1, duration: 0.1, stagger: 0.18 }, 0.1);
+K.pop(tl, "#x1", 1.0, 0.4);
+react("a1", 1.1); breathe("a1", 0, V[1]);
+
+// ---------- S2: you know fees exist, you still pay ----------
+K.add("#c2", bg("b2", "#4a0a18", "#060407", ".5", ".5") + '<g transform="translate(540,1360)">' + fee("fe2") + '</g>' +
+  actor("a2", 540, 860, 1.05, { light: [0, 1], rim: "#ff7a8a" }, { meh: { lid: 0.35, brow: 0.5, mouth: "frown", look: [0, 26] } }, "meh"));
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+tl.fromTo("#fe2", { y: 300, opacity: 0, rotation: 8 }, { y: 0, opacity: 1, rotation: -3, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, V[1] + 0.2);
+breathe("a2", V[1], V[2]); blink("a2", V[1] + 1.5);
+
+// ---------- S3: thousands of accounts, every transaction, up to 3 years ----------
+var rows = ""; for (var i = 0; i < 12; i++) rows += '<g class="rw"><rect x="200" y="' + (500 + i * 52) + '" width="680" height="40" rx="6" fill="' + (i % 2 ? "#2a3a5a" : "#22304a") + '"/><rect x="220" y="' + (515 + i * 52) + '" width="' + (180 + (i * 53) % 200) + '" height="10" fill="#8ab4ff"/><text x="860" y="' + (530 + i * 52) + '" text-anchor="end" class="ar" font-size="26" fill="' + (i % 3 ? "#7dff9a" : "#ff7a8a") + '">' + (i % 3 ? "+" : "−") + '$' + (12 + (i * 37) % 90) + '</text></g>';
+K.add("#c3", bg("b3", "#0c2a5a", "#030407", ".5", ".45") + rows +
+  '<text id="th" x="540" y="1250" text-anchor="middle" class="lk" font-size="84" fill="#fff" stroke-width="10" opacity="0">THOUSANDS OF ACCOUNTS</text>' +
+  '<text id="y3" x="540" y="1350" text-anchor="middle" class="ar" font-size="48" fill="#ffd27a" opacity="0">up to 3 years each</text>');
+xf("#s2", "#s3", V[2] - 0.3, V[3] - V[2] + 0.6);
+tl.fromTo(".rw", { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.2, stagger: 0.08, ease: "power2.out", immediateRender: false }, V[2] + 0.1);
+K.pop(tl, "#th", V[2] + 1.2, 0.5); K.pop(tl, "#y3", V[2] + 3.4, 0.5);
+
+// ---------- S4: paid online surveys ----------
+K.add("#c4", bg("b4", "#3a2a10", "#050403", ".5", ".45") +
+  '<g transform="translate(540,820)"><g id="lap"><rect x="-300" y="-200" width="600" height="380" rx="20" fill="#1a1a22" stroke="#e6dccb" stroke-width="8"/><rect x="-360" y="180" width="720" height="40" rx="10" fill="#c9c0b0" stroke="#1a120c" stroke-width="5"/><g transform="translate(0,-10) scale(.75)">' + survey("sv4", false) + '</g></g></g>' +
+  '<g transform="translate(860,1100)"><g id="coin" opacity="0"><circle r="70" fill="#ffd23b" stroke="#1a120c" stroke-width="7"/><text y="26" text-anchor="middle" class="lk" font-size="80" fill="#1a120c">$</text></g></g>' +
+  actor("a4", 300, 1350, 0.6, { light: [1, -1], rim: "#ffd27a" }, { ok: { lid: 0.2, brow: 0.1, mouth: "smile", look: [26, -26] } }, "ok"));
+xf("#s3", "#s4", V[3] - 0.3, V[4] - V[3] + 0.6);
+tl.fromTo("#lap", { y: 300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, V[3] + 0.1);
+K.pop(tl, "#coin", V[3] + 1.2, 0.5);
+breathe("a4", V[3], V[4]);
+
+// ---------- S5: a few overdraft questions slipped in ----------
+K.add("#c5", bg("b5", "#0c2a5a", "#030407", ".5", ".45") + '<g transform="translate(540,860) scale(1.5)">' + survey("sv5", true) + '</g>' +
+  '<g id="lbl" opacity="0"><rect x="250" y="1260" width="580" height="100" rx="50" fill="#ffd23b" stroke="#1a120c" stroke-width="6"/><text x="540" y="1328" text-anchor="middle" class="lk" font-size="54" fill="#1a120c">"OVERDRAFT FEES?"</text></g>');
+xf("#s4", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
+tl.fromTo("#sv5 .hl", { scaleX: 0, svgOrigin: "56 0" }, { scaleX: 1, svgOrigin: "56 0", duration: 0.5, ease: "power2.out", immediateRender: false }, V[4] + 1.0);
+K.pop(tl, "#lbl", V[4] + 1.4, 0.5);
+
+// ---------- S6 TWIST: fee chance down about an eighth ----------
+K.add("#c6", bg("b6", "#0c4a2a", "#030605", ".5", ".45") +
+  '<text x="540" y="470" text-anchor="middle" class="ar" font-size="44" fill="#e6dccb">CHANCE OF A FEE THAT MONTH</text>' +
+  '<g transform="translate(540,830)"><circle r="230" fill="#c2273a" stroke="#1a120c" stroke-width="8"/><path id="sl" d="M0,0 L0,-230 A230,230 0 0,1 162.6,-162.6Z" fill="#7dff9a" stroke="#1a120c" stroke-width="8"/></g>' +
+  '<text id="e8" x="540" y="1200" text-anchor="middle" class="lk" font-size="120" fill="#7dff9a" stroke-width="12" opacity="0">−1/8</text>' +
+  actor("a6", 540, 1470, 0.55, { light: [0, -1], rim: "#9affc0" }, { look: { lid: 0.2, brow: 0, mouth: "flat", look: [0, -26] }, wide: { lid: 0.0, brow: -0.6, mouth: "o", look: [0, -26], pupil: 8 } }, "look"));
+xf("#s5", "#s6", V[5] - 0.3, V[6] - V[5] + 0.6);
+tl.fromTo("#sl", { x: 0, y: 0 }, { x: 90, y: -90, duration: 0.5, ease: "back.out(2)", immediateRender: false }, V[5] + 2.4);
+K.pop(tl, "#e8", V[5] + 2.6, 0.5);
+ex("a6", "look", "wide", V[5] + 2.6); react("a6", V[5] + 2.6); breathe("a6", V[5], V[6]);
+txt("#t2", "<b>fewer fees.</b>", V[5] + 2.8, V[6] - 0.25);
+
+// ---------- S7: each reminder works up to 2 years ----------
+var mo = ""; for (var i = 0; i < 24; i++) mo += '<rect class="mo" x="' + (150 + (i % 8) * 100) + '" y="' + (620 + Math.floor(i / 8) * 110) + '" width="80" height="90" rx="10" fill="#efe8da" stroke="#1a120c" stroke-width="5"/>';
+K.add("#c7", bg("b7", "#3a2a10", "#050403", ".5", ".45") + mo +
+  '<text id="y2" x="540" y="1100" text-anchor="middle" class="lk" font-size="110" fill="#ffd23b" stroke-width="12" opacity="0">UP TO 2 YEARS</text>' +
+  actor("a7", 540, 1400, 0.6, { light: [0, -1], rim: "#ffd27a" }, { nod: { lid: 0.2, brow: 0.2, mouth: "smile", look: [0, -26] } }, "nod"));
+xf("#s6", "#s7", V[6] - 0.3, V[7] - V[6] + 0.6);
+tl.to(".mo", { fill: "#7dff9a", duration: 0.05, stagger: 0.06 }, V[6] + 0.3);
+K.pop(tl, "#y2", V[6] + 1.6, 0.5);
+breathe("a7", V[6], V[7]);
+
+// ---------- S8: monthly reminder; loop; pill ----------
+K.add("#c8", bg("b8", "#0c2a5a", "#030407", ".5", ".6") +
+  actor("a8", 330, 1030, 0.85, { light: [1, 1], rim: "#8ab4ff" }, { firm: { lid: 0.2, brow: 0.4, mouth: "flat", look: [26, 0] }, warm: { lid: 0.15, brow: 0, mouth: "smile", look: [26, 0] } }, "firm") +
+  '<g transform="translate(800,1060)"><g id="ph8"><rect x="-130" y="-230" width="260" height="460" rx="36" fill="#1a1a22" stroke="#e6dccb" stroke-width="8"/><rect x="-108" y="-196" width="216" height="390" rx="12" fill="#2a2a36"/><g id="nt"><rect x="-96" y="-170" width="192" height="130" rx="18" fill="#3a8aff"/><text y="-118" text-anchor="middle" class="ar" font-size="26" fill="#fff">EVERY MONTH</text><text y="-74" text-anchor="middle" class="ar" font-size="26" fill="#fff">Check my fees</text></g></g></g>' +
+  '<g id="cta" opacity="0"><rect x="50" y="470" width="980" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="550" text-anchor="middle" class="ar" font-size="36" fill="#fff">Paid a bank fee this year? <tspan fill="#7dff9a">YES</tspan> / <tspan fill="#ff5a6a">NO</tspan></text></g>');
+xf("#s7", "#s8", V[7] - 0.3, D - V[7] + 0.6);
+tl.fromTo("#ph8", { y: 400, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out", immediateRender: false }, V[7] + 0.2);
+tl.fromTo("#nt", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.4, ease: "back.out(2.5)", immediateRender: false }, V[7] + 1.2);
+ex("a8", "firm", "warm", V[7] + 1.6); react("a8", V[7] + 1.7);
+txt("#t3", "a few questions. <b>fewer fees.</b>", V[8] + 0.1);
+K.pop(tl, "#cta", V[8] + 1.0, 0.6);
+breathe("a8", V[7], D); blink("a8", V[8] + 1.4);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

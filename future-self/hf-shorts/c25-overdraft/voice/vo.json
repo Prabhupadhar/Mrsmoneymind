@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Answer a few questions. Pay fewer bank fees.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 2.01
+ },
+ {
+  "text": "Overdraft fees. You know they exist. You still pay them.",
+  "mood": "curious",
+  "start": 2.31,
+  "end": 5.11
+ },
+ {
+  "text": "Researchers tracked thousands of real checking accounts, every transaction, for up to three years.",
+  "mood": "neutral",
+  "start": 5.41,
+  "end": 10.315
+ },
+ {
+  "text": "The same people took paid online surveys about banking.",
+  "mood": "neutral",
+  "start": 10.615,
+  "end": 13.306
+ },
+ {
+  "text": "Some surveys slipped in a few questions about overdraft fees. That's all.",
+  "mood": "curious",
+  "start": 13.656,
+  "end": 17.329
+ },
+ {
+  "text": "But that month, their chance of paying an overdraft fee dropped by about an eighth.",
+  "mood": "shocked",
+  "start": 17.829,
+  "end": 21.649
+ },
+ {
+  "text": "And each reminder kept working for up to two years.",
+  "mood": "curious",
+  "start": 21.999,
+  "end": 24.44
+ },
+ {
+  "text": "So this new year, set a monthly reminder to look at your fees.",
+  "mood": "warm",
+  "start": 24.79,
+  "end": 28.02
+ },
+ {
+  "text": "That's how a few questions cut bank fees.",
+  "mood": "warm",
+  "start": 28.37,
+  "end": 30.448
+ }
+]
