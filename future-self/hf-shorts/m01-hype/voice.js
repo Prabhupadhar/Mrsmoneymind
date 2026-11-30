@@ -1,1 +1,1 @@
-window.DUR=15;
+window.DUR=9;

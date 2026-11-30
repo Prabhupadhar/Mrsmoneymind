@@ -9,8 +9,8 @@
 <style>#root, html, body { background: #0c0c0c; }</style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
-  <svg id="art" class="clip" data-start="0" data-duration="15" viewBox="0 0 1080 1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="9" data-width="1080" data-height="1920">
+  <svg id="art" class="clip" data-start="0" data-duration="9" viewBox="0 0 1080 1920">
     <defs>
       <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121212"/><stop offset=".55" stop-color="#0c0c0c"/><stop offset="1" stop-color="#050505"/></linearGradient>
       <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#090909"/></linearGradient>
@@ -27,7 +27,7 @@
 </div>
 <script>
 window.__timelines = window.__timelines || {};
-var D = window.DUR, EDGE = 800, S = 380, V = 85;
+var D = window.DUR, EDGE = 800, S = 380, V = 140;
 function gy(x) { return 1560 - (x + 80) * (420 / 900); }
 function cl(v, a, b) { return Math.max(a, Math.min(b, v)); }
 function sm(e0, e1, t) { var u = cl((t - e0) / (e1 - e0), 0, 1); return u * u * (3 - 2 * u); }
@@ -60,7 +60,7 @@ function fig(x, y, s, j, col, rot, op, filt, phoneOn, glow) {
 }
 var CANDLES = ""; for (var i = 0; i < 16; i++) { var cx = 60 + i * 64, base = 1040 - i * 22 + (i % 3) * 30, h = 60 + (i * 37) % 70;
   CANDLES += '<line x1="' + cx + '" y1="' + (base - h - 25) + '" x2="' + cx + '" y2="' + (base + 25) + '" stroke="#2a2a2a" stroke-width="3"/><rect x="' + (cx - 12) + '" y="' + (base - h) + '" width="24" height="' + h + '" fill="#262626"/>'; }
-var CROWD = [{ x0: 600, c: '#5a5a5a' }, { x0: 420, c: '#5e5e5e' }, { x0: 30, c: '#5a5a5a' }, { x0: -150, c: '#555' }, { x0: -330, c: '#4d4d4d', f: 'b3' }, { x0: -520, c: '#444', f: 'b3' }];
+var CROWD = [688, 520, 366, 212, 58, -96, -250, -404, -560].map(function (x, i) { return { x0: x, c: ['#5a5a5a', '#5e5e5e', '#555'][i % 3], f: i > 6 ? 'b3' : null }; });
 function crowdAt(c, t) {
   var x = c.x0 + V * t;
   if (x <= EDGE) return { x: x, y: gy(x), rot: 0, op: 1, fall: 0, ph: x / 55, walk: 1 };
@@ -69,18 +69,21 @@ function crowdAt(c, t) {
 }
 function heroAt(t) {
   // walks with a phone, lowers it at 3.2-3.8 s, slows and stops at x=520 by 5.0 s
-  var stopT = 5.0, x0 = 180, x;
-  if (t < 3.4) x = x0 + V * t; else { var u = cl((t - 3.4) / (stopT - 3.4), 0, 1); x = x0 + V * 3.4 + (520 - x0 - V * 3.4) * (1 - (1 - u) * (1 - u)); }
-  var walk = 1 - sm(4.3, 5.0, t);
-  return { x: x, y: gy(x), ph: x / 55, walk: walk, phone: 1 - sm(3.0, 3.7, t) };
+  var stopT = 2.0, x0 = 270, x, tb = 0.6;
+  if (t < tb) x = x0 + V * t; else { var u = cl((t - tb) / (stopT - tb), 0, 1); x = x0 + V * tb + (470 - x0 - V * tb) * (1 - (1 - u) * (1 - u)); }
+  var walk = 1 - sm(1.5, 2.0, t);
+  return { x: x, y: gy(x), ph: x / 55, walk: walk, phone: 1 - sm(0.7, 1.2, t) };
 }
 function draw(t) {
   var s = '<g filter="url(#b3)" opacity=".8">' + CANDLES + '</g>';
-  var hr = heroAt(t), lit = sm(3.2, 5.0, t);
+  var hr = heroAt(t), lit = sm(1.0, 2.0, t);
   s += '<ellipse cx="' + hr.x.toFixed(0) + '" cy="' + (hr.y - 170).toFixed(0) + '" rx="330" ry="360" fill="url(#key)" opacity="' + (.25 + .75 * lit).toFixed(2) + '"/>';
   s += '<path d="M-80,' + gy(-80) + ' L' + EDGE + ',' + gy(EDGE) + ' L' + EDGE + ',1920 L-80,1920Z" fill="url(#land)"/>';
   s += '<path d="M-80,' + gy(-80) + ' L' + EDGE + ',' + gy(EDGE) + '" stroke="#e8b54a" stroke-width="4" filter="url(#glow)"/>';
   s += '<path d="M' + EDGE + ',' + gy(EDGE) + ' L' + (EDGE + 6) + ',1920" stroke="#2c2c2c" stroke-width="3"/><circle cx="' + EDGE + '" cy="' + gy(EDGE) + '" r="7" fill="#e8b54a" filter="url(#glow)"/>';
+  var price = Math.round(120 * Math.pow(980 / 120, cl(t / 8.6, 0, 1)));
+  s += '<text x="' + (EDGE + 40) + '" y="' + (gy(EDGE) - 470) + '" text-anchor="start" font-family="Inter" font-weight="600" font-size="44" fill="#e8b54a" letter-spacing="2">$' + price + '</text>';
+  s += '<text x="' + (EDGE + 42) + '" y="' + (gy(EDGE) - 526) + '" text-anchor="start" font-family="Inter" font-weight="500" font-size="20" fill="#7a6a48" letter-spacing="5">PRICE</text>';
   // crowd behind the hero
   for (var i = 0; i < CROWD.length; i++) { var c = CROWD[i], a = crowdAt(c, t);
     if (a.op <= 0 || a.x < -200) continue;
@@ -89,11 +92,11 @@ function draw(t) {
   var hj = pose(hr.ph, hr.walk, hr.phone, 0), hc = lit > .5 ? '#f3eee4' : '#8d8a84';
   s += '<g' + (lit > .3 ? ' filter="url(#glow)"' : '') + '>' + fig(hr.x, hr.y, S * 1.06, hj, lit > .02 ? 'rgb(' + Math.round(mix(110, 243, lit)) + ',' + Math.round(mix(108, 238, lit)) + ',' + Math.round(mix(104, 228, lit)) + ')' : '#6e6c68', 0, 1, null, hr.phone, true) + '</g>';
   // labels
-  s += '<text x="200" y="' + (gy(200) - S - 50).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="500" font-size="26" fill="#6d6d6d" letter-spacing="6" opacity="' + sm(0.6, 1.4, t).toFixed(2) + '">BUYS THE HYPE</text>';
-  s += '<text x="' + (hr.x + 10).toFixed(0) + '" y="' + (hr.y - S * 1.06 - 70).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" fill="#e8b54a" letter-spacing="6" opacity="' + sm(5.0, 5.8, t).toFixed(2) + '">ASKS WHY</text>';
+  s += '<text x="200" y="' + (gy(200) - S - 50).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="500" font-size="26" fill="#6d6d6d" letter-spacing="6" opacity="' + sm(0.2, 0.6, t).toFixed(2) + '">BUYS THE HYPE</text>';
+  s += '<text x="' + (hr.x + 10).toFixed(0) + '" y="' + (hr.y - S * 1.06 - 70).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" fill="#e8b54a" letter-spacing="6" opacity="' + sm(2.0, 2.4, t).toFixed(2) + '">ASKS WHY</text>';
   // caption: line 1 from frame 0, gold payoff at 11 s
   s += '<text x="540" y="330" text-anchor="middle" font-family="Inter Display" font-weight="300" font-size="56" fill="#f1ede4" letter-spacing="1">Everyone was buying.</text>';
-  var p = sm(11.0, 11.8, t);
+  var p = sm(5.6, 6.1, t);
   s += '<text x="540" y="' + (408 + 14 * (1 - p)).toFixed(0) + '" text-anchor="middle" font-family="Inter Display" font-weight="500" font-size="56" fill="#e8b54a" letter-spacing="1" opacity="' + p.toFixed(2) + '">That’s why it was expensive.</text>';
   document.getElementById("scene").innerHTML = s;
   var z = 1 + .04 * (t / D); document.getElementById("cam").setAttribute("transform", "translate(" + (540 - 540 * z).toFixed(1) + "," + (1000 - 1000 * z).toFixed(1) + ") scale(" + z.toFixed(4) + ")");
