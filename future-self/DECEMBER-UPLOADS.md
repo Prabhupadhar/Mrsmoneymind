@@ -38,6 +38,7 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 | 22 | Mon 28 Dec | 61% paid more. For NOTHING. | ready |
 | 23 | Tue 29 Dec | A money box they couldn't open. | ready |
 | 24 | Wed 30 Dec | 131 countries. Richer ones were MORE satisfied. | ready |
+| 25 | Thu 31 Dec | A few questions. Fewer bank fees. | ready |
 
 ---
 
@@ -304,6 +305,17 @@ Source: Ashraf, Karlan & Yin, Tying Odysseus to the Mast: Evidence from a Commit
 
 #money #saving #psychology
 **Tags:** commitment savings, saving money, self control, money psychology, behavioral economics
+
+## 25. Thu 31 Dec, 13:00: c25-overdraft
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c25-overdraft/c25-overdraft.mp4
+**Title:** A few questions. Fewer bank fees. #money
+**Description:**
+Economists followed the checking accounts of 7,448 people in the US for up to three years (2006-2008), every transaction and every fee. The same people sometimes took online banking surveys, and a few of those surveys slipped in a question or two about overdraft fees. In the month they took one, their chance of paying an overdraft fee fell by about 14%. The more of these surveys they took, the fewer fees they paid, for up to two years. A simple monthly reminder to look at your fees might do the same. Paid a bank fee this year? YES or NO?
+
+Source: Stango & Zinman, Limited and Varying Consumer Attention: Evidence from Shocks to the Salience of Bank Overdraft Fees (Review of Financial Studies, 2014). Observational data, not a randomized trial.
+
+#money #banking #psychology
+**Tags:** overdraft fees, bank fees, checking account, money psychology, behavioral economics
 
 ---
 ## Wordless series (test): w03-payfirst, post when you like (good at 18:00 IST)

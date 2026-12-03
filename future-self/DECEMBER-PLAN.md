@@ -37,7 +37,7 @@ Also this month:
 | 22 | Mon 28 | c22-plans | Shocking number | Bhargava, Loewenstein & Sydnor 2017, QJE |
 | 23 | Tue 29 | c23-deposit | Hack | Halpern et al. 2015, NEJM |
 | 24 | Wed 30 | c24-easterlin | Curiosity | Stevenson & Wolfers 2008, Brookings |
-| 25 | Thu 31 | c25-scarcity | Weird | Shah, Mullainathan & Shafir 2012, Science |
+| 25 | Thu 31 | c25-overdraft (replaces c25-scarcity) | Hack | Stango & Zinman 2014, RFS (built, read in full) |
 
 ---
 
@@ -305,7 +305,7 @@ Light: a globe, night lights.
 7. Money isn't everything. It isn't nothing either.
 Pill: "Would more money make you happier? YES / NO"
 
-## 25. c25-scarcity: "Being broke steals your focus."
+## 25. c25-scarcity: "Being broke steals your focus." (NOT built: replaced by c25-overdraft, see `hf-shorts/FACTS.md`)
 Light: a tunnel, cold blue.
 1. Running low makes you focus, and also blinds you.
 2. You're short this month, so you only see this month.

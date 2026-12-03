@@ -19,8 +19,8 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="32" data-width="1080" data-height="1920" data-motion-blur="on">
-  <svg id="art" class="clip" data-start="0" data-duration="32" viewBox="0 0 1080 1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="33" viewBox="0 0 1080 1920">
     <defs>
       <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
     </defs>
@@ -35,11 +35,11 @@
     <g id="s8" class="scene"><g id="c8"></g></g>
     <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
   </svg>
-  <div id="t1" class="cap t clip" data-start="0" data-duration="32"></div>
-  <div id="t2" class="cap t clip" data-start="0" data-duration="32"></div>
-  <div id="t3" class="cap t clip" data-start="0" data-duration="32"></div>
-  <div id="t4" class="cap t clip" data-start="0" data-duration="32"></div>
-  <div id="t5" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="33"></div>
+  <div id="t5" class="cap t clip" data-start="0" data-duration="33"></div>
 </div>
 <script>
 window.__timelines = window.__timelines || {};
@@ -77,10 +77,10 @@ xf("#s2", "#s3", V[2] - 0.3, V[3] - V[2] + 0.6);
 tl.fromTo(".rw", { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.2, stagger: 0.08, ease: "power2.out", immediateRender: false }, V[2] + 0.1);
 K.pop(tl, "#th", V[2] + 1.2, 0.5); K.pop(tl, "#y3", V[2] + 3.4, 0.5);
 
-// ---------- S4: paid online surveys ----------
+// ---------- S4: online surveys (entry into a prize draw) ----------
 K.add("#c4", bg("b4", "#3a2a10", "#050403", ".5", ".45") +
   '<g transform="translate(540,820)"><g id="lap"><rect x="-300" y="-200" width="600" height="380" rx="20" fill="#1a1a22" stroke="#e6dccb" stroke-width="8"/><rect x="-360" y="180" width="720" height="40" rx="10" fill="#c9c0b0" stroke="#1a120c" stroke-width="5"/><g transform="translate(0,-10) scale(.75)">' + survey("sv4", false) + '</g></g></g>' +
-  '<g transform="translate(860,1100)"><g id="coin" opacity="0"><circle r="70" fill="#ffd23b" stroke="#1a120c" stroke-width="7"/><text y="26" text-anchor="middle" class="lk" font-size="80" fill="#1a120c">$</text></g></g>' +
+  '<g transform="translate(860,1100)"><g id="coin" opacity="0"><rect x="-110" y="-60" width="220" height="120" rx="14" fill="#ffd23b" stroke="#1a120c" stroke-width="7"/><line x1="-55" y1="-60" x2="-55" y2="60" stroke="#1a120c" stroke-width="5" stroke-dasharray="10 8"/><text x="28" y="-4" text-anchor="middle" class="ar" font-size="30" fill="#1a120c">PRIZE</text><text x="28" y="34" text-anchor="middle" class="ar" font-size="30" fill="#1a120c">DRAW</text></g></g>' +
   actor("a4", 300, 1350, 0.6, { light: [1, -1], rim: "#ffd27a" }, { ok: { lid: 0.2, brow: 0.1, mouth: "smile", look: [26, -26] } }, "ok"));
 xf("#s3", "#s4", V[3] - 0.3, V[4] - V[3] + 0.6);
 tl.fromTo("#lap", { y: 300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, V[3] + 0.1);
@@ -94,11 +94,11 @@ xf("#s4", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
 tl.fromTo("#sv5 .hl", { scaleX: 0, svgOrigin: "56 0" }, { scaleX: 1, svgOrigin: "56 0", duration: 0.5, ease: "power2.out", immediateRender: false }, V[4] + 1.0);
 K.pop(tl, "#lbl", V[4] + 1.4, 0.5);
 
-// ---------- S6 TWIST: fee chance down about an eighth ----------
+// ---------- S6 TWIST: fee chance down about 14% ----------
 K.add("#c6", bg("b6", "#0c4a2a", "#030605", ".5", ".45") +
   '<text x="540" y="470" text-anchor="middle" class="ar" font-size="44" fill="#e6dccb">CHANCE OF A FEE THAT MONTH</text>' +
-  '<g transform="translate(540,830)"><circle r="230" fill="#c2273a" stroke="#1a120c" stroke-width="8"/><path id="sl" d="M0,0 L0,-230 A230,230 0 0,1 162.6,-162.6Z" fill="#7dff9a" stroke="#1a120c" stroke-width="8"/></g>' +
-  '<text id="e8" x="540" y="1200" text-anchor="middle" class="lk" font-size="120" fill="#7dff9a" stroke-width="12" opacity="0">−1/8</text>' +
+  '<g transform="translate(540,830)"><circle r="230" fill="#c2273a" stroke="#1a120c" stroke-width="8"/><path id="sl" d="M0,0 L0,-230 A230,230 0 0,1 177.2,-146.6Z" fill="#7dff9a" stroke="#1a120c" stroke-width="8"/></g>' +
+  '<text id="e8" x="540" y="1200" text-anchor="middle" class="lk" font-size="120" fill="#7dff9a" stroke-width="12" opacity="0">−14%</text>' +
   actor("a6", 540, 1470, 0.55, { light: [0, -1], rim: "#9affc0" }, { look: { lid: 0.2, brow: 0, mouth: "flat", look: [0, -26] }, wide: { lid: 0.0, brow: -0.6, mouth: "o", look: [0, -26], pupil: 8 } }, "look"));
 xf("#s5", "#s6", V[5] - 0.3, V[6] - V[5] + 0.6);
 tl.fromTo("#sl", { x: 0, y: 0 }, { x: 90, y: -90, duration: 0.5, ease: "back.out(2)", immediateRender: false }, V[5] + 2.4);
@@ -106,7 +106,7 @@ K.pop(tl, "#e8", V[5] + 2.6, 0.5);
 ex("a6", "look", "wide", V[5] + 2.6); react("a6", V[5] + 2.6); breathe("a6", V[5], V[6]);
 txt("#t2", "<b>fewer fees.</b>", V[5] + 2.8, V[6] - 0.25);
 
-// ---------- S7: each reminder works up to 2 years ----------
+// ---------- S7: more surveys, fewer fees, up to 2 years ----------
 var mo = ""; for (var i = 0; i < 24; i++) mo += '<rect class="mo" x="' + (150 + (i % 8) * 100) + '" y="' + (620 + Math.floor(i / 8) * 110) + '" width="80" height="90" rx="10" fill="#efe8da" stroke="#1a120c" stroke-width="5"/>';
 K.add("#c7", bg("b7", "#3a2a10", "#050403", ".5", ".45") + mo +
   '<text id="y2" x="540" y="1100" text-anchor="middle" class="lk" font-size="110" fill="#ffd23b" stroke-width="12" opacity="0">UP TO 2 YEARS</text>' +

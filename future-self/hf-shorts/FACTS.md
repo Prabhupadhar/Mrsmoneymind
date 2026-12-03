@@ -542,3 +542,29 @@ Ashraf, Karlan & Yin, "Tying Odysseus to the Mast: Evidence from a Commitment Sa
   (abstract; the text's estimate is 82.5%); for those who opened it, 337% ("that group had eighty percent more").
 - "They knew future them would be tempted": the paper links take-up (among women) to hyperbolic time preferences,
   i.e. a demand for commitment; the line paraphrases that motive. Bar heights illustrative.
+
+## c25-overdraft (replaces the planned Shah, Mullainathan & Shafir 2012 scarcity topic; source drafted on 30 Nov)
+Stango & Zinman, "Limited and Varying Consumer Attention: Evidence from Shocks to the Salience of Bank Overdraft Fees"
+(NBER Working Paper 17028, May 2011, revised Nov 2013; Review of Financial Studies 2014). Read in full (working paper).
+- Lightspeed Research panel: 7,448 panelists with an active checking account, 102,334 panelist-months, Feb 2006 -
+  Dec 2008; every transaction, balance and fee observed ("thousands of real checking accounts, every transaction, up to
+  three years").
+- Panelists are paid for access to their accounts; periodic online surveys (about 60 questions on financial services)
+  are compensated by entry into a **prize lottery**. The draft said "paid online surveys"; changed to "online surveys"
+  in the voice and a "PRIZE DRAW" ticket on screen.
+- Six of 21 surveys asked overdraft-related questions; in five of them overdraft questions were 5% of the survey or
+  less ("slipped in a few questions about overdraft fees"). The click-through screen did not reveal the topic.
+- Immediate effect, preferred spec (Table 4 col. 5): -0.037 (p = 0.06) on a mean of 0.26, "a 14% reduction" in the
+  chance of any overdraft fee in the survey month ("dropped about fourteen percent", "-14%" on screen). The intro
+  states the same 3.7 points on a 30% base (about 12%). The draft's "about an eighth" was replaced by the paper's 14%.
+- Stock effect: each overdraft survey taken in the last two years lowers the chance by 1.7 points (p = 0.04); three
+  surveys = -0.051, a 20% decline; persistent but not permanent, exact horizon not pinned down ("the more of these
+  surveys they took, the fewer fees, for up to two years"). The draft's "each reminder kept working for up to two
+  years" was reworded to match.
+- Caveats (description says "observational"): not randomized, identification is "conditional on taking a survey,
+  content is as good as random"; effects significant for lower education/literacy/income groups, not significant
+  for higher ones; effects on number and dollar amount of fees are noisier. Hook "pay fewer fees" is read as fewer
+  people/months with a fee, the paper's main measure.
+- People cut overdrafts by making fewer debit-card and automatic-debit transactions, not by keeping higher balances
+  (not on screen). The "monthly reminder" line is the paper's own policy question (ongoing reminders), offered as a
+  suggestion, not a tested result. Pie slice shows 14%; month grid is illustrative.
