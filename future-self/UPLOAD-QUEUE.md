@@ -26,7 +26,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Sun 6 Dec | 2. Lottery winners aren't happier. | w03-payfirst | |
 | Mon 7 Dec | 3. Payday loan. $1,000 FREE on their card. | m02-snowball | |
 | Tue 8 Dec | 4. Gas got cheaper. They bought FANCIER gas. | m03-treadmill | |
-| Wed 9 Dec | 5. Free money. Only 2% would buy this. (+ long video 16:00) | m04 (to build) | |
+| Wed 9 Dec | 5. Free money. Only 2% would buy this. (+ long video 16:00) | m04-anchor | |
 | Thu 10 Dec | 6. Neighbor pays a cleaner? (long-video Short) | m05 | |
 | Fri 11 Dec | 7. 1,070 moms. Free laundry, or cash? (long-video Short) | m06 | |
 | Sat 12 Dec | 8. More good dishes. LOWER price. | m07 | |
@@ -325,3 +325,14 @@ Illustration only: $3,000 a month plus three $500 raises. Not financial advice.
 
 #money #savingmoney #shorts
 **Tags:** lifestyle creep, saving money, pay raise, emergency fund, money habits
+
+## Wed 9 Dec, 18:00: m04-anchor
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m04-anchor/m04-anchor.mp4
+**Title:** Just $50 a payment. Small payments. Heavy chain. #money
+**Description:**
+Every item looks cheap when it's split into four. One pays later for everything and drags a heavier chain with every tap. One pays now for what he can afford and keeps walking. Which one are you? LATER or NOW? Send this to someone who loves "pay in 4".
+
+Illustration only: $200 items split into four $50 payments. Not financial advice.
+
+#money #debt #shorts
+**Tags:** buy now pay later, pay in 4, debt, impulse buying, money habits
