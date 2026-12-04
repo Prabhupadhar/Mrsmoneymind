@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>#root, html, body { background: #0c0c0c; }</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="9" data-width="1080" data-height="1920">
+  <svg id="art" class="clip" data-start="0" data-duration="9" viewBox="0 0 1080 1920">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121212"/><stop offset=".55" stop-color="#0c0c0c"/><stop offset="1" stop-color="#050505"/></linearGradient>
+      <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#090909"/></linearGradient>
+      <radialGradient id="key" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e7c8" stop-opacity=".22"/><stop offset="1" stop-color="#f6e7c8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="pg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9cc4ff" stop-opacity=".45"/><stop offset="1" stop-color="#9cc4ff" stop-opacity="0"/></radialGradient>
+      <filter id="b3"><feGaussianBlur stdDeviation="3"/></filter>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0"/></filter>
+    </defs>
+    <rect width="1080" height="1920" fill="url(#bg)"/>
+    <g id="cam"><g id="scene"></g></g>
+    <rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+  </svg>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+// Illustration: pay $3,000/mo, three raises of +$500. Top spends each raise; bottom saves it.
+var D = window.DUR, S = 300, TL = 8.2, RAISES = [1.2, 2.4, 3.6], BILL = 4.6, HIT = 4.85;
+var LANES = [{ base: 1010, gold: false }, { base: 1420, gold: true }];
+var BX0 = 200, BX1 = 690, FX = 440;
+function cl(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function sm(e0, e1, t) { var u = cl((t - e0) / (e1 - e0), 0, 1); return u * u * (3 - 2 * u); }
+function mix(a, b, u) { return a + (b - a) * u; }
+function nR(t) { return RAISES.reduce(function (n, r) { return n + sm(r, r + .3, t); }, 0); }   // raises so far (smooth)
+function speed(k, t) { return k === 0 ? 1 + .7 * nR(t) : 1; }
+function dist(k, t) { var n = 48, h = t / n, d = 0; for (var i = 0; i < n; i++) d += speed(k, (i + .5) * h) * h; return 150 * d; }
+function money(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+function pose(ph, walk, phone, fall) {
+  var sw = walk, j = {};
+  j.hip = [0, -.40]; j.sh = [.03 * sw + .005, -.70]; j.head = [.06 * sw + .03 * (1 - sw) + .01 * phone, -.885 + .01 * phone];
+  var fa = [.13 * Math.sin(ph) * sw + .065 * (1 - sw), -.035 * Math.max(0, Math.cos(ph)) * sw],
+      fb = [-.13 * Math.sin(ph) * sw - .065 * (1 - sw), -.035 * Math.max(0, -Math.cos(ph)) * sw];
+  j.fa = fa; j.fb = fb;
+  j.ka = [fa[0] / 2 + .035 * sw + .045 * (1 - sw), -.20]; j.kb = [fb[0] / 2 + .035 * sw - .045 * (1 - sw), -.20];
+  var swing = .09 * Math.sin(ph) * sw;
+  var ha0 = [.09 + swing, -.42], hb0 = [-.09 - swing, -.42], ea0 = [.075 + swing / 2, -.55], eb0 = [-.07 - swing / 2, -.55];
+  var haP = [.15, -.66], hbP = [.13, -.64], eaP = [.09, -.55], ebP = [.04, -.55];
+  var haF = [.22, -.93], hbF = [-.10, -.96], eaF = [.16, -.80], ebF = [-.06, -.82];
+  function M(a, b, c) { return [mix(mix(a[0], b[0], phone), c[0], fall), mix(mix(a[1], b[1], phone), c[1], fall)]; }
+  j.ha = M(ha0, haP, haF); j.hb = M(hb0, hbP, hbF); j.ea = M(ea0, eaP, eaF); j.eb = M(eb0, ebP, ebF);
+  j.phone = [.16, -.67];
+  return j;
+}
+function fig(x, y, s, j, col, rot, op, filt, phoneOn, glow) {
+  function P(k) { return (x + j[k][0] * s).toFixed(1) + "," + (y + j[k][1] * s).toFixed(1); }
+  function L(a, b, c, w) { return '<path d="M' + P(a) + ' L' + P(b) + (c ? ' L' + P(c) : '') + '" fill="none" stroke="' + col + '" stroke-width="' + (w * s).toFixed(1) + '" stroke-linecap="round" stroke-linejoin="round"/>'; }
+  var g = L('hip', 'kb', 'fb', .072) + L('sh', 'eb', 'hb', .062) + L('sh', 'hip', null, .135) + L('hip', 'ka', 'fa', .072) + L('sh', 'ea', 'ha', .062);
+  g += '<circle cx="' + (x + j.head[0] * s).toFixed(1) + '" cy="' + (y + j.head[1] * s).toFixed(1) + '" r="' + (.083 * s).toFixed(1) + '" fill="' + col + '"/>';
+  if (phoneOn > 0.01) { var px = x + j.phone[0] * s, py = y + j.phone[1] * s;
+    g += '<g opacity="' + phoneOn.toFixed(2) + '"><rect x="' + (px - .015 * s).toFixed(1) + '" y="' + (py - .025 * s).toFixed(1) + '" width="' + (.03 * s).toFixed(1) + '" height="' + (.05 * s).toFixed(1) + '" rx="3" fill="#cfe3ff"/><circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="' + (.09 * s).toFixed(1) + '" fill="url(#pg)"/></g>'; }
+  return '<g transform="rotate(' + rot.toFixed(1) + ' ' + x.toFixed(1) + ' ' + (y - .4 * s).toFixed(1) + ')" opacity="' + op.toFixed(2) + '"' + (filt ? ' filter="url(#' + filt + ')"' : '') + '>' + g + '</g>';
+}
+var CANDLES = ""; for (var i = 0; i < 16; i++) { var cx = 60 + i * 64, base = 760 - i * 10 + (i % 3) * 30, h = 50 + (i * 37) % 60;
+  CANDLES += '<line x1="' + cx + '" y1="' + (base - h - 25) + '" x2="' + cx + '" y2="' + (base + 25) + '" stroke="#262626" stroke-width="3"/><rect x="' + (cx - 12) + '" y="' + (base - h) + '" width="24" height="' + h + '" fill="#222"/>'; }
+function icon(i, x, y, u) {   // the spender's upgrades: phone, car, house (grey outlines)
+  var c = 'fill="none" stroke="#8d8a84" stroke-width="5" stroke-linejoin="round" opacity="' + u.toFixed(2) + '"', s = .6 + .4 * u;
+  var g = i === 0 ? '<rect x="-22" y="-80" width="44" height="80" rx="8"/><line x1="-8" y1="-10" x2="8" y2="-10"/>'
+        : i === 1 ? '<path d="M-80,-20 L-80,-48 L-50,-50 L-30,-80 L35,-80 L58,-50 L80,-44 L80,-20Z"/><circle cx="-45" cy="-14" r="15"/><circle cx="45" cy="-14" r="15"/>'
+        : '<path d="M-70,0 L-70,-80 L0,-135 L70,-80 L70,0Z"/><rect x="-16" y="-48" width="32" height="48"/>';
+  return '<g transform="translate(' + x + ',' + y + ') scale(' + s.toFixed(2) + ')" ' + c + '>' + g + '</g>';
+}
+function build(t) {
+  var s = '<g filter="url(#b3)" opacity=".7">' + CANDLES + '</g>', nr = nR(t), pay = 3000 + 500 * nr;
+  for (var k = 0; k < 2; k++) {
+    var L = LANES[k], G = L.gold, b = L.base, d = dist(k, t);
+    if (G) s += '<ellipse cx="' + FX + '" cy="' + (b - 150) + '" rx="300" ry="300" fill="url(#key)"/>';
+    // treadmill: belt with moving stripes, rollers, upright and handlebar
+    var stripes = ''; for (var j = 0; j < 10; j++) { var x = BX0 + 14 + ((j * 49 - d) % 490 + 490) % 490; stripes += '<line x1="' + x.toFixed(1) + '" y1="' + (b + 5) + '" x2="' + (x + 14).toFixed(1) + '" y2="' + (b + 5) + '" stroke="#3a3a3a" stroke-width="4"/>'; }
+    s += '<rect x="' + (BX0 - 20) + '" y="' + (b - 4) + '" width="' + (BX1 - BX0 + 40) + '" height="30" rx="15" fill="#1d1d1d" stroke="' + (G ? '#e8b54a' : '#4a4a4a') + '" stroke-width="3"' + (G ? ' filter="url(#glow)"' : '') + '/>' + stripes;
+    s += '<path d="M' + (BX1 + 10) + ',' + (b - 2) + ' L' + (BX1 + 40) + ',' + (b - 230) + ' L' + (BX1 - 50) + ',' + (b - 205) + '" fill="none" stroke="#4a4a4a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>';
+    s += '<rect x="' + (BX1 + 18) + '" y="' + (b - 262) + '" width="52" height="30" rx="6" fill="#2a2a2a"/>';
+    s += '<line x1="-20" y1="' + (b + 60) + '" x2="1100" y2="' + (b + 60) + '" stroke="#202020" stroke-width="2"/>';
+    // right side: upgrades (top) or the coin stack (bottom)
+    if (!G) { for (var i = 0; i < 3; i++) s += icon(i, [800, 905, 985][i], b + 22, sm(RAISES[i], RAISES[i] + .35, t)); }
+    else { var coins = Math.round(8 * nr) - Math.round(8 * sm(HIT, HIT + .3, t));
+      for (var c = 0; c < coins; c++) s += '<ellipse cx="880" cy="' + (b + 14 - c * 13) + '" rx="46" ry="12" fill="#e8b54a" stroke="#9a6a14" stroke-width="2"' + (c === coins - 1 ? ' filter="url(#glow)"' : '') + '/>'; }
+    // the bill drops into both lanes at 4.6 s
+    var bu = cl((t - BILL) / (HIT - BILL), 0, 1), by = mix(b - 520, b - 120, bu * bu), bo = sm(BILL, BILL + .1, t) * (1 - sm(HIT + .4, HIT + .8, t));
+    if (bo > 0) s += '<g opacity="' + bo.toFixed(2) + '"><rect x="800" y="' + by.toFixed(0) + '" width="170" height="64" rx="8" fill="#e9e4da"/><text x="885" y="' + (by + 42).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#141414">BILL −$2K</text></g>';
+    // figure
+    var ph = d / 55, x = FX, y = b, rot = (speed(k, t) - 1) * 5, op = 1, fall = 0, walk = 1;
+    if (!G && t > HIT) { var e = t - HIT; x = FX - 260 * e - 420 * e * e; rot = -25 * cl(e * 3, 0, 1);
+      if (x < BX0 - 30) { var tt = e - 0.38; tt = Math.max(0, tt); y = b + 1100 * tt * tt; rot = -25 - 160 * tt; op = cl(1 - tt / .45, 0, 1); fall = sm(0, .3, tt); walk = 1 - fall; } }
+    var col = G ? '#f3eee4' : '#8d8a84', fg = fig(x, y, S, pose(ph, walk, 0, fall), col, rot, op, null, 0);
+    s += G ? '<g filter="url(#glow)">' + fg + '</g>' : fg;
+    // +$500 pop over both heads at each raise
+    for (var r = 0; r < 3; r++) { var pu = cl((t - RAISES[r]) / .9, 0, 1); if (pu > 0 && pu < 1) s += '<text x="' + (FX + 60) + '" y="' + (b - S - 10 - 60 * pu).toFixed(0) + '" font-family="Inter" font-weight="700" font-size="34" fill="#e8b54a" opacity="' + (1 - pu).toFixed(2) + '">+$500</text>'; }
+    // label + what they keep each month
+    s += '<text x="60" y="' + (b - 330) + '" font-family="Inter" font-weight="600" font-size="26" fill="' + (G ? '#e8b54a' : '#6d6d6d') + '" letter-spacing="5">' + (G ? 'SAVES EVERY RAISE' : 'SPENDS EVERY RAISE') + '</text>';
+    s += '<text x="60" y="' + (b - 290) + '" font-family="Inter" font-weight="500" font-size="27" fill="' + (G ? '#cfae6c' : '#7a7a7a') + '" letter-spacing="2">keeps ' + money(G ? 500 * Math.round(nr * 10) / 10 : 0) + ' a month</text>';
+  }
+  s += '<text x="540" y="560" text-anchor="middle" font-family="Inter" font-weight="600" font-size="30" fill="#bdb6a6" letter-spacing="6">PAY ' + money(Math.round(pay / 50) * 50) + '</text>';
+  s += '<text x="540" y="602" text-anchor="middle" font-family="Inter" font-weight="400" font-size="22" fill="#6a6a6a" letter-spacing="2">a month · illustration</text>';
+  s += '<text x="540" y="390" text-anchor="middle" font-family="Inter Display" font-weight="300" font-size="56" fill="#f1ede4" letter-spacing="1">Both got three raises.</text>';
+  var p = sm(6.0, 6.5, t);
+  s += '<text x="540" y="' + (468 + 14 * (1 - p)).toFixed(0) + '" text-anchor="middle" font-family="Inter Display" font-weight="500" font-size="56" fill="#e8b54a" letter-spacing="1" opacity="' + p.toFixed(2) + '">Only one got richer.</text>';
+  return s;
+}
+function draw(t) {
+  var u = sm(TL, D, t), s = build(t);
+  if (u > 0) s += '<g opacity="' + u.toFixed(3) + '"><rect x="-200" y="-200" width="1480" height="2320" fill="#0e0e0e"/>' + build(0) + '</g>';
+  document.getElementById("scene").innerHTML = s;
+  var z = 1 + .04 * (Math.min(t, TL) / TL) * (1 - u); document.getElementById("cam").setAttribute("transform", "translate(" + (540 - 540 * z).toFixed(1) + "," + (1000 - 1000 * z).toFixed(1) + ") scale(" + z.toFixed(4) + ")");
+}
+var tl = gsap.timeline({ paused: true }), clock = { t: 0 };
+tl.to(clock, { t: D, duration: D, ease: "none", onUpdate: function () { draw(clock.t); } }, 0);
+draw(0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

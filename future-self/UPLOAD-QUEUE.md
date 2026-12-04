@@ -25,7 +25,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Sat 5 Dec | 1. Your money brain PEAKS at 53. | m01-hype | |
 | Sun 6 Dec | 2. Lottery winners aren't happier. | w03-payfirst | |
 | Mon 7 Dec | 3. Payday loan. $1,000 FREE on their card. | m02-snowball | |
-| Tue 8 Dec | 4. Gas got cheaper. They bought FANCIER gas. | m03 (to build) | |
+| Tue 8 Dec | 4. Gas got cheaper. They bought FANCIER gas. | m03-treadmill | |
 | Wed 9 Dec | 5. Free money. Only 2% would buy this. (+ long video 16:00) | m04 (to build) | |
 | Thu 10 Dec | 6. Neighbor pays a cleaner? (long-video Short) | m05 | |
 | Fri 11 Dec | 7. 1,070 moms. Free laundry, or cash? (long-video Short) | m06 | |
@@ -314,3 +314,14 @@ Illustration only: $200 a month at 7% a year, compounded monthly. Not financial 
 
 #money #investing #shorts
 **Tags:** compound interest, start investing early, saving money, retirement savings, money habits
+
+## Tue 8 Dec, 18:00: m03-treadmill
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m03-treadmill/m03-treadmill.mp4
+**Title:** Both got three raises. Only one got richer. #money
+**Description:**
+Same pay, same three raises. One spends every raise: new phone, new car, bigger house. The other saves every raise. Then a $2,000 bill shows up. Which one are you? SPEND or SAVE? Send this to someone who just got a raise.
+
+Illustration only: $3,000 a month plus three $500 raises. Not financial advice.
+
+#money #savingmoney #shorts
+**Tags:** lifestyle creep, saving money, pay raise, emergency fund, money habits
