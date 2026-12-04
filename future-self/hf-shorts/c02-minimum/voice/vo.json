@@ -1,0 +1,62 @@
+[
+ {
+  "text": "Show the minimum. They repay forty-three percent less.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 2.246
+ },
+ {
+  "text": "You open your card bill, and look for what to pay.",
+  "mood": "curious",
+  "start": 2.546,
+  "end": 4.718
+ },
+ {
+  "text": "So a researcher in England gave over four hundred people the same mock bill.",
+  "mood": "neutral",
+  "start": 5.018,
+  "end": 8.851
+ },
+ {
+  "text": "About four hundred and thirty-six pounds owed. Half the bills showed a minimum: five pounds forty-two.",
+  "mood": "neutral",
+  "start": 9.201,
+  "end": 14.33
+ },
+ {
+  "text": "Paying in full? No change. About fifty-five percent either way.",
+  "mood": "curious",
+  "start": 14.68,
+  "end": 17.981
+ },
+ {
+  "text": "But people paying part of it paid ninety-nine pounds with the minimum.",
+  "mood": "neutral",
+  "start": 18.281,
+  "end": 21.494
+ },
+ {
+  "text": "Without it? One hundred seventy-five.",
+  "mood": "shocked",
+  "start": 21.994,
+  "end": 23.787
+ },
+ {
+  "text": "The tiny number dragged them down. Less repaid means more interest.",
+  "mood": "curious",
+  "start": 24.137,
+  "end": 27.459
+ },
+ {
+  "text": "So pick your payment before you look at the minimum.",
+  "mood": "warm",
+  "start": 27.809,
+  "end": 30.069
+ },
+ {
+  "text": "Because that tiny number isn't advice. It's an anchor.",
+  "mood": "warm",
+  "start": 30.419,
+  "end": 33.39
+ }
+]

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 96px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="34" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="34" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+      <g id="net"><path d="M-120,-80 Q0,-150 120,-80 L140,90 Q0,130 -140,90Z" fill="#7fb0a0" opacity=".35" stroke="#e6f5ea" stroke-width="5"/>
+        <path d="M-100,-60 L120,90 M-40,-100 L140,40 M40,-110 L140,-10 M100,-90 L-140,70 M30,-115 L-130,10 M-60,-100 L-110,-40" stroke="#e6f5ea" stroke-width="3" opacity=".7"/></g>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s5" class="scene"><g id="c5"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s7" class="scene"><g id="c7"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="34"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="34"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="34"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="34"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+function people(cls, x0, y0, gap, r, col) { var m = ""; for (var i = 0; i < 100; i++) m += '<g transform="translate(' + (x0 + (i % 10) * gap) + ',' + (y0 + Math.floor(i / 10) * gap) + ')"><g class="' + cls + '"><circle cy="' + (-r * 0.9) + '" r="' + (r * 0.55) + '" fill="' + col + '"/><path d="M' + (-r * 0.8) + ',' + (r * 0.9) + ' C' + (-r * 0.8) + ',0 ' + (r * 0.8) + ',0 ' + (r * 0.8) + ',' + (r * 0.9) + 'Z" fill="' + col + '"/></g></g>'; return m; }
+function tag(txt, col) { return '<path d="M-130,-56 L80,-56 L135,0 L80,56 L-130,56Z" fill="' + col + '" stroke="#1a120c" stroke-width="6"/><circle cx="86" r="9" fill="#1a120c"/><text x="-25" y="20" text-anchor="middle" class="lk" font-size="60" fill="#fff" stroke-width="7">' + txt + '</text>'; }
+
+// ---------- S1 HOOK: a 60-cent tag; 60 of 100 walk away ----------
+K.add("#c1", bg("b1", "#0f3a24", "#030604", ".5", ".5") + people("p1", 175, 560, 81, 24, "#7dff9a") +
+  '<g transform="translate(540,1430)"><g id="tg1">' + tag("60¢", "#c2273a") + '</g></g>' +
+  '<text id="n60" x="900" y="1440" text-anchor="middle" class="lk" font-size="96" fill="#ff5a6a" stroke-width="10">-0%</text>');
+K.show(tl, "#s1", 0);
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "<b>60 cents</b> scared off <b>60%</b> of them.", V[1] - 0.25);
+tl.fromTo("#tg1", { scale: 0.4, rotation: -25, transformOrigin: "50% 50%" }, { scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)" }, 0);
+tl.to(Array.prototype.slice.call(document.querySelectorAll(".p1")).slice(40), { opacity: 0.12, duration: 0.05, stagger: 0.015 }, 0.4);
+tl.fromTo("#n60", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.4);
+K.counter(tl, "#n60", 0, 60, 0.4, 0.9, function (v) { return "-" + Math.round(v) + "%"; });
+
+// ---------- S2: free feels different ----------
+K.add("#c2", bg("b2", "#5a3a0c", "#060403", ".5", ".5") +
+  '<g transform="translate(540,640)"><g id="fr"><rect x="-260" y="-100" width="520" height="200" rx="24" fill="#ffd23b" stroke="#1a120c" stroke-width="8"/><text y="40" text-anchor="middle" class="lk" font-size="130" fill="#1a120c" stroke-width="0">FREE</text></g></g>' +
+  actor("a2", 540, 1100, 1.0, { light: [0, -1], rim: "#ffd27a" }, { grab: { lid: 0.0, brow: -0.2, mouth: "grin", pupil: 10, look: [0, -26] } }, "grab"));
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+tl.fromTo("#fr", { scale: 1 }, { scale: 1.08, transformOrigin: "50% 50%", duration: 0.4, repeat: 5, yoyo: true, ease: "sine.inOut", immediateRender: false }, V[1]);
+react("a2", V[1] + 0.6); breathe("a2", V[1], V[2]);
+
+// ---------- S3: 20 prenatal clinics in Kenya, bed nets at random prices: free ... up to 60c ----------
+var cl = ""; for (var i = 0; i < 20; i++) cl += '<g transform="translate(' + (190 + (i % 5) * 175) + ',' + (560 + Math.floor(i / 5) * 130) + ')"><g class="cl"><rect x="-55" y="-40" width="110" height="80" rx="8" fill="#e9e2d2" stroke="#1a120c" stroke-width="4"/><path d="M-10,-20 L10,-20 L10,-8 L22,-8 L22,8 L10,8 L10,20 L-10,20 L-10,8 L-22,8 L-22,-8 L-10,-8Z" fill="#c2273a"/></g></g>';
+K.add("#c3", bg("b3", "#16305a", "#04050b", ".5", ".45") + cl +
+  '<text id="n20" x="540" y="1140" text-anchor="middle" class="ar" font-size="46" fill="#8fc4ff" opacity="0">20 PRENATAL CLINICS · KENYA</text>' +
+  '<g transform="translate(320,1330) scale(.8)"><g id="tf" opacity="0">' + tag("FREE", "#1d8a4a") + '</g></g><g transform="translate(760,1330) scale(.8)"><g id="tp" opacity="0">' + tag("≤60¢", "#c2273a") + '</g></g>');
+xf("#s2", "#s3", V[2] - 0.3, V[4] - V[2] + 0.6);
+tl.fromTo(".cl", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, transformOrigin: "50% 50%", duration: 0.25, stagger: 0.05, ease: "back.out(2)", immediateRender: false }, V[2] + 0.2);
+K.pop(tl, "#n20", V[2] + 1.4, 0.6);
+K.pop(tl, "#tf", V[3] + 0.4, 0.5); K.pop(tl, "#tp", V[3] + 1.8, 0.5);
+
+// ---------- S5: takers: free vs 60 cents (-60%) ----------
+K.add("#c5", bg("b5", "#0f3a24", "#030604", ".5", ".5") +
+  '<text x="540" y="470" text-anchor="middle" class="ar" font-size="42" fill="#e6f5ea">WOMEN TAKING A NET</text>' +
+  '<line x1="160" y1="1150" x2="920" y2="1150" stroke="#e6f5ea" stroke-width="6"/>' +
+  '<rect id="k0" x="230" y="650" width="240" height="500" fill="#7dff9a" stroke="#1a120c" stroke-width="6"/><rect id="k60" x="610" y="950" width="240" height="200" fill="#ff5a6a" stroke="#1a120c" stroke-width="6"/>' +
+  '<g class="ar" font-size="40" fill="#e6f5ea" text-anchor="middle"><text x="350" y="1210">free</text><text x="730" y="1210">60¢</text></g>' +
+  '<text id="m60" x="730" y="900" text-anchor="middle" class="lk" font-size="90" fill="#ff5a6a" stroke-width="10" opacity="0">-60%</text>');
+xf("#s3", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
+tl.set(["#k0", "#k60"], { scaleY: 0, svgOrigin: "0 1150" }, 0);
+tl.to("#k0", { scaleY: 1, svgOrigin: "0 1150", duration: 0.6, ease: "expo.out" }, V[4] + 0.3);
+tl.to("#k60", { scaleY: 1, svgOrigin: "0 1150", duration: 0.6, ease: "expo.out" }, V[4] + 1.6);
+K.pop(tl, "#m60", V[4] + 2.2, 0.5);
+
+// ---------- S6 TWIST: those who got it free used it just as much ----------
+K.add("#c6", bg("b6", "#16305a", "#04050b", ".5", ".45") +
+  '<text x="540" y="470" text-anchor="middle" class="ar" font-size="42" fill="#e6eaf5">USING THE NET, MONTHS LATER</text>' +
+  '<line x1="160" y1="1100" x2="920" y2="1100" stroke="#e6eaf5" stroke-width="6"/>' +
+  '<rect id="u0" x="230" y="740" width="240" height="360" fill="#7dff9a" stroke="#1a120c" stroke-width="6"/><rect id="u1" x="610" y="740" width="240" height="360" fill="#8fc4ff" stroke="#1a120c" stroke-width="6"/>' +
+  '<g class="ar" font-size="40" fill="#e6eaf5" text-anchor="middle"><text x="350" y="1160">got it free</text><text x="730" y="1160">paid</text></g>' +
+  '<text id="sm" x="540" y="690" text-anchor="middle" class="lk" font-size="84" fill="#ffd23b" stroke-width="10" opacity="0">JUST AS MUCH</text>' +
+  actor("a6", 540, 1420, 0.55, { light: [0, -1], rim: "#8fc4ff" }, { wide: { lid: 0.0, brow: -0.6, mouth: "o", look: [0, -26], pupil: 8 } }, "wide"));
+xf("#s5", "#s6", V[5] - 0.4, V[6] - V[5] + 0.6);
+tl.set(["#u0", "#u1"], { scaleY: 0, svgOrigin: "0 1100" }, 0);
+tl.to(["#u0", "#u1"], { scaleY: 1, svgOrigin: "0 1100", duration: 0.6, stagger: 0.15, ease: "expo.out" }, V[5] + 0.1);
+K.pop(tl, "#sm", V[5] + 1.0, 0.5);
+react("a6", V[5] + 1.0); breathe("a6", V[5], V[6]);
+
+// ---------- S7: free didn't mean wasted; payoff + loop ----------
+K.add("#c7", bg("b7", "#5a3a0c", "#060403", ".5", ".6") +
+  '<g transform="translate(540,1320)"><use href="#net"/></g>' +
+  actor("a7", 540, 960, 1.0, { light: [0, 1], rim: "#ffd27a" }, { think: { lid: 0.25, brow: 0.2, mouth: "flat" }, warm: { lid: 0.15, brow: 0, mouth: "smile" } }, "think") +
+  '<g id="cta" opacity="0"><rect x="50" y="470" width="980" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="550" text-anchor="middle" class="ar" font-size="34" fill="#fff">Grab free things you\'d never buy? <tspan fill="#7dff9a">YES</tspan> / <tspan fill="#ff5a6a">NO</tspan></text></g>');
+xf("#s6", "#s7", V[6] - 0.3, D - V[6] + 0.6);
+txt("#t2", "free didn't mean <b>wasted.</b>", V[6] + 0.2, V[7] - 0.25);
+ex("a7", "think", "warm", V[7] + 1.0); react("a7", V[7] + 1.1);
+txt("#t3", "<b>60 cents.</b> 60% gone.", V[8] + 0.2);
+K.pop(tl, "#cta", V[8] + 1.3, 0.6);
+breathe("a7", V[6], D); blink("a7", V[7] + 0.4);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+[
+ ["One warm week. Convertible sales jumped.", 0.1, 1.24, "excited"],
+ ["You'll own a car for years. But today's weather may pick it.", 0.3, 1.24, "curious"],
+ ["Economists looked at over forty million car sales across the US.", 0.3, 1.24, "neutral"],
+ ["In a week twenty degrees warmer than normal, convertibles' share of sales rose about eight and a half percent.", 0.35, 1.24, "neutral"],
+ ["After a big snowstorm, four-wheel drives jumped about six percent, for weeks.", 0.35, 1.24, "curious"],
+ ["And cars bought on odd-weather days were traded back in faster.", 0.5, 1.24, "shocked"],
+ ["We assume tomorrow will feel like today. It won't.", 0.35, 1.24, "curious"],
+ ["So don't let one sunny day choose something you'll keep for years.", 0.35, 1.24, "warm"],
+ ["Because one warm week sold more convertibles.", 0.35, 1.24, "warm"]
+]

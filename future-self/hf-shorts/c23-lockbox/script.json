@@ -1,0 +1,11 @@
+[
+ ["They chose a money box they couldn't open.", 0.1, 1.24, "excited"],
+ ["Who would give up access to their own money?", 0.3, 1.24, "curious"],
+ ["In the Philippines, a bank offered seven hundred clients a new savings account.", 0.3, 1.24, "neutral"],
+ ["No extra interest. Just a rule: no withdrawals until you hit your goal.", 0.3, 1.24, "neutral"],
+ ["Plus a locked box for cash. Only the bank had the key.", 0.35, 1.24, "curious"],
+ ["But more than one in four said yes. A year later, that group had eighty percent more savings.", 0.5, 1.24, "shocked"],
+ ["They knew future them would be tempted, so they took the choice away.", 0.35, 1.24, "curious"],
+ ["So if you can't stop spending, lock it away from yourself.", 0.35, 1.24, "warm"],
+ ["That's why they chose a box they couldn't open.", 0.35, 1.24, "warm"]
+]

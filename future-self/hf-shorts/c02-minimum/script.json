@@ -1,0 +1,12 @@
+[
+ ["Show the minimum. They repay forty-three percent less.", 0.1, 1.24, "excited"],
+ ["You open your card bill, and look for what to pay.", 0.3, 1.24, "curious"],
+ ["So a researcher in England gave over four hundred people the same mock bill.", 0.3, 1.24, "neutral"],
+ ["About four hundred and thirty-six pounds owed. Half the bills showed a minimum: five pounds forty-two.", 0.35, 1.24, "neutral"],
+ ["Paying in full? No change. About fifty-five percent either way.", 0.35, 1.24, "curious"],
+ ["But people paying part of it paid ninety-nine pounds with the minimum.", 0.3, 1.24, "neutral"],
+ ["Without it? One hundred seventy-five.", 0.5, 1.24, "shocked"],
+ ["The tiny number dragged them down. Less repaid means more interest.", 0.35, 1.24, "curious"],
+ ["So pick your payment before you look at the minimum.", 0.35, 1.24, "warm"],
+ ["Because that tiny number isn't advice. It's an anchor.", 0.35, 1.24, "warm"]
+]

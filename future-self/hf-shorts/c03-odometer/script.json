@@ -1,0 +1,11 @@
+[
+ ["Cross eighty thousand miles. Lose about two hundred dollars.", 0.1, 1.24, "excited"],
+ ["You're selling your car. The odometer says seventy-nine thousand nine hundred.", 0.3, 1.24, "curious"],
+ ["Economists studied over twenty-two million used-car auction sales.", 0.3, 1.24, "neutral"],
+ ["Cars just under eighty thousand miles sold for about two hundred ten dollars more than cars just over.", 0.35, 1.24, "neutral"],
+ ["But only ten dollars less than cars a hundred miles earlier.", 0.35, 1.24, "curious"],
+ ["Every ten-thousand-mile mark had the same cliff.", 0.5, 1.24, "shocked"],
+ ["Our brains read the first digit, and stop.", 0.35, 1.24, "curious"],
+ ["And sellers noticed: more cars showed up at auction just before the mark.", 0.35, 1.24, "neutral"],
+ ["So sell before the digit flips. Buy just after it.", 0.35, 1.24, "warm"]
+]

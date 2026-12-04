@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 100px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="32" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="32" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+      <g id="conv"><path d="M-240,0 Q-230,-60 -140,-70 L-40,-75 L-10,-120 L20,-120 L10,-75 L160,-70 Q250,-60 250,0 Z" fill="#e0243c" stroke="#1a120c" stroke-width="7"/>
+        <circle cx="-140" cy="0" r="44" fill="#111" stroke="#666" stroke-width="10"/><circle cx="150" cy="0" r="44" fill="#111" stroke="#666" stroke-width="10"/></g>
+      <g id="truck"><path d="M-250,0 L-250,-110 L-60,-110 L-20,-170 L150,-170 L200,-90 L250,-80 L250,0 Z" fill="#3a6a4a" stroke="#1a120c" stroke-width="7"/><rect x="-10" y="-160" width="140" height="60" rx="6" fill="#9fd0ff" stroke="#1a120c" stroke-width="5"/>
+        <circle cx="-150" cy="0" r="52" fill="#111" stroke="#666" stroke-width="12"/><circle cx="160" cy="0" r="52" fill="#111" stroke="#666" stroke-width="12"/></g>
+      <g id="sun"><circle r="80" fill="#ffd23b"/><g stroke="#ffd23b" stroke-width="14" stroke-linecap="round"><line x1="0" y1="-120" x2="0" y2="-160"/><line x1="0" y1="120" x2="0" y2="160"/><line x1="-120" y1="0" x2="-160" y2="0"/><line x1="120" y1="0" x2="160" y2="0"/><line x1="85" y1="85" x2="113" y2="113"/><line x1="-85" y1="-85" x2="-113" y2="-113"/><line x1="85" y1="-85" x2="113" y2="-113"/><line x1="-85" y1="85" x2="-113" y2="113"/></g></g>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s4" class="scene"><g id="c4"></g></g>
+    <g id="s5" class="scene"><g id="c5"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s7" class="scene"><g id="c7"></g></g>
+    <g id="s8" class="scene"><g id="c8"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="32"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+var snow = ""; for (var f = 0; f < 50; f++) snow += '<circle cx="' + ((f * 211) % 1080) + '" cy="' + ((f * 137) % 1400) + '" r="' + (5 + f % 4) + '" fill="#fff" opacity=".75"/>';
+
+// ---------- S1 HOOK: warm sun, convertible, sales arrow up ----------
+K.add("#c1", bg("b1", "#7a3a0c", "#120604", ".5", ".35") +
+  '<g transform="translate(820,620)"><g id="sn1"><use href="#sun"/></g></g>' +
+  '<g transform="translate(540,1320)"><g id="cv1"><use href="#conv"/></g></g>' +
+  actor("a1", 480, 1180, 0.55, { light: [1, -1], rim: "#ffd27a" }, { joy: { lid: 0.0, brow: -0.2, mouth: "grin", pupil: 10, look: [20, -10] } }, "joy") +
+  '<g transform="translate(220,760)"><g id="up1"><path d="M0,90 L0,-80 M-50,-30 L0,-84 L50,-30" fill="none" stroke="#7dff9a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></g></g>');
+K.show(tl, "#s1", 0);
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "one <b>warm week.</b> convertible sales <b>jumped.</b>", V[1] - 0.25);
+tl.fromTo("#sn1", { rotation: 0, transformOrigin: "50% 50%" }, { rotation: 60, duration: V[1], ease: "none" }, 0);
+tl.fromTo("#cv1", { x: -500 }, { x: 0, duration: 0.7, ease: "power3.out" }, 0);
+tl.fromTo("#up1", { y: 60 }, { y: -20, duration: 0.3, repeat: 3, yoyo: true, ease: "sine.inOut" }, 0.3);
+react("a1", 1.2); breathe("a1", 0, V[1]);
+
+// ---------- S2: you'll own it for years; today's weather picks it ----------
+K.add("#c2", bg("b2", "#2a2440", "#050407", ".5", ".5") +
+  '<g transform="translate(300,700)"><rect x="-150" y="-130" width="300" height="260" rx="14" fill="#e9e2d2" stroke="#1a120c" stroke-width="6"/><rect x="-150" y="-130" width="300" height="60" rx="14" fill="#c2273a"/><text y="60" text-anchor="middle" class="lk" font-size="80" fill="#1a120c" stroke-width="0">YEARS</text></g>' +
+  '<g transform="translate(780,700) scale(.7)"><g id="sn2"><use href="#sun"/></g></g>' +
+  '<text x="540" y="720" text-anchor="middle" class="lk" font-size="90" fill="#fff" stroke-width="10">vs</text>' +
+  actor("a2", 540, 1180, 0.95, { light: [0, -1], rim: "#b8a4ff" }, { hm: { lid: 0.3, brow: 0.3, mouth: "flat", look: [20, -26] } }, "hm"));
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+tl.fromTo("#sn2", { scale: 0.8, transformOrigin: "50% 50%" }, { scale: 1.1, duration: 0.6, repeat: 3, yoyo: true, ease: "sine.inOut", immediateRender: false }, V[1]);
+breathe("a2", V[1], V[2]); blink("a2", V[1] + 1.2);
+
+// ---------- S3: 40 million car sales ----------
+var mc = ""; for (var i = 0; i < 70; i++) mc += '<g transform="translate(' + (150 + (i % 10) * 87) + ',' + (520 + Math.floor(i / 10) * 70) + ')"><g class="mc"><path d="M-30,0 Q-29,-9 -16,-10 L-8,-18 Q3,-21 14,-18 L22,-10 Q31,-9 31,0Z" fill="#8fc4ff"/><circle cx="-16" r="6" fill="#111"/><circle cx="18" r="6" fill="#111"/></g></g>';
+K.add("#c3", bg("b3", "#16305a", "#04050b", ".5", ".45") + mc +
+  '<text id="n40" x="540" y="1080" text-anchor="middle" class="lk" font-size="96" fill="#8fc4ff" stroke-width="10" opacity="0">40,000,000+</text>' +
+  '<text x="540" y="1160" text-anchor="middle" class="ar" font-size="44" fill="#c9d0e0">car sales · USA</text>');
+xf("#s2", "#s3", V[2] - 0.3, V[3] - V[2] + 0.6);
+tl.fromTo(".mc", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.2, stagger: 0.02, ease: "power2.out", immediateRender: false }, V[2] + 0.2);
+K.pop(tl, "#n40", V[2] + 1.4, 0.6);
+
+// ---------- S4: +20 degrees -> convertible share +8.5% ----------
+K.add("#c4", bg("b4", "#7a3a0c", "#120604", ".5", ".45") +
+  '<g transform="translate(260,880)"><rect x="-40" y="-260" width="80" height="420" rx="40" fill="#f4efe4" stroke="#1a120c" stroke-width="7"/><circle cy="200" r="80" fill="#e0243c" stroke="#1a120c" stroke-width="7"/><rect id="merc" x="-22" y="-240" width="44" height="420" fill="#e0243c"/></g>' +
+  '<text id="p20" x="260" y="580" text-anchor="middle" class="lk" font-size="80" fill="#ffd23b" stroke-width="9" opacity="0">+20°F</text>' +
+  '<g transform="translate(720,1080) scale(.8)"><use href="#conv"/></g>' +
+  '<text id="p85" x="720" y="820" text-anchor="middle" class="lk" font-size="130" fill="#7dff9a" stroke-width="12">+0%</text>' +
+  '<text x="720" y="900" text-anchor="middle" class="ar" font-size="36" fill="#f5e6d8">convertibles\' share of sales</text>');
+xf("#s3", "#s4", V[3] - 0.3, V[4] - V[3] + 0.6);
+tl.fromTo("#merc", { scaleY: 0.35 }, { scaleY: 1, transformOrigin: "50% 100%", duration: 1.0, ease: "power2.inOut", immediateRender: false }, V[3] + 0.4);
+tl.set("#merc", { scaleY: 0.35, transformOrigin: "50% 100%" }, 0);
+K.pop(tl, "#p20", V[3] + 0.8, 0.5);
+K.counter(tl, "#p85", 0, 8.5, V[3] + 2.6, 1.2, function (v) { return "+" + v.toFixed(1) + "%"; });
+
+// ---------- S5: big snowstorm -> 4WD +6% for weeks ----------
+K.add("#c5", bg("b5", "#3a4a6a", "#07090f", ".5", ".4") + '<g id="snow">' + snow + '</g>' +
+  '<g transform="translate(540,1180)"><g id="tr5"><use href="#truck"/></g></g>' +
+  '<text id="p6" x="540" y="760" text-anchor="middle" class="lk" font-size="130" fill="#e6f5ff" stroke-width="12" opacity="0">+6%</text>' +
+  '<text x="540" y="850" text-anchor="middle" class="ar" font-size="38" fill="#e6f5ff">four-wheel drives · for weeks</text>' +
+  '<rect x="0" y="1240" width="1080" height="200" fill="#e6f0ff"/>');
+xf("#s4", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
+tl.fromTo("#snow", { y: -200 }, { y: 300, duration: V[5] - V[4] + 0.6, ease: "none", immediateRender: false }, V[4] - 0.3);
+tl.fromTo("#tr5", { x: 600 }, { x: 0, duration: 0.7, ease: "power3.out", immediateRender: false }, V[4] + 0.3);
+K.pop(tl, "#p6", V[4] + 1.6, 0.5);
+
+// ---------- S6 TWIST: bought on odd-weather days, traded back in faster ----------
+var pages = ""; for (var p = 0; p < 5; p++) pages += '<g transform="translate(' + (300 + p * 120) + ',620)"><g class="pg" opacity="0"><rect x="-50" y="-60" width="100" height="120" rx="8" fill="#e9e2d2" stroke="#1a120c" stroke-width="5"/><rect x="-50" y="-60" width="100" height="30" rx="8" fill="#c2273a"/></g></g>';
+K.add("#c6", bg("b6", "#4a0a18", "#060407", ".5", ".5") + pages +
+  '<g transform="translate(540,1080) scale(.9)"><use href="#conv"/><g id="ti" opacity="0" transform="rotate(-10)"><rect x="-230" y="-200" width="460" height="110" rx="12" fill="none" stroke="#ffd23b" stroke-width="10"/><text y="-122" text-anchor="middle" class="lk" font-size="70" fill="#ffd23b" stroke-width="0">TRADED IN</text></g></g>' +
+  actor("a6", 540, 1430, 0.5, { light: [0, -1], rim: "#ff7a8a" }, { wide: { lid: 0.0, brow: -0.6, mouth: "o", pupil: 8, look: [0, -26] } }, "wide"));
+xf("#s5", "#s6", V[5] - 0.4, V[6] - V[5] + 0.6);
+tl.fromTo(".pg", { opacity: 0, y: 160 }, { opacity: 1, y: 0, duration: 0.2, stagger: 0.1, immediateRender: false }, V[5] + 0.2);
+K.pop(tl, "#ti", V[5] + 1.6, 0.6);
+react("a6", V[5] + 1.65); breathe("a6", V[5], V[6]);
+
+// ---------- S7: we assume tomorrow will feel like today: sun -> rain over the convertible ----------
+var rain = ""; for (var r = 0; r < 40; r++) rain += '<line x1="' + ((r * 137) % 1080) + '" y1="' + ((r * 293) % 1300) + '" x2="' + ((r * 137) % 1080 - 16) + '" y2="' + ((r * 293) % 1300 + 60) + '" stroke="#9fc4ff" stroke-width="4" opacity=".5"/>';
+K.add("#c7", bg("b7", "#22304a", "#040507", ".5", ".4") +
+  '<g transform="translate(540,600)"><g id="sn7"><use href="#sun"/></g><g id="cl7" opacity="0"><ellipse cx="-60" rx="150" ry="80" fill="#6a7088"/><ellipse cx="80" cy="-30" rx="130" ry="90" fill="#7a8098"/></g></g>' +
+  '<g id="rn7" opacity="0">' + rain + '</g>' +
+  '<g transform="translate(540,1250)"><use href="#conv"/></g>' +
+  actor("a7", 500, 1120, 0.5, { light: [0, -1], rim: "#8fc4ff" }, { sun: { lid: 0.1, brow: 0, mouth: "smile" }, wet: { lid: 0.4, brow: -0.6, mouth: "frown", sweat: 1 } }, "sun"));
+xf("#s6", "#s7", V[6] - 0.3, V[7] - V[6] + 0.6);
+tl.to("#sn7", { opacity: 0, duration: 0.5 }, V[6] + 1.0); tl.to("#cl7", { opacity: 1, duration: 0.5 }, V[6] + 1.0); tl.to("#rn7", { opacity: 1, duration: 0.4 }, V[6] + 1.3);
+ex("a7", "sun", "wet", V[6] + 1.3); breathe("a7", V[6], V[7]);
+txt("#t2", "tomorrow <b>won't feel like today.</b>", V[6] + 0.1, V[7] - 0.25);
+
+// ---------- S8: payoff + loop ----------
+K.add("#c8", bg("b8", "#5a3a0c", "#060403", ".5", ".6") +
+  actor("a8", 540, 980, 1.05, { light: [0, 1], rim: "#ffd27a" }, { firm: { lid: 0.2, brow: 0.4, mouth: "flat" }, sure: { lid: 0.15, brow: 0.1, mouth: "smile" } }, "firm") +
+  '<g id="cta" opacity="0"><rect x="50" y="470" width="980" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="550" text-anchor="middle" class="ar" font-size="35" fill="#fff">Ever bought for the weather? <tspan fill="#7dff9a">YES</tspan> / <tspan fill="#ff5a6a">NO</tspan></text></g>');
+xf("#s7", "#s8", V[7] - 0.3, D - V[7] + 0.6);
+txt("#t3", "one warm week. <b>years of driving.</b>", V[8] + 0.2);
+ex("a8", "firm", "sure", V[7] + 1.4); react("a8", V[7] + 1.5);
+K.pop(tl, "#cta", V[8] + 1.2, 0.6);
+breathe("a8", V[7], D); blink("a8", V[8] + 0.5);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

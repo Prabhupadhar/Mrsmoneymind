@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Your friend invested. Suddenly, you want in.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.866
+ },
+ {
+  "text": "You'd decide on your own, right? Researchers tested that.",
+  "mood": "curious",
+  "start": 2.166,
+  "end": 4.678
+ },
+ {
+  "text": "A brokerage in Brazil offered a new investment to a hundred and fifty pairs of friends and relatives.",
+  "mood": "neutral",
+  "start": 4.978,
+  "end": 10.032
+ },
+ {
+  "text": "Heard nothing about their friend? Forty-two percent bought.",
+  "mood": "neutral",
+  "start": 10.332,
+  "end": 12.951
+ },
+ {
+  "text": "Heard their friend wanted it, but lost a lottery and couldn't buy? Seventy-one percent.",
+  "mood": "curious",
+  "start": 13.301,
+  "end": 17.372
+ },
+ {
+  "text": "But heard their friend actually got it? Ninety-three percent.",
+  "mood": "shocked",
+  "start": 17.872,
+  "end": 20.623
+ },
+ {
+  "text": "We copy what friends choose, and we want what they own.",
+  "mood": "curious",
+  "start": 20.973,
+  "end": 23.419
+ },
+ {
+  "text": "So before you copy a friend's investment, ask: would I buy this alone?",
+  "mood": "warm",
+  "start": 23.769,
+  "end": 27.409
+ },
+ {
+  "text": "That's why when your friend invests, you suddenly want in.",
+  "mood": "warm",
+  "start": 27.759,
+  "end": 30.477
+ }
+]

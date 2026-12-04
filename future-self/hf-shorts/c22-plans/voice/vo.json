@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Sixty-one percent paid more. For nothing.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.822
+ },
+ {
+  "text": "Insurance menus make your head spin. So you grab the safe-looking one.",
+  "mood": "curious",
+  "start": 2.122,
+  "end": 5.496
+ },
+ {
+  "text": "At one big US firm, over fifty thousand workers built a plan from forty-eight options.",
+  "mood": "neutral",
+  "start": 5.796,
+  "end": 10.502
+ },
+ {
+  "text": "But a lower deductible often cost over five hundred dollars more a year, to save at most two fifty.",
+  "mood": "neutral",
+  "start": 10.852,
+  "end": 16.021
+ },
+ {
+  "text": "Thirty-five of the thirty-six low-deductible plans were simply worse.",
+  "mood": "curious",
+  "start": 16.371,
+  "end": 19.715
+ },
+ {
+  "text": "Still, sixty-one percent of people chose one.",
+  "mood": "shocked",
+  "start": 20.215,
+  "end": 22.378
+ },
+ {
+  "text": "On average, they could have saved three hundred seventy-three dollars a year.",
+  "mood": "curious",
+  "start": 22.728,
+  "end": 25.932
+ },
+ {
+  "text": "So before you pay to lower a deductible, check what you could ever save.",
+  "mood": "warm",
+  "start": 26.282,
+  "end": 29.786
+ },
+ {
+  "text": "Because safe-looking cost them three seventy-three.",
+  "mood": "warm",
+  "start": 30.136,
+  "end": 32.49
+ }
+]

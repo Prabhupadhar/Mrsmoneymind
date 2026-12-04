@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 88px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="34" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="34" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s4" class="scene"><g id="c4"></g></g>
+    <g id="s5" class="scene"><g id="c5"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s7" class="scene"><g id="c7"></g></g>
+    <g id="s8" class="scene"><g id="c8"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="34"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="34"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="34"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="34"></div>
+  <div id="t5" class="cap t clip" data-start="0" data-duration="34"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+function hat(x, y, s) { return '<g transform="translate(' + x + ',' + (y - 118 * s) + ') scale(' + s + ')"><ellipse cx="0" cy="0" rx="200" ry="34" fill="#2a2a30" stroke="#1a120c" stroke-width="6"/><path d="M-115,0 Q-120,-120 0,-125 Q120,-120 115,0Z" fill="#3a3a44" stroke="#1a120c" stroke-width="6"/><rect x="-113" y="-34" width="226" height="26" fill="#8a2a2a"/></g>'; }
+function shades(x, y, s) { return '<g transform="translate(' + x + ',' + y + ') scale(' + s + ')"><rect x="-108" y="-38" width="92" height="62" rx="20" fill="#111"/><rect x="16" y="-38" width="92" height="62" rx="20" fill="#111"/><rect x="-18" y="-20" width="36" height="10" fill="#111"/></g>'; }
+function tie(x, y, s) { return '<g transform="translate(' + x + ',' + (y + 175 * s) + ') scale(' + s + ')"><path d="M-22,0 L22,0 L14,22 L30,140 L0,175 L-30,140 L-14,22Z" fill="#2a5aaa" stroke="#1a120c" stroke-width="5"/></g>'; }
+function bubble(id, x, y, w, txt, col) { return '<g transform="translate(' + x + ',' + y + ')"><g id="' + id + '" opacity="0"><rect x="' + (-w / 2) + '" y="-60" width="' + w + '" height="120" rx="36" fill="#fff" stroke="#1a120c" stroke-width="6"/><path d="M-30,58 L-10,100 L20,58Z" fill="#fff" stroke="#1a120c" stroke-width="6"/><rect x="-28" y="50" width="46" height="12" fill="#fff"/><text y="22" text-anchor="middle" class="lk" font-size="58" fill="' + col + '" stroke-width="0">' + txt + '</text></g></g>'; }
+function desk(y) { return '<rect x="560" y="' + y + '" width="500" height="60" rx="8" fill="#6a4a2a" stroke="#1a120c" stroke-width="6"/><rect x="590" y="' + (y + 60) + '" width="440" height="200" fill="#4a321c" stroke="#1a120c" stroke-width="6"/><g transform="translate(810,' + (y - 40) + ')"><rect x="-120" y="-34" width="240" height="68" rx="8" fill="#e6dccb" stroke="#1a120c" stroke-width="5"/><text y="14" text-anchor="middle" class="ar" font-size="34" fill="#1a120c">ADVISER</text></g>'; }
+var advX = { lid: 0.25, brow: 0.1, mouth: "smile", look: [-26, 0] };
+
+// ---------- S1 HOOK: undercover client meets adviser ----------
+K.add("#c1", bg("b1", "#2a2a3a", "#040406", ".6", ".5") +
+  actor("adv1", 810, 960, 0.75, { light: [-1, -1], rim: "#8ab4ff" }, { calm: advX }, "calm") + tie(810, 960, 0.75) + desk(1160) +
+  '<g id="spy">' + actor("a1", 290, 1080, 0.8, { light: [1, -1], rim: "#ffd27a" }, { sly: { lid: 0.3, brow: 0.4, mouth: "flat", look: [26, 0] } }, "sly") + hat(290, 1080, 0.8) + shades(290, 1072, 0.8) + '</g>');
+K.show(tl, "#s1", 0);
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "<b>undercover clients</b> met real advisers", V[1] - 0.25);
+tl.fromTo("#spy", { x: -140 }, { x: 0, duration: 0.8, ease: "power3.out" }, 0);
+breathe("adv1", 0, V[1]); blink("adv1", 1.4);
+
+// ---------- S2: you'd hope an adviser fixes your mistakes ----------
+K.add("#c2", bg("b2", "#3a2a10", "#050403", ".5", ".5") +
+  '<g transform="translate(540,1330)"><g id="pl"><rect x="-260" y="-160" width="520" height="320" rx="14" fill="#efe8da" stroke="#1a120c" stroke-width="7"/><text y="-90" text-anchor="middle" class="ar" font-size="42" fill="#1a120c">MY MONEY PLAN</text>' +
+  '<g fill="#9a8a7a"><rect x="-200" y="-40" width="400" height="14"/><rect x="-200" y="0" width="360" height="14"/><rect x="-200" y="40" width="380" height="14"/></g><g id="fix" opacity="0"><circle cx="190" cy="80" r="56" fill="#1a8a4a" stroke="#1a120c" stroke-width="6"/><path d="M162,80 L182,100 L220,60" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/></g></g></g>' +
+  actor("a2", 540, 820, 1.0, { light: [0, 1], rim: "#ffd27a" }, { hope: { lid: 0.1, brow: -0.3, mouth: "smile", look: [0, 26] } }, "hope"));
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+tl.fromTo("#pl", { y: 300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, V[1] + 0.1);
+K.pop(tl, "#fix", V[1] + 1.3, 0.4);
+breathe("a2", V[1], V[2]); blink("a2", V[1] + 1.0);
+
+// ---------- S3: Boston, 284 visits by trained actors ----------
+var pins = ""; for (var i = 0; i < 28; i++) pins += '<g transform="translate(' + (160 + (i * 137) % 760) + ',' + (520 + Math.floor(i / 7) * 130 + (i % 3) * 30) + ')"><g class="pin"><path d="M0,0 C-30,-30 -30,-70 0,-70 C30,-70 30,-30 0,0Z" fill="#ff5a6a" stroke="#1a120c" stroke-width="4"/><circle cy="-46" r="10" fill="#fff"/></g></g>';
+K.add("#c3", bg("b3", "#2a2a3a", "#040406", ".5", ".45") + pins +
+  '<text id="bos" x="540" y="1110" text-anchor="middle" class="ar" font-size="52" fill="#ffd27a" opacity="0">BOSTON</text>' +
+  '<text id="n284" x="540" y="1270" text-anchor="middle" class="lk" font-size="150" fill="#fff" stroke-width="12">0</text>' +
+  '<text id="n284b" x="540" y="1350" text-anchor="middle" class="ar" font-size="44" fill="#e6dccb" opacity="0">visits to real advisers</text>');
+xf("#s2", "#s3", V[2] - 0.3, V[3] - V[2] + 0.6);
+K.pop(tl, "#bos", V[2] + 0.2, 0.5);
+tl.fromTo(".pin", { opacity: 0, y: -60 }, { opacity: 1, y: 0, duration: 0.25, stagger: 0.05, ease: "bounce.out", immediateRender: false }, V[2] + 0.8);
+tl.fromTo(["#n284", "#n284b"], { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, V[2] + 2.2);
+K.counter(tl, "#n284", 0, 284, V[2] + 2.2, 1.2, function (v) { return Math.round(v); });
+
+// ---------- S4: the textbook portfolio ----------
+K.add("#c4", bg("b4", "#0c4a2a", "#030605", ".5", ".45") +
+  '<g transform="translate(540,880)"><g id="fold"><rect x="-300" y="-220" width="600" height="440" rx="20" fill="#e6c870" stroke="#1a120c" stroke-width="7"/><rect x="-300" y="-250" width="220" height="60" rx="14" fill="#e6c870" stroke="#1a120c" stroke-width="7"/>' +
+  '<text y="-110" text-anchor="middle" class="lk" font-size="74" fill="#1a120c" stroke-width="0">INDEX FUNDS</text>' +
+  '<g class="ar" font-size="44" fill="#3a2a1a"><text x="-220" y="-10">✓ low fees</text><text x="-220" y="70">✓ spread out</text><text x="-220" y="150">✓ textbook</text></g></g></g>' +
+  actor("a4", 540, 1430, 0.6, { light: [0, -1], rim: "#7dff9a" }, { ok: { lid: 0.2, brow: 0.2, mouth: "smile", look: [0, -26] } }, "ok"));
+xf("#s3", "#s4", V[3] - 0.3, V[4] - V[3] + 0.6);
+tl.fromTo("#fold", { y: 300, opacity: 0, rotation: -6 }, { y: 0, opacity: 1, rotation: 0, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, V[3] + 0.1);
+breathe("a4", V[3], V[4]); blink("a4", V[3] + 2.0);
+
+// ---------- S5: adviser praises it first ----------
+K.add("#c5", bg("b5", "#2a2a3a", "#040406", ".6", ".5") +
+  actor("adv5", 700, 1000, 0.95, { light: [-1, -1], rim: "#8ab4ff" }, { grin: { lid: 0.1, brow: -0.2, mouth: "grin", look: [-26, 0] } }, "grin") + tie(700, 1000, 0.95) +
+  bubble("bb5", 560, 640, 560, "GREAT CHOICE!", "#1a8a4a") +
+  actor("a5", 220, 1260, 0.55, { light: [1, -1], rim: "#ffd27a" }, { pleased: { lid: 0.2, brow: 0, mouth: "smile", look: [26, -10] } }, "pleased") + hat(220, 1260, 0.55));
+xf("#s4", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
+K.pop(tl, "#bb5", V[4] + 0.4, 0.5);
+breathe("adv5", V[4], V[5]); breathe("a5", V[4], V[5]);
+
+// ---------- S6 TWIST: 85% said change it ----------
+K.add("#c6", bg("b6", "#4a0a18", "#060407", ".6", ".5") +
+  actor("adv6", 760, 1180, 0.85, { light: [-1, -1], rim: "#ff7a8a" }, { calm: { lid: 0.3, brow: 0.3, mouth: "flat", look: [-26, 0] }, sell: { lid: 0.2, brow: -0.2, mouth: "grin", look: [-26, 0] } }, "calm") + tie(760, 1180, 0.85) +
+  bubble("bb6", 620, 840, 600, "LET'S CHANGE IT.", "#c2273a") +
+  '<text id="p85" x="540" y="640" text-anchor="middle" class="lk" font-size="150" fill="#ff5a6a" stroke-width="14" opacity="0">0%</text>' +
+  actor("a6", 250, 1300, 0.5, { light: [1, -1], rim: "#ff7a8a" }, { look: { lid: 0.2, brow: 0, mouth: "flat", look: [26, -10] }, wide: { lid: 0.0, brow: -0.6, mouth: "o", look: [26, -10], pupil: 8 } }, "look") + hat(250, 1300, 0.5));
+xf("#s5", "#s6", V[5] - 0.3, V[6] - V[5] + 0.6);
+K.pop(tl, "#bb6", V[5] + 2.2, 0.5);
+ex("adv6", "calm", "sell", V[5] + 2.2);
+tl.fromTo("#p85", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, V[5] + 1.0);
+K.counter(tl, "#p85", 0, 85, V[5] + 1.0, 1.4, function (v) { return Math.round(v) + "%"; });
+ex("a6", "look", "wide", V[5] + 2.4); react("a6", V[5] + 2.4); breathe("adv6", V[5], V[6]);
+txt("#t2", "<b>change it.</b>", V[5] + 2.5, V[6] - 0.25);
+
+// ---------- S7: toward active funds with higher fees ----------
+K.add("#c7", bg("b7", "#3a2a10", "#050403", ".5", ".45") +
+  '<g transform="translate(540,700)"><g id="ix"><rect x="-260" y="-80" width="520" height="160" rx="24" fill="#1a8a4a" stroke="#1a120c" stroke-width="7"/><text y="22" text-anchor="middle" class="lk" font-size="62" fill="#fff" stroke-width="8">INDEX · LOW FEE</text></g></g>' +
+  '<g transform="translate(540,900)"><g id="ar7" opacity="0"><path d="M0,90 L-60,10 L-24,10 L-24,-60 L24,-60 L24,10 L60,10Z" fill="#ffd23b" stroke="#1a120c" stroke-width="5"/></g></g>' +
+  '<g transform="translate(540,1100)"><g id="ac" opacity="0"><rect x="-300" y="-80" width="600" height="160" rx="24" fill="#c2273a" stroke="#1a120c" stroke-width="7"/><text y="22" text-anchor="middle" class="lk" font-size="62" fill="#fff" stroke-width="8">ACTIVE · $$$ FEES</text></g></g>' +
+  actor("a7", 540, 1450, 0.55, { light: [0, -1], rim: "#ffd27a" }, { meh: { lid: 0.35, brow: 0.5, mouth: "frown", look: [0, -26] } }, "meh"));
+xf("#s6", "#s7", V[6] - 0.3, V[7] - V[6] + 0.6);
+K.pop(tl, "#ar7", V[6] + 0.5, 0.3); K.pop(tl, "#ac", V[6] + 0.8, 0.5);
+tl.to("#ix", { opacity: 0.35, duration: 0.4 }, V[6] + 1.0);
+breathe("a7", V[6], V[7]);
+
+// ---------- S8: ask how they get paid; loop; pill ----------
+K.add("#c8", bg("b8", "#2a2a3a", "#040406", ".5", ".6") +
+  actor("a8", 540, 1020, 0.95, { light: [0, 1], rim: "#ffd27a" }, { firm: { lid: 0.2, brow: 0.4, mouth: "flat" }, warm: { lid: 0.15, brow: 0, mouth: "smile" } }, "firm") +
+  bubble("bb8", 540, 700, 720, "HOW ARE YOU PAID?", "#1a120c") +
+  '<g id="cta" opacity="0"><rect x="50" y="470" width="980" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="550" text-anchor="middle" class="ar" font-size="38" fill="#fff">Do you trust money advisers? <tspan fill="#7dff9a">YES</tspan> / <tspan fill="#ff5a6a">NO</tspan></text></g>');
+xf("#s7", "#s8", V[7] - 0.3, D - V[7] + 0.6);
+K.pop(tl, "#bb8", V[7] + 0.8, 0.5);
+tl.to("#bb8", { opacity: 0, duration: 0.3 }, V[8] + 1.1);
+ex("a8", "firm", "warm", V[8]); react("a8", V[8] + 0.1);
+txt("#t3", "praise first. <b>then change.</b>", V[8] + 0.3);
+K.pop(tl, "#cta", V[8] + 1.4, 0.6);
+breathe("a8", V[7], D); blink("a8", V[8] + 1.8);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

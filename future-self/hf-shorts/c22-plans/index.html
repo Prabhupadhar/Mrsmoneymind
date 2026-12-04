@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 100px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="34" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="34" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s4" class="scene"><g id="c4"></g></g>
+    <g id="s5" class="scene"><g id="c5"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s7" class="scene"><g id="c7"></g></g>
+    <g id="s8" class="scene"><g id="c8"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="34"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="34"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="34"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="34"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+function people(cls, x0, y0, gap, r) { var m = ""; for (var i = 0; i < 100; i++) m += '<g transform="translate(' + (x0 + (i % 10) * gap) + ',' + (y0 + Math.floor(i / 10) * gap) + ')"><g class="' + cls + '"><circle cy="' + (-r * 0.9) + '" r="' + (r * 0.55) + '" fill="#6a6a78"/><path d="M' + (-r * 0.8) + ',' + (r * 0.9) + ' C' + (-r * 0.8) + ',0 ' + (r * 0.8) + ',0 ' + (r * 0.8) + ',' + (r * 0.9) + 'Z" fill="#6a6a78"/></g></g>'; return m; }
+function redden(cls, n, t, dur) { var els = Array.prototype.slice.call(document.querySelectorAll("." + cls)).slice(0, n); var parts = []; els.forEach(function (e) { parts.push.apply(parts, e.querySelectorAll("circle,path")); }); tl.to(parts, { fill: "#ff5a6a", duration: 0.05, stagger: dur / parts.length }, t); }
+var form = function (w, h) { var m = '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="12" fill="#f4efe4" stroke="#1a120c" stroke-width="6"/>'; for (var i = 0; i < 4; i++) m += '<rect x="' + (-w / 2 + 24) + '" y="' + (-h / 2 + 30 + i * (h - 60) / 4) + '" width="' + (w - 48) * (0.5 + 0.12 * (i % 3)) + '" height="14" rx="6" fill="#cfc6b8"/>'; return m; };
+
+// ---------- S1 HOOK: 61 of 100 people go red; a confusing form ----------
+K.add("#c1", bg("b1", "#2a2e3a", "#040507", ".5", ".55") + people("p1", 165, 560, 83, 26) +
+  '<text id="n61" x="540" y="1440" text-anchor="middle" class="lk" font-size="140" fill="#ff5a6a" stroke-width="14">0%</text>');
+K.show(tl, "#s1", 0);
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "<b>61%</b> paid more. for <b>nothing.</b>", V[1] - 0.25);
+tl.fromTo(".p1", { y: 30, opacity: 0.4 }, { y: 0, opacity: 1, duration: 0.3, stagger: 0.004, ease: "power2.out" }, 0);
+redden("p1", 61, 0.2, 1.3);
+tl.fromTo("#n61", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.25);
+K.counter(tl, "#n61", 0, 61, 0.25, 1.3, function (v) { return Math.round(v) + "%"; });
+
+// ---------- S2: insurance menus make your head spin ----------
+var fl = ""; [[-330, -240, -12], [320, -260, 10], [-360, 120, 8], [350, 140, -9]].forEach(function (p, i) { fl += '<g transform="translate(' + (540 + p[0]) + ',' + (900 + p[1]) + ') rotate(' + p[2] + ')"><g class="fm">' + form(220, 150) + '</g></g>'; });
+K.add("#c2", bg("b2", "#2a2e3a", "#040507", ".5", ".5") + fl +
+  actor("a2", 540, 950, 1.0, { light: [0, -1], rim: "#b8c4e8" }, { dizzy: { lid: 0.2, brow: -0.5, mouth: "wobble", sweat: 1, look: [14, -8] }, pick: { lid: 0.15, brow: 0, mouth: "smile", look: [0, 26] } }, "dizzy") +
+  '<g class="ar" font-size="40" fill="#ffd27a" text-anchor="middle"><text x="540" y="1340">DEDUCTIBLE · PREMIUM · COPAY</text></g>' +
+  '<g transform="translate(540,1460)"><g id="safe" opacity="0"><rect x="-200" y="-60" width="400" height="120" rx="16" fill="#7dff9a" stroke="#1a120c" stroke-width="6"/><text y="20" text-anchor="middle" class="ar" font-size="46" fill="#0d3a1e">"SAFE" PLAN</text></g></g>');
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+tl.fromTo(".fm", { rotation: -20 }, { rotation: 20, transformOrigin: "50% 50%", duration: 0.5, repeat: 5, yoyo: true, ease: "sine.inOut", immediateRender: false }, V[1]);
+K.pop(tl, "#safe", V[1] + 2.4, 0.5);
+ex("a2", "dizzy", "pick", V[1] + 2.4); breathe("a2", V[1], V[2]);
+
+// ---------- S3: 50,000+ workers, 48 options ----------
+var cards = ""; for (var i = 0; i < 48; i++) cards += '<g transform="translate(' + (175 + (i % 8) * 104) + ',' + (560 + Math.floor(i / 8) * 104) + ')"><g class="cd"><rect x="-40" y="-40" width="80" height="80" rx="10" fill="#22304a" stroke="#8fc4ff" stroke-width="3"/><text y="14" text-anchor="middle" class="ar" font-size="30" fill="#8fc4ff">' + (i + 1) + '</text></g></g>';
+K.add("#c3", bg("b3", "#16305a", "#04050b", ".5", ".45") + cards +
+  '<text id="n50" x="540" y="1270" text-anchor="middle" class="ar" font-size="46" fill="#ffd27a" opacity="0">50,000+ WORKERS · 48 OPTIONS</text>');
+xf("#s2", "#s3", V[2] - 0.3, V[3] - V[2] + 0.6);
+tl.fromTo(".cd", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, transformOrigin: "50% 50%", duration: 0.2, stagger: 0.025, ease: "back.out(2)", immediateRender: false }, V[2] + 0.3);
+K.pop(tl, "#n50", V[2] + 2.0, 0.6);
+
+// ---------- S4: lower deductible: pay $500+ more to save at most $250 ----------
+K.add("#c4", bg("b4", "#3a2410", "#060403", ".5", ".5") +
+  '<g transform="translate(540,760)"><g id="pay" opacity="0"><rect x="-380" y="-110" width="760" height="220" rx="20" fill="#2a0d12" stroke="#ff5a6a" stroke-width="7"/><text y="-20" text-anchor="middle" class="ar" font-size="44" fill="#f5e6e8">PAY EXTRA, PER YEAR</text><text y="70" text-anchor="middle" class="lk" font-size="96" fill="#ff5a6a" stroke-width="10">$500+</text></g></g>' +
+  '<g transform="translate(540,1120)"><g id="sav" opacity="0"><rect x="-380" y="-110" width="760" height="220" rx="20" fill="#0d2a1a" stroke="#7dff9a" stroke-width="7"/><text y="-20" text-anchor="middle" class="ar" font-size="44" fill="#e6f5ea">SAVE, AT MOST</text><text y="70" text-anchor="middle" class="lk" font-size="96" fill="#7dff9a" stroke-width="10">$250</text></g></g>' +
+  actor("a4", 540, 1420, 0.55, { light: [0, -1], rim: "#ffd27a" }, { hm: { lid: 0.3, brow: 0.3, mouth: "flat", look: [0, -26] } }, "hm"));
+xf("#s3", "#s4", V[3] - 0.3, V[4] - V[3] + 0.6);
+K.pop(tl, "#pay", V[3] + 1.0, 0.6); K.pop(tl, "#sav", V[3] + 3.0, 0.6);
+breathe("a4", V[3], V[4]);
+
+// ---------- S5: 35 of the 36 low-deductible plans were worse ----------
+var lc = ""; for (var j = 0; j < 36; j++) lc += '<g transform="translate(' + (195 + (j % 6) * 138) + ',' + (580 + Math.floor(j / 6) * 118) + ')"><g class="lc"><rect x="-52" y="-44" width="104" height="88" rx="10" fill="#f4efe4" stroke="#1a120c" stroke-width="4"/>' +
+  (j < 35 ? '<path class="xx" d="M-30,-26 L30,26 M30,-26 L-30,26" stroke="#d61f36" stroke-width="10" stroke-linecap="round" opacity="0"/>' : '<path id="ok" d="M-26,4 L-6,24 L28,-20" fill="none" stroke="#1d8a4a" stroke-width="10" stroke-linecap="round" opacity="0"/>') + '</g></g>';
+K.add("#c5", bg("b5", "#2a2e3a", "#040507", ".5", ".45") + lc +
+  '<text id="n35" x="540" y="1330" text-anchor="middle" class="lk" font-size="100" fill="#ff5a6a" stroke-width="10" opacity="0">35 OF 36: WORSE</text>');
+xf("#s4", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
+tl.to(".xx", { opacity: 1, duration: 0.05, stagger: 0.05 }, V[4] + 0.3);
+tl.to("#ok", { opacity: 1, duration: 0.2 }, V[4] + 2.1);
+K.pop(tl, "#n35", V[4] + 2.3, 0.6);
+
+// ---------- S6 TWIST: still, 61% chose one ----------
+K.add("#c6", bg("b6", "#4a0a18", "#060407", ".5", ".4") + people("p6", 165, 500, 70, 22) +
+  '<text id="t61" x="540" y="1270" text-anchor="middle" class="lk" font-size="150" fill="#ff5a6a" stroke-width="14" opacity="0">61%</text>' +
+  actor("a6", 540, 1460, 0.5, { light: [0, -1], rim: "#ff7a8a" }, { wide: { lid: 0.0, brow: -0.6, mouth: "o", look: [0, -26], pupil: 8, sweat: 1 } }, "wide"));
+xf("#s5", "#s6", V[5] - 0.4, V[6] - V[5] + 0.6);
+redden("p6", 61, V[5] + 0.3, 1.0);
+K.pop(tl, "#t61", V[5] + 1.2, 0.5);
+react("a6", V[5] + 1.25); breathe("a6", V[5], V[6]);
+
+// ---------- S7: $373 a year they could have saved ----------
+var coins = ""; for (var c = 0; c < 8; c++) coins += '<g transform="translate(540,' + (1150 - c * 30) + ')"><g class="cn" opacity="0"><ellipse cy="10" rx="120" ry="30" fill="#8a6a14"/><rect x="-120" y="-14" width="240" height="24" fill="#c9971c"/><ellipse cy="-14" rx="120" ry="30" fill="#ffd23b" stroke="#1a120c" stroke-width="4"/></g></g>';
+K.add("#c7", bg("b7", "#3a2a08", "#050403", ".5", ".5") + coins +
+  '<text id="n373" x="540" y="700" text-anchor="middle" class="lk" font-size="160" fill="#ffd23b" stroke-width="14">$0</text>' +
+  '<text x="540" y="800" text-anchor="middle" class="ar" font-size="46" fill="#e6dccb">could have saved, per year</text>');
+xf("#s6", "#s7", V[6] - 0.3, V[7] - V[6] + 0.6);
+K.counter(tl, "#n373", 0, 373, V[6] + 0.4, 1.4, function (v) { return "$" + Math.round(v); });
+tl.fromTo(".cn", { opacity: 0, y: -200 }, { opacity: 1, y: 0, duration: 0.25, stagger: 0.12, ease: "bounce.out", immediateRender: false }, V[6] + 0.4);
+
+// ---------- S8: payoff + loop ----------
+K.add("#c8", bg("b8", "#5a3a0c", "#060403", ".5", ".6") +
+  actor("a8", 540, 960, 1.05, { light: [0, 1], rim: "#ffd27a" }, { firm: { lid: 0.2, brow: 0.4, mouth: "flat", look: [0, 24] }, sure: { lid: 0.15, brow: 0.1, mouth: "smile", look: [0, 24] } }, "firm") +
+  '<g transform="translate(540,1350)"><g id="chk" opacity="0"><rect x="-400" y="-100" width="800" height="200" rx="20" fill="#f4efe4" stroke="#1a120c" stroke-width="8"/><text y="-12" text-anchor="middle" class="ar" font-size="42" fill="#1a120c">Extra cost vs.</text><text y="52" text-anchor="middle" class="ar" font-size="42" fill="#1d8a4a">the most I could save?</text></g></g>' +
+  '<g id="cta" opacity="0"><rect x="50" y="470" width="980" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="550" text-anchor="middle" class="ar" font-size="36" fill="#fff">Do you pick the lowest deductible? <tspan fill="#ff5a6a">YES</tspan> / <tspan fill="#7dff9a">NO</tspan></text></g>');
+xf("#s7", "#s8", V[7] - 0.3, D - V[7] + 0.6);
+K.pop(tl, "#chk", V[7] + 0.8, 0.5);
+ex("a8", "firm", "sure", V[7] + 1.4); react("a8", V[7] + 1.5);
+txt("#t2", "safe-looking cost <b>$373.</b>", V[8] + 0.2);
+K.pop(tl, "#cta", V[8] + 1.3, 0.6);
+breathe("a8", V[7], D); blink("a8", V[8] + 0.5);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
