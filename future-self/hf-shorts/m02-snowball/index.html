@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>#root, html, body { background: #0c0c0c; }</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="9" data-width="1080" data-height="1920">
+  <svg id="art" class="clip" data-start="0" data-duration="9" viewBox="0 0 1080 1920">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121212"/><stop offset=".55" stop-color="#0c0c0c"/><stop offset="1" stop-color="#050505"/></linearGradient>
+      <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+      <radialGradient id="key" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e7c8" stop-opacity=".22"/><stop offset="1" stop-color="#f6e7c8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="pg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9cc4ff" stop-opacity=".45"/><stop offset="1" stop-color="#9cc4ff" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gold" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fff1c4"/><stop offset=".35" stop-color="#f0c25a"/><stop offset="1" stop-color="#9a6a14"/></radialGradient>
+      <radialGradient id="grey" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#b8b4ac"/><stop offset=".4" stop-color="#7d7a74"/><stop offset="1" stop-color="#3a3936"/></radialGradient>
+      <filter id="b3"><feGaussianBlur stdDeviation="3"/></filter>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0"/></filter>
+    </defs>
+    <rect width="1080" height="1920" fill="url(#bg)"/>
+    <g id="cam"><g id="scene"></g></g>
+    <rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+  </svg>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+// Illustration: $200 a month at 7% a year until 65. Start at 25: ~$525K. Start at 35: ~$244K.
+var D = window.DUR, S = 300, K = 0.22, T0 = 0.8, T1 = 5.0, XB = 130, XEND = 1000;
+var LANES = [{ y0: 900, start: 25 }, { y0: 1300, start: 35 }];
+function cl(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function sm(e0, e1, t) { var u = cl((t - e0) / (e1 - e0), 0, 1); return u * u * (3 - 2 * u); }
+function mix(a, b, u) { return a + (b - a) * u; }
+function ly(l, x) { return l.y0 + (x - 40) * K; }
+function fv(years) { var r = .07 / 12, n = Math.max(0, years) * 12; return 200 * (Math.pow(1 + r, n) - 1) / r; }
+function age(t) { return 25 + 40 * cl((t - T0) / (T1 - T0), 0, 1); }
+function tAt(a) { return T0 + (T1 - T0) * (a - 25) / 40; }
+function pose(push, phone) {
+  var j = { hip: [0, -.40], sh: [.005 + .03 * push, -.70], head: [.03 + .04 * push + .01 * phone, -.885 + .01 * phone],
+    fa: [.065, 0], fb: [-.065, 0], ka: [.045, -.20], kb: [-.045, -.20], phone: [.16, -.67] };
+  function M(a, b, c) { return [mix(mix(a[0], b[0], phone), c[0], push), mix(mix(a[1], b[1], phone), c[1], push)]; }
+  j.ha = M([.095, -.41], [.15, -.66], [.27, -.58]); j.hb = M([-.09, -.41], [.13, -.64], [.25, -.52]);
+  j.ea = M([.075, -.55], [.09, -.55], [.15, -.62]); j.eb = M([-.07, -.55], [.04, -.55], [.12, -.58]);
+  return j;
+}
+function fig(x, y, s, j, col, phoneOn) {
+  function P(k) { return (x + j[k][0] * s).toFixed(1) + "," + (y + j[k][1] * s).toFixed(1); }
+  function L(a, b, c, w) { return '<path d="M' + P(a) + ' L' + P(b) + (c ? ' L' + P(c) : '') + '" fill="none" stroke="' + col + '" stroke-width="' + (w * s).toFixed(1) + '" stroke-linecap="round" stroke-linejoin="round"/>'; }
+  var g = L('hip', 'kb', 'fb', .072) + L('sh', 'eb', 'hb', .062) + L('sh', 'hip', null, .135) + L('hip', 'ka', 'fa', .072) + L('sh', 'ea', 'ha', .062);
+  g += '<circle cx="' + (x + j.head[0] * s).toFixed(1) + '" cy="' + (y + j.head[1] * s).toFixed(1) + '" r="' + (.083 * s).toFixed(1) + '" fill="' + col + '"/>';
+  if (phoneOn > 0.01) { var px = x + j.phone[0] * s, py = y + j.phone[1] * s;
+    g += '<g opacity="' + phoneOn.toFixed(2) + '"><rect x="' + (px - .015 * s).toFixed(1) + '" y="' + (py - .025 * s).toFixed(1) + '" width="' + (.03 * s).toFixed(1) + '" height="' + (.05 * s).toFixed(1) + '" rx="3" fill="#cfe3ff"/><circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="' + (.09 * s).toFixed(1) + '" fill="url(#pg)"/></g>'; }
+  return g;
+}
+function money(v) { return v < 1000 ? '$' + Math.round(v) : '$' + Math.round(v / 1000) + 'K'; }
+var CANDLES = ""; for (var i = 0; i < 16; i++) { var cx = 60 + i * 64, base = 720 - i * 14 + (i % 3) * 30, h = 50 + (i * 37) % 60;
+  CANDLES += '<line x1="' + cx + '" y1="' + (base - h - 25) + '" x2="' + cx + '" y2="' + (base + 25) + '" stroke="#262626" stroke-width="3"/><rect x="' + (cx - 12) + '" y="' + (base - h) + '" width="24" height="' + h + '" fill="#222"/>'; }
+var CS = Math.cos(Math.atan(K)), SN = Math.sin(Math.atan(K));
+function draw(t) {
+  var s = '<g filter="url(#b3)" opacity=".7">' + CANDLES + '</g>', a = age(t), out = sm(5.0, 5.4, t);
+  s += '<ellipse cx="' + XB + '" cy="' + (ly(LANES[0], XB) - 150) + '" rx="300" ry="300" fill="url(#key)"/>';
+  for (var k = 0; k < 2; k++) {
+    var l = LANES[k], A = k === 0, ts = tAt(l.start), started = t >= ts;
+    // lane: dark land, glowing edge, the "65" post at the end
+    s += '<path d="M-20,' + ly(l, -20).toFixed(0) + ' L1100,' + ly(l, 1100).toFixed(0) + ' L1100,' + (ly(l, 1100) + 260).toFixed(0) + ' L-20,' + (ly(l, -20) + 260).toFixed(0) + 'Z" fill="url(#land)"/>';
+    s += '<path d="M-20,' + ly(l, -20).toFixed(0) + ' L1100,' + ly(l, 1100).toFixed(0) + '" stroke="' + (A ? '#e8b54a' : '#5a5650') + '" stroke-width="4"' + (A ? ' filter="url(#glow)"' : '') + '/>';
+    s += '<line x1="' + XEND + '" y1="' + ly(l, XEND) + '" x2="' + XEND + '" y2="' + (ly(l, XEND) - 60) + '" stroke="#6b6b6b" stroke-width="4"/>';
+    s += '<text x="' + XEND + '" y="' + (ly(l, XEND) - 72) + '" text-anchor="middle" font-family="Inter" font-weight="600" font-size="22" fill="#7a7a7a" letter-spacing="3">65</text>';
+    // ball: value-sized, rolls from the figure to the post, accelerating
+    var yrs = A ? a - 25 : (started ? a - 35 : 0), v = fv(yrs), r = 16 + 134 * v / 525000;
+    var u = cl((t - (A ? T0 : ts)) / (T1 - (A ? T0 : ts)), 0, 1), push = A ? sm(0.15, 0.5, t) * (1 - sm(0.9, 1.4, t)) : sm(ts - .35, ts, t) * (1 - sm(ts + .4, ts + .9, t));
+    var bx0 = XB + 95, bx = mix(bx0, XEND - 4 - r * CS, Math.pow(u, 1.7)), by = ly(l, bx);
+    var cx = bx - SN * r, cy = by - CS * r, rot = (bx - bx0) / r * 57.3;
+    s += '<g' + (A ? ' filter="url(#glow)"' : '') + '><circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + r.toFixed(1) + '" fill="url(#' + (A ? 'gold' : 'grey') + ')"/>';
+    s += '<g transform="rotate(' + rot.toFixed(1) + ' ' + cx.toFixed(1) + ' ' + cy.toFixed(1) + ')"><path d="M' + (cx - r * .6).toFixed(1) + ',' + cy.toFixed(1) + ' A' + (r * .6).toFixed(1) + ',' + (r * .6).toFixed(1) + ' 0 0 1 ' + (cx + r * .6).toFixed(1) + ',' + cy.toFixed(1) + '" fill="none" stroke="' + (A ? '#fff3cf' : '#c9c5bd') + '" stroke-width="' + Math.max(2, r * .05).toFixed(1) + '" opacity=".45"/></g></g>';
+    // value above the ball
+    var big = 1 + .25 * out * A;
+    s += '<text x="' + cx.toFixed(0) + '" y="' + (cy - r - 22).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="600" font-size="' + ((A ? 40 : 34) * big).toFixed(0) + '" fill="' + (A ? '#e8b54a' : '#8a8a8a') + '" opacity="' + (started ? sm(ts, ts + .3, t) : 0).toFixed(2) + '">' + money(v) + '</text>';
+    // figure: A pushes at once and stays lit; B looks at his phone until 35, then pushes
+    var fy = ly(l, XB), ph = A ? 0 : 1 - sm(ts - .6, ts - .3, t);
+    s += A ? '<g filter="url(#glow)">' + fig(XB, fy, S, pose(push, 0), '#f3eee4', 0) + '</g>' : fig(XB, fy, S, pose(push, ph), '#8d8a84', ph);
+    s += '<text x="' + (XB + 48) + '" y="' + (fy - .87 * S).toFixed(0) + '" text-anchor="start" font-family="Inter" font-weight="600" font-size="26" fill="' + (A ? '#e8b54a' : '#6d6d6d') + '" letter-spacing="5">' + (A ? 'STARTS AT 25' : 'WAITS TILL 35') + '</text>';
+  }
+  // age ticker + assumptions
+  s += '<text x="540" y="560" text-anchor="middle" font-family="Inter" font-weight="600" font-size="30" fill="#bdb6a6" letter-spacing="6">AGE ' + Math.floor(a) + '</text>';
+  s += '<text x="540" y="602" text-anchor="middle" font-family="Inter" font-weight="400" font-size="22" fill="#6a6a6a" letter-spacing="2">$200 a month · 7% a year · illustration</text>';
+  // caption: line 1 from frame 0, gold payoff at 6 s
+  s += '<text x="540" y="390" text-anchor="middle" font-family="Inter Display" font-weight="300" font-size="56" fill="#f1ede4" letter-spacing="1">Same $200 a month.</text>';
+  var p = sm(6.0, 6.5, t);
+  s += '<text x="540" y="' + (468 + 14 * (1 - p)).toFixed(0) + '" text-anchor="middle" font-family="Inter Display" font-weight="500" font-size="56" fill="#e8b54a" letter-spacing="1" opacity="' + p.toFixed(2) + '">Time did the heavy lifting.</text>';
+  document.getElementById("scene").innerHTML = s;
+  var z = 1 + .04 * (t / D); document.getElementById("cam").setAttribute("transform", "translate(" + (540 - 540 * z).toFixed(1) + "," + (1000 - 1000 * z).toFixed(1) + ") scale(" + z.toFixed(4) + ")");
+}
+var tl = gsap.timeline({ paused: true }), clock = { t: 0 };
+tl.to(clock, { t: D, duration: D, ease: "none", onUpdate: function () { draw(clock.t); } }, 0);
+draw(0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

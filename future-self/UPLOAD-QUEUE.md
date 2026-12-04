@@ -24,7 +24,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 |---|---|---|---|
 | Sat 5 Dec | 1. Your money brain PEAKS at 53. | m01-hype | |
 | Sun 6 Dec | 2. Lottery winners aren't happier. | w03-payfirst | |
-| Mon 7 Dec | 3. Payday loan. $1,000 FREE on their card. | m02 (to build) | |
+| Mon 7 Dec | 3. Payday loan. $1,000 FREE on their card. | m02-snowball | |
 | Tue 8 Dec | 4. Gas got cheaper. They bought FANCIER gas. | m03 (to build) | |
 | Wed 9 Dec | 5. Free money. Only 2% would buy this. (+ long video 16:00) | m04 (to build) | |
 | Thu 10 Dec | 6. Neighbor pays a cleaner? (long-video Short) | m05 | |
@@ -303,3 +303,14 @@ Illustration only. Not financial advice.
 
 ## Sun 6 Dec, 18:00: w03-payfirst
 Details (video, title, description, tags) are at the bottom of `DECEMBER-UPLOADS.md` ("Wordless series").
+
+## Mon 7 Dec, 18:00: m02-snowball
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m02-snowball/m02-snowball.mp4
+**Title:** Same $200 a month. Time did the heavy lifting. #money
+**Description:**
+One starts saving at 25. One waits until 35. Same $200 a month, same 7% a year, until 65: about $525K vs about $244K. Ten years of waiting cost more than half. Which one are you? 25 or 35? Send this to someone who keeps saying "next year".
+
+Illustration only: $200 a month at 7% a year, compounded monthly. Not financial advice.
+
+#money #investing #shorts
+**Tags:** compound interest, start investing early, saving money, retirement savings, money habits
