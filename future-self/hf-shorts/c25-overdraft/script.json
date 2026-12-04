@@ -1,11 +1,56 @@
 [
- ["Answer a few questions. Pay fewer bank fees.", 0.1, 1.24, "excited"],
- ["Overdraft fees. You know they exist. You still pay them.", 0.3, 1.24, "curious"],
- ["Researchers tracked thousands of real checking accounts, every transaction, for up to three years.", 0.3, 1.24, "neutral"],
- ["The same people took paid online surveys about banking.", 0.3, 1.24, "neutral"],
- ["Some surveys slipped in a few questions about overdraft fees. That's all.", 0.35, 1.24, "curious"],
- ["But that month, their chance of paying an overdraft fee dropped by about an eighth.", 0.5, 1.24, "shocked"],
- ["And each reminder kept working for up to two years.", 0.35, 1.24, "curious"],
- ["So this new year, set a monthly reminder to look at your fees.", 0.35, 1.24, "warm"],
- ["That's how a few questions cut bank fees.", 0.35, 1.24, "warm"]
+ [
+  "Answer a few questions. Pay fewer bank fees.",
+  0.1,
+  1.24,
+  "excited"
+ ],
+ [
+  "Overdraft fees. You know they exist. You still pay them.",
+  0.3,
+  1.24,
+  "curious"
+ ],
+ [
+  "Researchers tracked thousands of real checking accounts, every transaction, for up to three years.",
+  0.3,
+  1.24,
+  "neutral"
+ ],
+ [
+  "The same people sometimes took online surveys about their banking.",
+  0.3,
+  1.24,
+  "neutral"
+ ],
+ [
+  "Some surveys slipped in a few questions about overdraft fees. That's all.",
+  0.35,
+  1.24,
+  "curious"
+ ],
+ [
+  "But that month, their chance of an overdraft fee dropped about fourteen percent.",
+  0.5,
+  1.24,
+  "shocked"
+ ],
+ [
+  "And the more of these surveys they took, the fewer fees, for up to two years.",
+  0.35,
+  1.24,
+  "curious"
+ ],
+ [
+  "So this new year, set a monthly reminder to look at your fees.",
+  0.35,
+  1.24,
+  "warm"
+ ],
+ [
+  "That's how a few questions cut bank fees.",
+  0.35,
+  1.24,
+  "warm"
+ ]
 ]

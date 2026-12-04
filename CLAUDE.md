@@ -14,7 +14,7 @@ The owner does not want to approve each step. Run the pipeline end to end withou
   Mark each row done once scheduled.
 - **Volume (owner, 4 Dec 2026): 2 Shorts a day, every day** (replaces the 3-4 a day rule of 24 Nov):
   - **13:00 IST:** a Short already built, in queue order: the old Metricool drafts (5-27 Dec), then the cinematic
-    Shorts in `future-self/DECEMBER-UPLOADS.md` (28 Dec - 20 Jan). New cinematic Shorts join the end of that queue.
+    Shorts in `future-self/DECEMBER-UPLOADS.md` (28 Dec - 21 Jan). New cinematic Shorts join the end of that queue.
   - **18:00 IST:** a new **minimal** Short (wordless, music only, 8-10 s, built to loop; template `hf-shorts/m01-hype`,
     `_kit/build-w.sh`). Build one a day, at least two days ahead. Never repeat a topic already posted or queued.
   - Long videos: one every two weeks, Wednesday 16:00 IST.

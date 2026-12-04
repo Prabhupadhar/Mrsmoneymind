@@ -45,7 +45,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Fri 25 Dec | 21. Money day: full plates. Day 30: up to -15%. | m20 | |
 | Sat 26 Dec | 22. One do-not-disturb box. Donations: -30%. | m21 | |
 | Sun 27 Dec | 23. Biggest bonus. WORST results. | m22 | |
-| Mon 28 Dec - Wed 20 Jan | `DECEMBER-UPLOADS.md` entries 1-24, one a day in order (dates there) | m23 onward | |
+| Mon 28 Dec - Thu 21 Jan | `DECEMBER-UPLOADS.md` entries 1-25, one a day in order (dates there) | m23 onward | |
 
 The Metricool drafts for 7 and 8 Dec ("$45 in fees", "Show the minimum") are the same videos as
 `DECEMBER-UPLOADS.md` entries 1 and 2, so they are not repeated here.
@@ -282,8 +282,8 @@ Source: Ariely, Gneezy, Loewenstein & Mazar, Large Stakes and Big Mistakes (Revi
 **Tags:** money psychology, bonus, incentives, choking under pressure, behavioral economics
 
 ---
-# Part 2: cinematic Shorts (slot A, 13:00 IST, 28 Dec - 20 Jan)
-All 24 are in `DECEMBER-UPLOADS.md` with links, titles and descriptions, already re-dated to this queue.
+# Part 2: cinematic Shorts (slot A, 13:00 IST, 28 Dec - 21 Jan)
+All 25 are in `DECEMBER-UPLOADS.md` with links, titles and descriptions, already re-dated to this queue.
 
 ---
 # Part 3: minimal Shorts (slot B, 18:00 IST)
