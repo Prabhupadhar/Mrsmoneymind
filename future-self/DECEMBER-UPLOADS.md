@@ -14,31 +14,31 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 
 | # | Date | Short | Status |
 |---|---|---|---|
-| 1 | Mon 28 Dec | $45 in fees. Then $270. | ready |
-| 2 | Tue 29 Dec | Show the minimum. They repay 43% LESS. | ready |
-| 3 | Wed 30 Dec | Cross 80,000 miles. Lose about $200. | ready |
-| 4 | Thu 31 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
-| 5 | Fri 1 Jan | 80% chose the smaller prize. Then FLIPPED. | ready |
-| 6 | Sat 2 Jan | Paid more? They didn't USE it more. | ready |
-| 7 | Sun 3 Jan | One warm week. Convertible sales JUMPED. | ready |
-| 8 | Mon 4 Jan | One letter compared them to 100 neighbors. | ready |
-| 9 | Tue 5 Jan | Triple the match. SAME money. | ready |
-| 10 | Wed 6 Jan | Companies save bad news for Friday. | ready |
-| 11 | Thu 7 Jan | 4 identical funds. Smart people paid more. | ready |
-| 12 | Fri 8 Jan | 5% interest lost to a meeting. | ready |
-| 13 | Sat 9 Jan | Rice got cheaper. Some bought less. | ready |
-| 14 | Sun 10 Jan | 60 cents scared off 60% of them. | ready |
-| 15 | Mon 11 Jan | Undercover clients met real advisers. | ready |
-| 16 | Tue 12 Jan | Add a match: 3% to 14%. | ready |
-| 17 | Wed 13 Jan | A surprise raise. It worked for 90 minutes. | ready |
-| 18 | Thu 14 Jan | Your friend invested. You want in. | ready |
-| 19 | Fri 15 Jan | Free cash. Alcohol didn't go up. | ready |
-| 20 | Sat 16 Jan | Best day to earn? They quit early. | ready |
-| 21 | Sun 17 Jan | You sell your winners. You keep your losers. | ready |
-| 22 | Mon 18 Jan | 61% paid more. For NOTHING. | ready |
-| 23 | Tue 19 Jan | A money box they couldn't open. | ready |
-| 24 | Wed 20 Jan | 131 countries. Richer ones were MORE satisfied. | ready |
-| 25 | Thu 21 Jan | A few questions. Fewer bank fees. | ready |
+| 1 | Mon 28 Dec | $45 in fees. Then $270. | **scheduled** |
+| 2 | Tue 29 Dec | Show the minimum. They repay 43% LESS. | **scheduled** |
+| 3 | Wed 30 Dec | Cross 80,000 miles. Lose about $200. | **scheduled** |
+| 4 | Thu 31 Dec | Prices fell 40%. Sellers still asked MORE. | **scheduled** |
+| 5 | Fri 1 Jan | 80% chose the smaller prize. Then FLIPPED. | **scheduled** |
+| 6 | Sat 2 Jan | Paid more? They didn't USE it more. | **scheduled** |
+| 7 | Sun 3 Jan | One warm week. Convertible sales JUMPED. | **scheduled** |
+| 8 | Mon 4 Jan | One letter compared them to 100 neighbors. | **scheduled** |
+| 9 | Tue 5 Jan | Triple the match. SAME money. | **scheduled** |
+| 10 | Wed 6 Jan | Companies save bad news for Friday. | **scheduled** |
+| 11 | Thu 7 Jan | 4 identical funds. Smart people paid more. | **scheduled** |
+| 12 | Fri 8 Jan | 5% interest lost to a meeting. | **scheduled** |
+| 13 | Sat 9 Jan | Rice got cheaper. Some bought less. | **scheduled** |
+| 14 | Sun 10 Jan | 60 cents scared off 60% of them. | **scheduled** |
+| 15 | Mon 11 Jan | Undercover clients met real advisers. | **scheduled** |
+| 16 | Tue 12 Jan | Add a match: 3% to 14%. | **scheduled** |
+| 17 | Wed 13 Jan | A surprise raise. It worked for 90 minutes. | **scheduled** |
+| 18 | Thu 14 Jan | Your friend invested. You want in. | **scheduled** |
+| 19 | Fri 15 Jan | Free cash. Alcohol didn't go up. | **scheduled** |
+| 20 | Sat 16 Jan | Best day to earn? They quit early. | **scheduled** |
+| 21 | Sun 17 Jan | You sell your winners. You keep your losers. | **scheduled** |
+| 22 | Mon 18 Jan | 61% paid more. For NOTHING. | **scheduled** |
+| 23 | Tue 19 Jan | A money box they couldn't open. | **scheduled** |
+| 24 | Wed 20 Jan | 131 countries. Richer ones were MORE satisfied. | **scheduled** |
+| 25 | Thu 21 Jan | A few questions. Fewer bank fees. | **scheduled** |
 
 ---
 

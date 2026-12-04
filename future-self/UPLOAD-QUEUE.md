@@ -45,7 +45,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Fri 25 Dec | 21. Money day: full plates. Day 30: up to -15%. | m20 | |
 | Sat 26 Dec | 22. One do-not-disturb box. Donations: -30%. | m21 | |
 | Sun 27 Dec | 23. Biggest bonus. WORST results. | m22 | |
-| Mon 28 Dec - Thu 21 Jan | `DECEMBER-UPLOADS.md` entries 1-25, one a day in order (dates there) | m23 onward | |
+| Mon 28 Dec - Thu 21 Jan | `DECEMBER-UPLOADS.md` entries 1-25, one a day in order (dates there) | m23 onward |A: **scheduled in Studio** (owner, 4 Dec) |
 
 The Metricool drafts for 7 and 8 Dec ("$45 in fees", "Show the minimum") are the same videos as
 `DECEMBER-UPLOADS.md` entries 1 and 2, so they are not repeated here.
