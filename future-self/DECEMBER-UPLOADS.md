@@ -1,5 +1,5 @@
-# December 2026 upload sheet (YouTube Studio)
-One cinematic Short a day at **13:00 IST**. Each video is added here as soon as it is built and pushed.
+# Cinematic Shorts upload sheet (YouTube Studio)
+Re-dated 4 Dec 2026 to the 2-a-day queue (`UPLOAD-QUEUE.md`): one cinematic Short a day at **13:00 IST**, 28 Dec 2026 - 20 Jan 2027, after the old Metricool drafts. Each video is added here as soon as it is built and pushed.
 
 **Settings for every Short:**
 - Audience: "No, it's not made for kids".
@@ -14,34 +14,34 @@ Plan and scripts for the whole month: `DECEMBER-PLAN.md`.
 
 | # | Date | Short | Status |
 |---|---|---|---|
-| 1 | Mon 7 Dec | $45 in fees. Then $270. | ready |
-| 2 | Tue 8 Dec | Show the minimum. They repay 43% LESS. | ready |
-| 3 | Wed 9 Dec | Cross 80,000 miles. Lose about $200. | ready |
-| 4 | Thu 10 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
-| 5 | Fri 11 Dec | 80% chose the smaller prize. Then FLIPPED. | ready |
-| 6 | Sat 12 Dec | Paid more? They didn't USE it more. | ready |
-| 7 | Sun 13 Dec | One warm week. Convertible sales JUMPED. | ready |
-| 8 | Mon 14 Dec | One letter compared them to 100 neighbors. | ready |
-| 9 | Tue 15 Dec | Triple the match. SAME money. | ready |
-| 10 | Wed 16 Dec | Companies save bad news for Friday. | ready |
-| 11 | Thu 17 Dec | 4 identical funds. Smart people paid more. | ready |
-| 12 | Fri 18 Dec | 5% interest lost to a meeting. | ready |
-| 13 | Sat 19 Dec | Rice got cheaper. Some bought less. | ready |
-| 14 | Sun 20 Dec | 60 cents scared off 60% of them. | ready |
-| 15 | Mon 21 Dec | Undercover clients met real advisers. | ready |
-| 16 | Tue 22 Dec | Add a match: 3% to 14%. | ready |
-| 17 | Wed 23 Dec | A surprise raise. It worked for 90 minutes. | ready |
-| 18 | Thu 24 Dec | Your friend invested. You want in. | ready |
-| 19 | Fri 25 Dec | Free cash. Alcohol didn't go up. | ready |
-| 20 | Sat 26 Dec | Best day to earn? They quit early. | ready |
-| 21 | Sun 27 Dec | You sell your winners. You keep your losers. | ready |
-| 22 | Mon 28 Dec | 61% paid more. For NOTHING. | ready |
-| 23 | Tue 29 Dec | A money box they couldn't open. | ready |
-| 24 | Wed 30 Dec | 131 countries. Richer ones were MORE satisfied. | ready |
+| 1 | Mon 28 Dec | $45 in fees. Then $270. | ready |
+| 2 | Tue 29 Dec | Show the minimum. They repay 43% LESS. | ready |
+| 3 | Wed 30 Dec | Cross 80,000 miles. Lose about $200. | ready |
+| 4 | Thu 31 Dec | Prices fell 40%. Sellers still asked MORE. | ready |
+| 5 | Fri 1 Jan | 80% chose the smaller prize. Then FLIPPED. | ready |
+| 6 | Sat 2 Jan | Paid more? They didn't USE it more. | ready |
+| 7 | Sun 3 Jan | One warm week. Convertible sales JUMPED. | ready |
+| 8 | Mon 4 Jan | One letter compared them to 100 neighbors. | ready |
+| 9 | Tue 5 Jan | Triple the match. SAME money. | ready |
+| 10 | Wed 6 Jan | Companies save bad news for Friday. | ready |
+| 11 | Thu 7 Jan | 4 identical funds. Smart people paid more. | ready |
+| 12 | Fri 8 Jan | 5% interest lost to a meeting. | ready |
+| 13 | Sat 9 Jan | Rice got cheaper. Some bought less. | ready |
+| 14 | Sun 10 Jan | 60 cents scared off 60% of them. | ready |
+| 15 | Mon 11 Jan | Undercover clients met real advisers. | ready |
+| 16 | Tue 12 Jan | Add a match: 3% to 14%. | ready |
+| 17 | Wed 13 Jan | A surprise raise. It worked for 90 minutes. | ready |
+| 18 | Thu 14 Jan | Your friend invested. You want in. | ready |
+| 19 | Fri 15 Jan | Free cash. Alcohol didn't go up. | ready |
+| 20 | Sat 16 Jan | Best day to earn? They quit early. | ready |
+| 21 | Sun 17 Jan | You sell your winners. You keep your losers. | ready |
+| 22 | Mon 18 Jan | 61% paid more. For NOTHING. | ready |
+| 23 | Tue 19 Jan | A money box they couldn't open. | ready |
+| 24 | Wed 20 Jan | 131 countries. Richer ones were MORE satisfied. | ready |
 
 ---
 
-## 1. Mon 7 Dec, 13:00: c01-payday
+## 1. Mon 28 Dec, 13:00: c01-payday
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c01-payday/c01-payday.mp4
 **Title:** $45 in fees. Then $270. #money
 **Description:**
@@ -52,7 +52,7 @@ Source: Bertrand & Morse, Information Disclosure, Cognitive Biases, and Payday B
 #money #psychology #shorts
 **Tags:** payday loans, money psychology, debt, behavioral economics, personal finance
 
-## 2. Tue 8 Dec, 13:00: c02-minimum
+## 2. Tue 29 Dec, 13:00: c02-minimum
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c02-minimum/c02-minimum.mp4
 **Title:** Show the minimum. They repay 43% LESS. #money
 **Description:**
@@ -63,7 +63,7 @@ Source: Neil Stewart, The Cost of Anchoring on Credit Card Minimum Payments (Psy
 #money #psychology #shorts
 **Tags:** credit card minimum payment, anchoring, money psychology, debt, behavioral economics
 
-## 4. Thu 10 Dec, 13:00: c04-condo
+## 4. Thu 31 Dec, 13:00: c04-condo
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c04-condo/c04-condo.mp4
 **Title:** Prices fell 40%. Sellers still asked MORE. #money
 **Description:**
@@ -74,7 +74,7 @@ Source: Genesove & Mayer, Loss Aversion and Seller Behavior: Evidence from the H
 #money #psychology #shorts
 **Tags:** loss aversion, housing market, selling a house, money psychology, behavioral economics
 
-## 9. Tue 15 Dec, 13:00: c09-match
+## 9. Tue 5 Jan, 13:00: c09-match
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c09-match/c09-match.mp4
 **Title:** Triple the match. SAME money. #money
 **Description:**
@@ -85,7 +85,7 @@ Source: Karlan & List, Does Price Matter in Charitable Giving? Evidence from a L
 #money #psychology #shorts
 **Tags:** charity, donations, matching gifts, money psychology, behavioral economics
 
-## 17. Wed 23 Dec, 13:00: c17-raise
+## 17. Wed 13 Jan, 13:00: c17-raise
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c17-raise/c17-raise.mp4
 **Title:** A surprise raise. It worked for 90 minutes. #money
 **Description:**
@@ -96,7 +96,7 @@ Source: Gneezy & List, Putting Behavioral Economics to Work: Testing for Gift Ex
 #money #psychology #shorts
 **Tags:** salary raise, motivation, work, money psychology, behavioral economics
 
-## 21. Sun 27 Dec, 13:00: c21-winners
+## 21. Sun 17 Jan, 13:00: c21-winners
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c21-winners/c21-winners.mp4
 **Title:** You sell your winners. You keep your losers. #investing
 **Description:**
@@ -107,7 +107,7 @@ Source: Terrance Odean, Are Investors Reluctant to Realize Their Losses? (Journa
 #investing #money #psychology
 **Tags:** investing psychology, disposition effect, stocks, money psychology, behavioral finance
 
-## 22. Mon 28 Dec, 13:00: c22-plans
+## 22. Mon 18 Jan, 13:00: c22-plans
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c22-plans/c22-plans.mp4
 **Title:** 61% paid more. For NOTHING. #money
 **Description:**
@@ -118,7 +118,7 @@ Source: Bhargava, Loewenstein & Sydnor, Choose to Lose: Health Plan Choices from
 #money #psychology #shorts
 **Tags:** health insurance, deductible, money mistakes, money psychology, behavioral economics
 
-## 24. Wed 30 Dec, 13:00: c24-easterlin
+## 24. Wed 20 Jan, 13:00: c24-easterlin
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c24-easterlin/c24-easterlin.mp4
 **Title:** 131 countries. Richer ones were MORE satisfied. #money
 **Description:**
@@ -129,7 +129,7 @@ Source: Stevenson & Wolfers, Economic Growth and Subjective Well-Being: Reassess
 #money #happiness #psychology
 **Tags:** money and happiness, easterlin paradox, life satisfaction, money psychology, economics
 
-## 3. Wed 9 Dec, 13:00: c03-odometer
+## 3. Wed 30 Dec, 13:00: c03-odometer
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c03-odometer/c03-odometer.mp4
 **Title:** Cross 80,000 miles. Lose about $200. #money
 **Description:**
@@ -140,7 +140,7 @@ Source: Lacetera, Pope & Sydnor, Heuristic Thinking and Limited Attention in the
 #money #psychology #cars
 **Tags:** used cars, left digit bias, car prices, money psychology, behavioral economics
 
-## 5. Fri 11 Dec, 13:00: c05-sure
+## 5. Fri 1 Jan, 13:00: c05-sure
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c05-sure/c05-sure.mp4
 **Title:** 80% chose the smaller prize. Then FLIPPED. #money
 **Description:**
@@ -151,7 +151,7 @@ Source: Kahneman & Tversky, Prospect Theory: An Analysis of Decision under Risk 
 #money #psychology #shorts
 **Tags:** certainty effect, prospect theory, decision making, money psychology, behavioral economics
 
-## 6. Sat 12 Dec, 13:00: c06-sunk
+## 6. Sat 2 Jan, 13:00: c06-sunk
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c06-sunk/c06-sunk.mp4
 **Title:** Paid more? They didn't USE it more. #money
 **Description:**
@@ -162,7 +162,7 @@ Source: Ashraf, Berry & Shapiro, Can Higher Prices Stimulate Product Use? Eviden
 #money #psychology #shorts
 **Tags:** sunk cost, pricing, field experiment, money psychology, behavioral economics
 
-## 14. Sun 20 Dec, 13:00: c14-free
+## 14. Sun 10 Jan, 13:00: c14-free
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c14-free/c14-free.mp4
 **Title:** 60 cents scared off 60% of them. #money
 **Description:**
@@ -173,7 +173,7 @@ Source: Cohen & Dupas, Free Distribution or Cost-Sharing? Evidence from a Random
 #money #psychology #shorts
 **Tags:** free, pricing, zero price effect, money psychology, behavioral economics
 
-## 7. Sun 13 Dec, 13:00: c07-weather
+## 7. Sun 3 Jan, 13:00: c07-weather
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c07-weather/c07-weather.mp4
 **Title:** One warm week. Convertible sales JUMPED. #money
 **Description:**
@@ -184,7 +184,7 @@ Source: Busse, Pope, Pope & Silva-Risso, The Psychological Effect of Weather on 
 #money #psychology #cars
 **Tags:** projection bias, car buying, weather, money psychology, behavioral economics
 
-## 8. Mon 14 Dec, 13:00: c08-neighbors
+## 8. Mon 4 Jan, 13:00: c08-neighbors
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c08-neighbors/c08-neighbors.mp4
 **Title:** One letter compared them to 100 neighbors. #money
 **Description:**
@@ -195,7 +195,7 @@ Source: Allcott & Rogers, The Short-Run and Long-Run Effects of Behavioral Inter
 #money #psychology #shorts
 **Tags:** social comparison, neighbors, energy bill, habits, behavioral economics
 
-## 10. Wed 16 Dec, 13:00: c10-friday
+## 10. Wed 6 Jan, 13:00: c10-friday
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c10-friday/c10-friday.mp4
 **Title:** Companies save bad news for Friday. #investing
 **Description:**
@@ -206,7 +206,7 @@ Source: DellaVigna & Pollet, Investor Inattention and Friday Earnings Announceme
 #investing #money #psychology
 **Tags:** stock market, earnings, investor attention, money psychology, behavioral finance
 
-## 11. Thu 17 Dec, 13:00: c11-fees
+## 11. Thu 7 Jan, 13:00: c11-fees
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c11-fees/c11-fees.mp4
 **Title:** 4 identical funds. Smart people paid more. #investing
 **Description:**
@@ -217,7 +217,7 @@ Source: Choi, Laibson & Madrian, Why Does the Law of One Price Fail? An Experime
 #investing #money #psychology
 **Tags:** index funds, fund fees, investing mistakes, money psychology, behavioral finance
 
-## 16. Tue 22 Dec, 13:00: c16-taxmatch
+## 16. Tue 12 Jan, 13:00: c16-taxmatch
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c16-taxmatch/c16-taxmatch.mp4
 **Title:** Add a match: 3% to 14%. #money
 **Description:**
@@ -228,7 +228,7 @@ Source: Duflo, Gale, Liebman, Orszag & Saez, Saving Incentives for Low- and Midd
 #money #saving #psychology
 **Tags:** retirement savings, matching, saving money, money psychology, behavioral economics
 
-## 12. Fri 18 Dec, 13:00: c12-checkin
+## 12. Fri 8 Jan, 13:00: c12-checkin
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c12-checkin/c12-checkin.mp4
 **Title:** 5% interest lost to a meeting. #money
 **Description:**
@@ -239,7 +239,7 @@ Source: Kast, Meier & Pomeranz, Under-Savers Anonymous: Evidence on Self-Help Gr
 #money #saving #psychology
 **Tags:** saving money, savings habits, accountability, money psychology, behavioral economics
 
-## 13. Sat 19 Dec, 13:00: c13-rice
+## 13. Sat 9 Jan, 13:00: c13-rice
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c13-rice/c13-rice.mp4
 **Title:** Rice got cheaper. Some bought less. #money
 **Description:**
@@ -250,7 +250,7 @@ Source: Jensen & Miller, Giffen Behavior and Subsistence Consumption (American E
 #money #economics #psychology
 **Tags:** giffen good, economics, prices, money psychology, behavioral economics
 
-## 15. Mon 21 Dec, 13:00: c15-adviser
+## 15. Mon 11 Jan, 13:00: c15-adviser
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c15-adviser/c15-adviser.mp4
 **Title:** Undercover clients met real advisers. #investing
 **Description:**
@@ -261,7 +261,7 @@ Source: Mullainathan, Noeth & Schoar, The Market for Financial Advice: An Audit 
 #investing #money #psychology
 **Tags:** financial advisers, index funds, investing fees, money psychology, behavioral finance
 
-## 18. Thu 24 Dec, 13:00: c18-friend
+## 18. Thu 14 Jan, 13:00: c18-friend
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c18-friend/c18-friend.mp4
 **Title:** Your friend invested. You want in. #investing
 **Description:**
@@ -272,7 +272,7 @@ Source: Bursztyn, Ederer, Ferman & Yuchtman, Understanding Mechanisms Underlying
 #investing #money #psychology
 **Tags:** peer pressure, investing, FOMO, money psychology, behavioral finance
 
-## 19. Fri 25 Dec, 13:00: c19-cash
+## 19. Fri 15 Jan, 13:00: c19-cash
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c19-cash/c19-cash.mp4
 **Title:** Free cash. Alcohol didn't go up. #money
 **Description:**
@@ -283,7 +283,7 @@ Source: Haushofer & Shapiro, The Short-Term Impact of Unconditional Cash Transfe
 #money #giving #psychology
 **Tags:** cash transfers, giving, poverty, money psychology, economics
 
-## 20. Sat 26 Dec, 13:00: c20-cabs
+## 20. Sat 16 Jan, 13:00: c20-cabs
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c20-cabs/c20-cabs.mp4
 **Title:** Best day to earn? They quit early. #money
 **Description:**
@@ -294,7 +294,7 @@ Source: Camerer, Babcock, Loewenstein & Thaler, Labor Supply of New York City Ca
 #money #work #psychology
 **Tags:** income target, gig work, taxi drivers, money psychology, behavioral economics
 
-## 23. Tue 29 Dec, 13:00: c23-lockbox
+## 23. Tue 19 Jan, 13:00: c23-lockbox
 **Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/c23-lockbox/c23-lockbox.mp4
 **Title:** A money box they couldn't open. #money
 **Description:**

@@ -160,16 +160,16 @@ When fewer than 10 items are left, add 10 new ideas from peer-reviewed money-psy
 ## 3. Weekly automated run (every Thursday)
 1. Fetch and check out branch `claude/loving-turing-6gvkvm` (it holds all current work) and push your work there.
 2. Read `CLAUDE.md`, this file and `VIDEO-TEMPLATE.md`.
-3. Check Metricool (`getScheduledPosts`) for the coming Mon-Fri so nothing is scheduled twice.
-4. Build the next 5 Shorts from the hook bank in section 1 for next Mon-Fri at **13:00 IST in the cinematic everyman
-   style** (owner, 28 Nov): `future-self/hf-shorts/README.md`, section "Cinematic style"; start from `c01-payday`.
-   Verify facts in the paper first, write the script, generate the voice, check stills, build, look at frame 0.
-   ffmpeg 7 and the mixer are preinstalled at `/opt/ffmpeg7` and `/opt/lemo-opuscar`. (The classic 20:30 slot ends on 4 Dec.)
+3. Read `future-self/UPLOAD-QUEUE.md` so nothing is queued twice (Metricool is retired; never touch it).
+4. Build the next 7 **minimal** Shorts for the 18:00 IST slot (owner, 4 Dec): `hf-shorts/m01-hype` is the template,
+   `_kit/build-w.sh` builds it; look at frame 0 and the payoff frame. Build cinematic Shorts (13:00 slot,
+   `hf-shorts/README.md` "Cinematic style") only when the 13:00 queue in `UPLOAD-QUEUE.md` has under 14 days left;
+   verify facts in the paper first. ffmpeg 7 and the mixer are preinstalled at `/opt/ffmpeg7` and `/opt/lemo-opuscar`.
 5. If a long video in section 2 publishes within the next 13 days and is not built, build it
    (script, voice, scenes, check, full render, two Shorts, two thumbnails, upload kit).
-6. Do NOT use Metricool (owner, 29 Nov). Push the videos, then add each to the upload sheet for its month
-   (`future-self/DECEMBER-UPLOADS.md` style) with its raw GitHub link:
+6. Do NOT use Metricool. Push the videos, then add each to `future-self/UPLOAD-QUEUE.md` (minimal Shorts: 18:00 slot;
+   cinematic Shorts: end of the 13:00 queue) with its raw GitHub link:
    `https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/...`.
 7. Update the Status column here, commit, push, and end with a short list of what was scheduled
-   (titles, dates, Metricool planner links) and anything dropped or blocked.
+   (titles, dates, video links) and anything dropped or blocked.
 8. After 2027-05-20, do nothing except report that the six-month plan has ended.

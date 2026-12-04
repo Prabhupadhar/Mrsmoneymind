@@ -6,22 +6,24 @@ Faceless YouTube channel on psychology and money. Production lives in `future-se
 ## Automation policy (set by the owner, 20 Nov 2026)
 The owner does not want to approve each step. Run the pipeline end to end without pausing:
 - No approval stops for topic research, scripts, voice, check renders, Shorts or thumbnails.
-- **No Metricool (owner, 29 Nov 2026):** do NOT schedule anything in Metricool (its free plan stops at ~20 posts a
-  month). Build, render and push each video to `claude/loving-turing-6gvkvm`, then add it to the month's upload sheet
-  (`future-self/DECEMBER-UPLOADS.md` style: video link, title, description, tags, date and time). The owner uploads
-  and schedules in YouTube Studio. Old Metricool posts dated 1-11 Dec may still exist; never re-schedule them.
-- Default cadence: one long video every two weeks (Wednesday 16:00 IST, its Shorts on the next two
-  days at 16:00) and standalone Shorts Mon-Fri:
-  - until 4 Dec 2026: the already-scheduled classic Shorts (s01-s10) at 20:30 IST **plus** a Pop Art
-    Short at 13:00 IST (an A/B test of the two styles on the same days);
+- **Uploads (owner, 4 Dec 2026): Metricool is retired.** Never schedule, create or change anything in Metricool; the
+  old 1-11 Dec posts there stay drafts so nothing posts twice. Build, render and push each video to
+  `claude/loving-turing-6gvkvm`, then add it to `future-self/UPLOAD-QUEUE.md` (video link, title, description, tags,
+  date and time). Uploading and scheduling happen in **YouTube Studio in the Claude desktop app's browser pane**,
+  following "How to upload" in that file. The owner signs in there; never ask for, type or store a password.
+  Mark each row done once scheduled.
+- **Volume (owner, 4 Dec 2026): 2 Shorts a day, every day** (replaces the 3-4 a day rule of 24 Nov):
+  - **13:00 IST:** a Short already built, in queue order: the old Metricool drafts (5-27 Dec), then the cinematic
+    Shorts in `future-self/DECEMBER-UPLOADS.md` (28 Dec - 20 Jan). New cinematic Shorts join the end of that queue.
+  - **18:00 IST:** a new **minimal** Short (wordless, music only, 8-10 s, built to loop; template `hf-shorts/m01-hype`,
+    `_kit/build-w.sh`). Build one a day, at least two days ahead. Never repeat a topic already posted or queued.
+  - Long videos: one every two weeks, Wednesday 16:00 IST.
+- Style rules:
   - **Style (owner, 28 Nov 2026): every new Short uses the cinematic "everyman" style** (pilot `hf-shorts/c01-payday`):
     the round beige everyman with the orange curl, dark single-light scenes, huge white display titles, dissolve +
     push-in transitions. Build with `future-self/hf-shorts/README.md` ("Cinematic style", `_kit/cine.js`), ids `c02-...`.
     Pop Art and the bust-cartoon kit are retired for new Shorts; already-scheduled ones stay as they are.
     Long videos keep the classic HyperFrames pipeline.
-- **Volume (owner, 24 Nov 2026): 3-4 Shorts a day, every day, each on a different topic.** Fill each day up to 4 with
-  cinematic Shorts in the 09:30, 13:00 and 18:00 IST slots (11:00 too when a day has nothing else). A daily automated
-  run builds them two days ahead. Never repeat a topic already posted or scheduled.
 - Do not merge pull requests into `main` unless the owner asks; push to `claude/loving-turing-6gvkvm`.
 - What to make next, and the weekly run's steps: `future-self/CONTENT-PLAN.md`.
 
