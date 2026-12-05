@@ -27,7 +27,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Mon 7 Dec | 3. Payday loan. $1,000 FREE on their card. | m02-snowball | |
 | Tue 8 Dec | 4. Gas got cheaper. They bought FANCIER gas. | m03-treadmill | |
 | Wed 9 Dec | 5. Free money. Only 2% would buy this. (+ long video 16:00) | m04-anchor | |
-| Thu 10 Dec | 6. Neighbor pays a cleaner? (long-video Short) | m05 | |
+| Thu 10 Dec | 6. Neighbor pays a cleaner? (long-video Short) | m05-umbrella | |
 | Fri 11 Dec | 7. 1,070 moms. Free laundry, or cash? (long-video Short) | m06 | |
 | Sat 12 Dec | 8. More good dishes. LOWER price. | m07 | |
 | Sun 13 Dec | 9. $17 a visit. A $10 pass EXISTED. | m08 | |
@@ -336,3 +336,14 @@ Illustration only: $200 items split into four $50 payments. Not financial advice
 
 #money #debt #shorts
 **Tags:** buy now pay later, pay in 4, debt, impulse buying, money habits
+
+## Thu 10 Dec, 18:00: m05-umbrella
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m05-umbrella/m05-umbrella.mp4
+**Title:** Same storm. Only one was ready. #money
+**Description:**
+Three surprise bills hit both of them: the car, the phone, the dentist. One has no savings, so it all goes on a card. One has three months saved and just opens the umbrella. Which one are you? UMBRELLA or NO UMBRELLA? Send this to someone who keeps putting off an emergency fund.
+
+Illustration only: a $6,000 emergency fund and three bills of $800, $300 and $600. Not financial advice.
+
+#money #emergencyfund #shorts
+**Tags:** emergency fund, saving money, unexpected expenses, credit card debt, money habits

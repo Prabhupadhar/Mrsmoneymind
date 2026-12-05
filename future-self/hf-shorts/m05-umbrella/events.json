@@ -1,0 +1,8 @@
+{"dur": 9, "beds": [{"file": "bg/rain.wav", "gain": 0.16}],
+ "ev": [{"t": 1.0, "type": "stage"},
+        {"t": 1.9, "type": "sfx", "file": "bg/fall.wav", "v": 0.4, "pan": -0.4}, {"t": 1.9, "type": "pop", "pan": 0.4},
+        {"t": 3.0, "type": "sfx", "file": "bg/fall.wav", "v": 0.4, "pan": -0.4}, {"t": 3.0, "type": "pop", "pan": 0.4},
+        {"t": 4.1, "type": "sfx", "file": "bg/fall.wav", "v": 0.4, "pan": -0.4}, {"t": 4.1, "type": "pop", "pan": 0.4},
+        {"t": 4.8, "type": "sfx", "file": "bg/thunder.wav", "v": 0.6},
+        {"t": 5.4, "type": "sfx", "file": "bg/bright.wav", "v": 0.4, "pan": 0.3},
+        {"t": 6.0, "type": "reveal"}]}
