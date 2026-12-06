@@ -28,7 +28,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Tue 8 Dec | 4. Gas got cheaper. They bought FANCIER gas. | m03-treadmill | |
 | Wed 9 Dec | 5. Free money. Only 2% would buy this. (+ long video 16:00) | m04-anchor | |
 | Thu 10 Dec | 6. Neighbor pays a cleaner? (long-video Short) | m05-umbrella | |
-| Fri 11 Dec | 7. 1,070 moms. Free laundry, or cash? (long-video Short) | m06 | |
+| Fri 11 Dec | 7. 1,070 moms. Free laundry, or cash? (long-video Short) | m06-leak | |
 | Sat 12 Dec | 8. More good dishes. LOWER price. | m07 | |
 | Sun 13 Dec | 9. $17 a visit. A $10 pass EXISTED. | m08 | |
 | Mon 14 Dec | 10. Same price. Different tag. 8% FEWER sales. | m09 | |
@@ -347,3 +347,14 @@ Illustration only: a $6,000 emergency fund and three bills of $800, $300 and $60
 
 #money #emergencyfund #shorts
 **Tags:** emergency fund, saving money, unexpected expenses, credit card debt, money habits
+
+## Fri 11 Dec, 18:00: m06-leak
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m06-leak/m06-leak.mp4
+**Title:** It's only $15. Little leaks. Empty bucket. #money
+**Description:**
+Same paycheck pours into both. Five subscriptions punch five little holes. One keeps them all. One cancels what he doesn't use and keeps the one he does. A year later: $936 gone vs $180. Which jar is yours? FULL or LEAKING? Send this to someone with too many subscriptions.
+
+Illustration only: five subscriptions of $15, $11, $40, $9 and $3 a month. Not financial advice.
+
+#money #subscriptions #shorts
+**Tags:** subscriptions, saving money, budgeting, cancel subscriptions, money habits
