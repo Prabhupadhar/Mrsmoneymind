@@ -29,7 +29,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Wed 9 Dec | 5. Free money. Only 2% would buy this. (+ long video 16:00) | m04-anchor | |
 | Thu 10 Dec | 6. Neighbor pays a cleaner? (long-video Short) | m05-umbrella | |
 | Fri 11 Dec | 7. 1,070 moms. Free laundry, or cash? (long-video Short) | m06-leak | |
-| Sat 12 Dec | 8. More good dishes. LOWER price. | m07 | |
+| Sat 12 Dec | 8. More good dishes. LOWER price. | m07-keepingup (15 s) | |
 | Sun 13 Dec | 9. $17 a visit. A $10 pass EXISTED. | m08 | |
 | Mon 14 Dec | 10. Same price. Different tag. 8% FEWER sales. | m09 | |
 | Tue 15 Dec | 11. The marshmallow test measured MORE than willpower. | m10 | |
@@ -358,3 +358,14 @@ Illustration only: five subscriptions of $15, $11, $40, $9 and $3 a month. Not f
 
 #money #subscriptions #shorts
 **Tags:** subscriptions, saving money, budgeting, cancel subscriptions, money habits
+
+## Sat 12 Dec, 18:00: m07-keepingup (first 15 s minimal Short: compare with the 9 s ones)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m07-keepingup/m07-keepingup.mp4
+**Title:** Keeping up with the neighbor? You were copying his debt. #money
+**Description:**
+The neighbor gets a car, a TV, a boat, a pool. One copies every purchase on loans. One ignores him and invests $500 a month. Then the "for sale" sign goes up next door. Ten years later: $72K of debt vs $87K invested. Which one are you? COPY or IGNORE? Send this to someone who always keeps up with the neighbors.
+
+Illustration only: $500 a month at 7% a year for 10 years; purchases of $25K, $2K, $15K and $30K on loans. Not financial advice.
+
+#money #investing #shorts
+**Tags:** keeping up with the joneses, lifestyle inflation, debt, investing, money habits
