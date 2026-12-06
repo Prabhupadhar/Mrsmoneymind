@@ -1,0 +1,56 @@
+[
+ {
+  "text": "A hundred thirty-one countries. Richer ones were more satisfied.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 2.583
+ },
+ {
+  "text": "You've heard it: once you're comfortable, more money stops helping.",
+  "mood": "curious",
+  "start": 2.883,
+  "end": 5.666
+ },
+ {
+  "text": "That idea grew from a famous 1974 paper that compared just a handful of countries.",
+  "mood": "neutral",
+  "start": 5.966,
+  "end": 11.284
+ },
+ {
+  "text": "So economists looked again, using a Gallup poll from a hundred thirty-one countries.",
+  "mood": "neutral",
+  "start": 11.634,
+  "end": 15.725
+ },
+ {
+  "text": "The richer the country, the higher people rated their lives.",
+  "mood": "curious",
+  "start": 16.075,
+  "end": 18.75
+ },
+ {
+  "text": "And no cut-off. Even among the richest countries, the link held.",
+  "mood": "shocked",
+  "start": 19.25,
+  "end": 22.149
+ },
+ {
+  "text": "Inside each country, richer people were more satisfied too.",
+  "mood": "curious",
+  "start": 22.499,
+  "end": 25.509
+ },
+ {
+  "text": "Money isn't everything. But money doesn't matter isn't true either.",
+  "mood": "warm",
+  "start": 25.859,
+  "end": 29.258
+ },
+ {
+  "text": "Across a hundred thirty-one countries, richer meant more satisfied.",
+  "mood": "warm",
+  "start": 29.608,
+  "end": 33.104
+ }
+]

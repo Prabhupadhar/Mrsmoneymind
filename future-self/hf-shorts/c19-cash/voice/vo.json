@@ -1,0 +1,56 @@
+[
+ {
+  "text": "No-strings cash. Alcohol spending didn't go up.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 2.146
+ },
+ {
+  "text": "You'd worry free money gets wasted, right?",
+  "mood": "curious",
+  "start": 2.446,
+  "end": 4.206
+ },
+ {
+  "text": "In rural Kenya, a charity sent cash by mobile phone to poor families picked at random. At least four hundred dollars. No rules.",
+  "mood": "neutral",
+  "start": 4.506,
+  "end": 11.488
+ },
+ {
+  "text": "Researchers followed about fourteen hundred households.",
+  "mood": "neutral",
+  "start": 11.788,
+  "end": 14.238
+ },
+ {
+  "text": "Spending rose, on food, medicine and school.",
+  "mood": "curious",
+  "start": 14.588,
+  "end": 16.764
+ },
+ {
+  "text": "But alcohol and tobacco? No increase.",
+  "mood": "shocked",
+  "start": 17.264,
+  "end": 19.272
+ },
+ {
+  "text": "Instead, metal roofs. Ownership jumped twenty-three points.",
+  "mood": "curious",
+  "start": 19.622,
+  "end": 22.479
+ },
+ {
+  "text": "So next time someone says free cash gets wasted, send them this.",
+  "mood": "warm",
+  "start": 22.829,
+  "end": 26.065
+ },
+ {
+  "text": "No-strings cash, and alcohol spending didn't go up.",
+  "mood": "warm",
+  "start": 26.415,
+  "end": 29.264
+ }
+]

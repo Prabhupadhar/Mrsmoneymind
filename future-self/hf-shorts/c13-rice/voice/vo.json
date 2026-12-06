@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Rice got cheaper. Some families bought less.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.867
+ },
+ {
+  "text": "Cheaper means you buy more. It's the oldest rule in economics.",
+  "mood": "curious",
+  "start": 2.167,
+  "end": 5.363
+ },
+ {
+  "text": "In Hunan, China, researchers gave hundreds of very poor families coupons for rice, for five months.",
+  "mood": "neutral",
+  "start": 5.663,
+  "end": 11.321
+ },
+ {
+  "text": "Rice was most of what they ate, and the coupons took up to a quarter off.",
+  "mood": "neutral",
+  "start": 11.621,
+  "end": 15.012
+ },
+ {
+  "text": "Economists had hunted for over a hundred years for proof that cheaper can mean less.",
+  "mood": "curious",
+  "start": 15.362,
+  "end": 19.183
+ },
+ {
+  "text": "But here it was. Many families bought less rice once it got cheaper.",
+  "mood": "shocked",
+  "start": 19.683,
+  "end": 22.97
+ },
+ {
+  "text": "The money they saved went to what they really wanted: a little meat.",
+  "mood": "curious",
+  "start": 23.32,
+  "end": 26.276
+ },
+ {
+  "text": "So a discount on basics doesn't always buy more basics.",
+  "mood": "warm",
+  "start": 26.626,
+  "end": 29.752
+ },
+ {
+  "text": "That's why cheaper rice meant less rice.",
+  "mood": "warm",
+  "start": 30.102,
+  "end": 32.03
+ }
+]

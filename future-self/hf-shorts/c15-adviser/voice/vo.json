@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Undercover clients walked into financial advisers' offices.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 2.549
+ },
+ {
+  "text": "You'd hope an adviser fixes your mistakes, right?",
+  "mood": "curious",
+  "start": 2.849,
+  "end": 4.93
+ },
+ {
+  "text": "In Boston, researchers sent trained actors on two hundred eighty-four visits to real advisers.",
+  "mood": "neutral",
+  "start": 5.23,
+  "end": 10.026
+ },
+ {
+  "text": "Some brought a cheap, spread-out index fund portfolio, the kind textbooks recommend.",
+  "mood": "neutral",
+  "start": 10.326,
+  "end": 14.719
+ },
+ {
+  "text": "At first, advisers praised it more than any other portfolio.",
+  "mood": "curious",
+  "start": 15.069,
+  "end": 17.997
+ },
+ {
+  "text": "But then, in eighty-five percent of those visits, they said to change it.",
+  "mood": "shocked",
+  "start": 18.497,
+  "end": 21.915
+ },
+ {
+  "text": "Usually toward actively managed funds, with higher fees.",
+  "mood": "curious",
+  "start": 22.265,
+  "end": 25.121
+ },
+ {
+  "text": "So before you take advice, ask how the adviser gets paid.",
+  "mood": "warm",
+  "start": 25.471,
+  "end": 28.397
+ },
+ {
+  "text": "Praise first, then change it. That's what the undercover clients found.",
+  "mood": "warm",
+  "start": 28.747,
+  "end": 32.436
+ }
+]

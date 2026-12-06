@@ -1,0 +1,56 @@
+[
+ [
+  "Triple the match. They raised the same as single.",
+  0.1,
+  1.24,
+  "excited"
+ ],
+ [
+  "You see it: every dollar you give, matched three to one. Feels huge.",
+  0.3,
+  1.24,
+  "curious"
+ ],
+ [
+  "So a charity mailed fifty thousand past donors, and economists picked the letters at random.",
+  0.3,
+  1.24,
+  "neutral"
+ ],
+ [
+  "A third got the usual letter. The rest got a match: one-to-one, two-to-one, or three-to-one.",
+  0.35,
+  1.24,
+  "neutral"
+ ],
+ [
+  "The match worked. Twenty-two percent more people gave.",
+  0.35,
+  1.24,
+  "curious"
+ ],
+ [
+  "But three-to-one raised ninety-four cents a letter. One-to-one? Also ninety-four.",
+  0.5,
+  1.24,
+  "shocked"
+ ],
+ [
+  "People reacted to the word match, not the size.",
+  0.35,
+  1.24,
+  "neutral"
+ ],
+ [
+  "So when you see a giant multiplier, let the cause decide, not the math.",
+  0.35,
+  1.24,
+  "warm"
+ ],
+ [
+  "Because to your brain, triple and single look the same.",
+  0.35,
+  1.24,
+  "warm"
+ ]
+]

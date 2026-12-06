@@ -1,0 +1,11 @@
+[
+ ["Rice got cheaper. Some families bought less.", 0.1, 1.24, "excited"],
+ ["Cheaper means you buy more. It's the oldest rule in economics.", 0.3, 1.24, "curious"],
+ ["In Hunan, China, researchers gave hundreds of very poor families coupons for rice, for five months.", 0.3, 1.24, "neutral"],
+ ["Rice was most of what they ate, and the coupons took up to a quarter off.", 0.3, 1.24, "neutral"],
+ ["Economists had hunted for over a hundred years for proof that cheaper can mean less.", 0.35, 1.24, "curious"],
+ ["But here it was. Many families bought less rice once it got cheaper.", 0.5, 1.24, "shocked"],
+ ["The money they saved went to what they really wanted: a little meat.", 0.35, 1.24, "curious"],
+ ["So a discount on basics doesn't always buy more basics.", 0.35, 1.24, "warm"],
+ ["That's why cheaper rice meant less rice.", 0.35, 1.24, "warm"]
+]

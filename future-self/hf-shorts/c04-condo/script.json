@@ -1,0 +1,12 @@
+[
+ ["Prices fell forty percent. Sellers still asked more.", 0.1, 1.24, "excited"],
+ ["You bought at the top. Now the market says it's worth less.", 0.3, 1.24, "curious"],
+ ["Economists tracked over five thousand seven hundred condo listings in downtown Boston, through the nineties slump.", 0.3, 1.24, "neutral"],
+ ["More than half the sellers faced a loss on paper.", 0.35, 1.24, "neutral"],
+ ["So they priced above the market, adding about a quarter to a third of their loss.", 0.35, 1.24, "curious"],
+ ["Owners living there did it about twice as much as investors.", 0.3, 1.24, "neutral"],
+ ["And their homes sat unsold, longer.", 0.5, 1.24, "shocked"],
+ ["The price they once paid meant nothing to buyers. Only to them.", 0.35, 1.24, "curious"],
+ ["So ask what it's worth today, not what you paid.", 0.35, 1.24, "warm"],
+ ["Because the market never asks what you paid.", 0.35, 1.24, "warm"]
+]
