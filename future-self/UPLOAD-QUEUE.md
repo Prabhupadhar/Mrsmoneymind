@@ -30,7 +30,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Thu 10 Dec | 6. Neighbor pays a cleaner? (long-video Short) | m05-umbrella | |
 | Fri 11 Dec | 7. 1,070 moms. Free laundry, or cash? (long-video Short) | m06-leak | |
 | Sat 12 Dec | 8. More good dishes. LOWER price. | m07-keepingup (15 s) | |
-| Sun 13 Dec | 9. $17 a visit. A $10 pass EXISTED. | m08 | |
+| Sun 13 Dec | 9. $17 a visit. A $10 pass EXISTED. | m08-paycheck (15 s) | |
 | Mon 14 Dec | 10. Same price. Different tag. 8% FEWER sales. | m09 | |
 | Tue 15 Dec | 11. The marshmallow test measured MORE than willpower. | m10 | |
 | Wed 16 Dec | 12. They saw coworkers' pay. Half got SADDER. | m11 | |
@@ -369,3 +369,14 @@ Illustration only: $500 a month at 7% a year for 10 years; purchases of $25K, $2
 
 #money #investing #shorts
 **Tags:** keeping up with the joneses, lifestyle inflation, debt, investing, money habits
+
+## Sun 13 Dec, 18:00: m08-paycheck (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m08-paycheck/m08-paycheck.mp4
+**Title:** Same paycheck. One kept 10%. Then the job was gone. #money
+**Description:**
+Two people, same $3,000 paycheck. One spends it all: payday, broke, payday, broke. One keeps $300 a month. Five years later, both lose their job. One has 0 days of runway; the other has about 6 months. Which one are you? SPEND IT or KEEP 10%? Send this to someone living paycheck to paycheck.
+
+Illustration only: $3,000 a month, $300 kept each month for 5 years ($18,000, no interest), $2,700 a month spending after the job loss. Not financial advice.
+
+#money #saving #shorts
+**Tags:** paycheck to paycheck, emergency fund, saving money, pay yourself first, money habits
