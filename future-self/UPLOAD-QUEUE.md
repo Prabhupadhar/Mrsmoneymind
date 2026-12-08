@@ -31,7 +31,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Fri 11 Dec | 7. 1,070 moms. Free laundry, or cash? (long-video Short) | m06-leak | |
 | Sat 12 Dec | 8. More good dishes. LOWER price. | m07-keepingup (15 s) | |
 | Sun 13 Dec | 9. $17 a visit. A $10 pass EXISTED. | m08-paycheck (15 s) | |
-| Mon 14 Dec | 10. Same price. Different tag. 8% FEWER sales. | m09 | |
+| Mon 14 Dec | 10. Same price. Different tag. 8% FEWER sales. | m09-panic (15 s) | |
 | Tue 15 Dec | 11. The marshmallow test measured MORE than willpower. | m10 | |
 | Wed 16 Dec | 12. They saw coworkers' pay. Half got SADDER. | m11 | |
 | Thu 17 Dec | 13. Millionaires. Still doing their own chores. | m12 | |
@@ -380,3 +380,14 @@ Illustration only: $3,000 a month, $300 kept each month for 5 years ($18,000, no
 
 #money #saving #shorts
 **Tags:** paycheck to paycheck, emergency fund, saving money, pay yourself first, money habits
+
+## Mon 14 Dec, 18:00: m09-panic (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m09-panic/m09-panic.mp4
+**Title:** Same crash. One sold at the bottom. #investing
+**Description:**
+Two people, same $10,000 invested. The market crashes almost 40%. One sells at the bottom and waits in cash. One holds. Five years later: $8,000 vs $18,500. Which one are you? SELL or HOLD? Send this to someone who checks their portfolio every day.
+
+Illustration only: a made-up path ($10,000 rises to $13,200, falls to $8,000, recovers by year 2.5 and reaches $18,500 by year 5). Real recoveries can take much longer, and past markets don't promise future ones. Not financial advice.
+
+#investing #money #shorts
+**Tags:** stock market crash, panic selling, long term investing, investing psychology, money habits
