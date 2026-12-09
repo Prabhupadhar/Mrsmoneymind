@@ -32,7 +32,7 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Sat 12 Dec | 8. More good dishes. LOWER price. | m07-keepingup (15 s) | |
 | Sun 13 Dec | 9. $17 a visit. A $10 pass EXISTED. | m08-paycheck (15 s) | |
 | Mon 14 Dec | 10. Same price. Different tag. 8% FEWER sales. | m09-panic (15 s) | |
-| Tue 15 Dec | 11. The marshmallow test measured MORE than willpower. | m10 | |
+| Tue 15 Dec | 11. The marshmallow test measured MORE than willpower. | m10-newcar (15 s) | |
 | Wed 16 Dec | 12. They saw coworkers' pay. Half got SADDER. | m11 | |
 | Thu 17 Dec | 13. Millionaires. Still doing their own chores. | m12 | |
 | Fri 18 Dec | 14. A coin said QUIT. 6 months later: happier. | m13 | |
@@ -391,3 +391,14 @@ Illustration only: a made-up path ($10,000 rises to $13,200, falls to $8,000, re
 
 #investing #money #shorts
 **Tags:** stock market crash, panic selling, long term investing, investing psychology, money habits
+
+## Tue 15 Dec, 18:00: m10-newcar (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m10-newcar/m10-newcar.mp4
+**Title:** Brand new, or 3 years old? The new-car smell costs $18,000. #money
+**Description:**
+Two drivers, same road. One buys a new $40,000 car. One buys a 3-year-old car for $15,000. Five years later the new car is worth $16,000 (lost $24,000) and the used one $9,000 (lost $6,000). Which one are you? NEW or USED? Send this to someone shopping for a car.
+
+Illustration only, using typical value loss (about 20% in year one and 60% by year five for a new car; about 40% over five years for a 3-year-old car). Real cars vary; repairs, insurance and loan interest are not counted. Not financial advice.
+
+#money #cars #shorts
+**Tags:** new vs used car, car depreciation, buying a car, saving money, money habits
