@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>#root, html, body { background: #0c0c0c; }</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+  <svg id="art" class="clip" data-start="0" data-duration="15" viewBox="0 0 1080 1920">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121212"/><stop offset=".55" stop-color="#0c0c0c"/><stop offset="1" stop-color="#050505"/></linearGradient>
+      <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+      <radialGradient id="key" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e7c8" stop-opacity=".22"/><stop offset="1" stop-color="#f6e7c8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="pg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9cc4ff" stop-opacity=".45"/><stop offset="1" stop-color="#9cc4ff" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gold" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fff1c4"/><stop offset=".35" stop-color="#f0c25a"/><stop offset="1" stop-color="#9a6a14"/></radialGradient>
+      <radialGradient id="grey" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#b8b4ac"/><stop offset=".4" stop-color="#7d7a74"/><stop offset="1" stop-color="#3a3936"/></radialGradient>
+      <filter id="b3"><feGaussianBlur stdDeviation="3"/></filter>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0"/></filter>
+    </defs>
+    <rect width="1080" height="1920" fill="url(#bg)"/>
+    <g id="cam"><g id="scene"></g></g>
+    <rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+  </svg>
+</div>
+<script>
+
+window.__timelines = window.__timelines || {};
+// Illustration: rent $1,500 a month alone vs $900 a month with a roommate; the $600 difference is kept each month.
+// 36 months: $54,000 vs $32,400 of rent; $21,600 kept (no interest counted).
+var D = window.DUR, TL = 14.2, PAY = 12.5, M0 = .3, MD = 8.4 / 36;
+var LANES = [{ z: 1000, gold: false, name: 'LIVES ALONE', rent: 1500, heads: 1 }, { z: 1420, gold: true, name: 'SPLITS THE RENT', rent: 900, heads: 2 }];
+function cl(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function sm(e0, e1, t) { var u = cl((t - e0) / (e1 - e0), 0, 1); return u * u * (3 - 2 * u); }
+function mix(a, b, u) { return a + (b - a) * u; }
+function usd(x) { return '$' + (Math.round(x / 100) * 100).toLocaleString('en-US'); }
+function months(t) { var m = 0; for (var k = 1; k <= 36; k++) m += sm(M0 + MD * k - .12, M0 + MD * k + .05, t); return m; }
+function building(x, z, heads, col, t) {
+  var g = '<rect x="' + (x - 110) + '" y="' + (z - 300) + '" width="220" height="300" fill="#1f1e1c" stroke="#2c2b28" stroke-width="3"/>';
+  for (var r = 0; r < 4; r++) for (var c = 0; c < 3; c++) { var wx = x - 85 + c * 62, wy = z - 280 + r * 70, lit = r === 2 && c === 1;
+    g += '<rect x="' + wx + '" y="' + wy + '" width="46" height="50" rx="3" fill="' + (lit ? col : '#151515') + '" opacity="' + (lit ? .9 : 1) + '"/>';
+    if (lit) for (var h = 0; h < heads; h++) { var hx = wx + 23 + (heads > 1 ? (h ? 10 : -10) : 0), hb = Math.sin(t * 3 + h * 2) * 1.5;
+      g += '<circle cx="' + hx + '" cy="' + (wy + 26 + hb).toFixed(1) + '" r="8" fill="#141414"/><rect x="' + (hx - 10) + '" y="' + (wy + 36 + hb).toFixed(1) + '" width="20" height="16" rx="7" fill="#141414"/>'; } }
+  return g;
+}
+function jar(x, z, lev, G) {
+  var top = z - 230, bot = z - 10, w = 80, wy = bot - lev * (bot - top - 20), g = '';
+  if (lev > 0) g += '<rect x="' + (x - w) + '" y="' + wy.toFixed(1) + '" width="' + 2 * w + '" height="' + (bot - wy).toFixed(1) + '" rx="10" fill="url(#gold)"' + (G ? ' filter="url(#glow)"' : '') + '/>';
+  g += '<path d="M' + (x - w - 5) + ',' + top + ' L' + (x - w - 5) + ',' + (bot - 14) + ' Q' + (x - w - 5) + ',' + (bot + 5) + ' ' + (x - w + 14) + ',' + (bot + 5) + ' L' + (x + w - 14) + ',' + (bot + 5) + ' Q' + (x + w + 5) + ',' + (bot + 5) + ' ' + (x + w + 5) + ',' + (bot - 14) + ' L' + (x + w + 5) + ',' + top + '" fill="none" stroke="' + (G ? '#e8b54a' : '#5a5a5a') + '" stroke-width="5"/>';
+  return g;
+}
+function build(t) {
+  var s = '', m = months(t), sweep = t * 140;
+  for (var L = 0; L < 2; L++) {
+    var C = LANES[L], z = C.z, G = C.gold, col = G ? '#e8b54a' : '#8d8a84', paid = C.rent * m, kept = (1500 - C.rent) * m;
+    if (G) s += '<ellipse cx="260" cy="' + (z - 140) + '" rx="360" ry="230" fill="url(#key)" opacity="' + (.5 + .5 * sm(11, 11.6, t)).toFixed(2) + '"/>';
+    s += '<rect x="-20" y="' + (z + 2) + '" width="1120" height="3" fill="#2e2e2e"/>';
+    for (var k = -1; k < 9; k++) { var dx = ((k * 160 - sweep) % 1280 + 1280) % 1280 - 100; s += '<rect x="' + dx.toFixed(1) + '" y="' + (z + 26) + '" width="70" height="5" rx="2" fill="#262626"/>'; }
+    s += building(880, z, C.heads, G ? '#e8b54a' : '#8d8a84', t);
+    s += jar(180, z, kept / 21600, G);
+    // each month: a paycheck arrives from the left, rent flies to the building, the rest drops into the jar
+    for (var k = 1; k <= 36; k++) { var tk = M0 + MD * k, q = cl((t - (tk - .35)) / .4, 0, 1); if (q <= 0 || q >= 1) continue;
+      var rw = C.rent / 1500 * 110, fi = Math.min(1, q * 5), rx = mix(560, 880, q), ry = z - 150 - 50 * Math.sin(Math.PI * q);
+      s += '<rect x="' + (rx - rw / 2).toFixed(1) + '" y="' + ry.toFixed(1) + '" width="' + rw.toFixed(1) + '" height="34" rx="5" fill="#8d8a84" opacity="' + (fi * (1 - q * q)).toFixed(2) + '"/>';
+      if (G) { var jx = mix(560, 180, q), jy = mix(z - 150, z - 190, q) - 50 * Math.sin(Math.PI * q);
+        s += '<rect x="' + (jx - 22).toFixed(1) + '" y="' + jy.toFixed(1) + '" width="44" height="34" rx="5" fill="#e8b54a" opacity="' + (fi * (1 - q * q)).toFixed(2) + '" filter="url(#glow)"/>'; } }
+    var ly = z - 330, big = G ? 0 : sm(9.0, 9.4, t);
+    s += '<text x="60" y="' + ly + '" font-family="Inter" font-weight="600" font-size="26" fill="' + (G ? '#e8b54a' : '#6d6d6d') + '" letter-spacing="5">' + C.name + '</text>';
+    s += '<text x="560" y="' + ly + '" text-anchor="end" font-family="Inter" font-weight="500" font-size="26" fill="#6a6a6a">' + usd(C.rent) + '/mo</text>';
+    s += '<text x="60" y="' + (ly + 48) + '" font-family="Inter" font-weight="600" font-size="40" fill="' + (G ? '#f1ede4' : '#bdb6a6') + '">saved ' + usd(kept) + '</text>';
+    s += '<text x="60" y="' + (ly + 92 + 8 * big).toFixed(0) + '" font-family="Inter" font-weight="600" font-size="' + (28 + 10 * big).toFixed(0) + '" fill="#c0574a">rent paid ' + usd(paid) + '</text>';
+  }
+  var mo = Math.floor(m + 1e-6), tick = mo < 36 ? 'MONTH ' + Math.max(1, mo + 1) : '3 YEARS';
+  s += '<text x="540" y="560" text-anchor="middle" font-family="Inter" font-weight="600" font-size="30" fill="#bdb6a6" letter-spacing="6">' + tick + '</text>';
+  s += '<text x="540" y="602" text-anchor="middle" font-family="Inter" font-weight="400" font-size="22" fill="#6a6a6a" letter-spacing="2">same city · illustration</text>';
+  s += '<text x="540" y="390" text-anchor="middle" font-family="Inter Display" font-weight="300" font-size="58" fill="#f1ede4" letter-spacing="1">Live alone, or split the rent?</text>';
+  var p = sm(PAY, PAY + .5, t);
+  s += '<text x="540" y="' + (468 + 14 * (1 - p)).toFixed(0) + '" text-anchor="middle" font-family="Inter Display" font-weight="500" font-size="56" fill="#e8b54a" letter-spacing="1" opacity="' + p.toFixed(2) + '">3 years: a $21,600 head start.</text>';
+  return s;
+}
+function draw(t) {
+  var u = sm(TL, D, t), s = build(t);
+  if (u > 0) s += '<g opacity="' + u.toFixed(3) + '"><rect x="-200" y="-200" width="1480" height="2320" fill="#0e0e0e"/>' + build(0) + '</g>';
+  document.getElementById("scene").innerHTML = s;
+  var z = 1 + .04 * (Math.min(t, TL) / TL) * (1 - u); document.getElementById("cam").setAttribute("transform", "translate(" + (540 - 540 * z).toFixed(1) + "," + (1000 - 1000 * z).toFixed(1) + ") scale(" + z.toFixed(4) + ")");
+}
+var tl = gsap.timeline({ paused: true }), clock = { t: 0 };
+tl.to(clock, { t: D, duration: D, ease: "none", onUpdate: function () { draw(clock.t); } }, 0);
+draw(0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

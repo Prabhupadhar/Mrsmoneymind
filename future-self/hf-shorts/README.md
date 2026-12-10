@@ -48,3 +48,8 @@ huge white "Lucky" titles with a thick black outline (`.t` class, keyword in `<b
 - A class `k` sets the stroke to ink and overrides a `stroke=` attribute: drop `k` on coloured strokes.
 - Nothing important below y = 1500 (Shorts UI). Titles live at y 210-260.
 - Never draw a number the paper does not give (draw equal bars without labels instead).
+
+## If /opt/ffmpeg7 is empty (seen 10 Dec 2026)
+`mux.sh` refuses the system ffmpeg 6.1. Run the steps of `_kit/build-w.sh` up to the mix, then
+`sh _kit/mux6.sh <id>` (two-pass loudnorm to -14 LUFS, limiter, CRF 24; prints the measured loudness and peak).
+Do not download or install ffmpeg yourself; the environment's setup has to provide ffmpeg 7.

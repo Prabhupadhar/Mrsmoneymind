@@ -33,8 +33,8 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Sun 13 Dec | 9. $17 a visit. A $10 pass EXISTED. | m08-paycheck (15 s) | |
 | Mon 14 Dec | 10. Same price. Different tag. 8% FEWER sales. | m09-panic (15 s) | |
 | Tue 15 Dec | 11. The marshmallow test measured MORE than willpower. | m10-newcar (15 s) | |
-| Wed 16 Dec | 12. They saw coworkers' pay. Half got SADDER. | m11 | |
-| Thu 17 Dec | 13. Millionaires. Still doing their own chores. | m12 | |
+| Wed 16 Dec | 12. They saw coworkers' pay. Half got SADDER. | m11-sale (15 s) | |
+| Thu 17 Dec | 13. Millionaires. Still doing their own chores. | m12-roommate (15 s) | |
 | Fri 18 Dec | 14. A coin said QUIT. 6 months later: happier. | m13 | |
 | Sat 19 Dec | 15. Same $5. Same drive. Different answer. | m14 | |
 | Sun 20 Dec | 16. 10 minutes of help. More kids in COLLEGE. | m15 | |
@@ -402,3 +402,25 @@ Illustration only, using typical value loss (about 20% in year one and 60% by ye
 
 #money #cars #shorts
 **Tags:** new vs used car, car depreciation, buying a car, saving money, money habits
+
+## Wed 16 Dec, 18:00: m11-sale (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m11-sale/m11-sale.mp4
+**Title:** 50% off. One "saved" $300. One still has it. #money
+**Description:**
+Same sale, same $300 in the wallet. One buys every deal: sneakers, a jacket, a lamp, headphones, a blender, all half price. The receipt says "You saved $300!" The wallet says $0. The other walks past and still has $300. Which one are you? BUY or WALK? Send this to someone who can't skip a sale.
+
+Illustration only: five items at 50% off ($120, $160, $80, $140 and $100, so $300 spent). Not financial advice.
+
+#money #shopping #shorts
+**Tags:** sales, impulse buying, saving money, discounts, money habits
+
+## Thu 17 Dec, 18:00: m12-roommate (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m12-roommate/m12-roommate.mp4
+**Title:** Live alone, or split the rent? 3 years: a $21,600 head start. #money
+**Description:**
+Same city, same paycheck. One lives alone for $1,500 a month. One splits a place for $900 and keeps the $600 difference every month. Three years later: $54,000 of rent vs $32,400, and $0 saved vs $21,600. Which one are you? ALONE or SPLIT? Send this to someone hunting for an apartment.
+
+Illustration only: rent of $1,500 vs $900 a month for 36 months; the $600 difference is kept each month (no interest counted). Real rents vary. Not financial advice.
+
+#money #rent #shorts
+**Tags:** rent, roommates, saving money, cost of living, money habits

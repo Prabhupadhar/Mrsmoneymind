@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>#root, html, body { background: #0c0c0c; }</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+  <svg id="art" class="clip" data-start="0" data-duration="15" viewBox="0 0 1080 1920">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121212"/><stop offset=".55" stop-color="#0c0c0c"/><stop offset="1" stop-color="#050505"/></linearGradient>
+      <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+      <radialGradient id="key" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e7c8" stop-opacity=".22"/><stop offset="1" stop-color="#f6e7c8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="pg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9cc4ff" stop-opacity=".45"/><stop offset="1" stop-color="#9cc4ff" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gold" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fff1c4"/><stop offset=".35" stop-color="#f0c25a"/><stop offset="1" stop-color="#9a6a14"/></radialGradient>
+      <radialGradient id="grey" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#b8b4ac"/><stop offset=".4" stop-color="#7d7a74"/><stop offset="1" stop-color="#3a3936"/></radialGradient>
+      <filter id="b3"><feGaussianBlur stdDeviation="3"/></filter>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0"/></filter>
+    </defs>
+    <rect width="1080" height="1920" fill="url(#bg)"/>
+    <g id="cam"><g id="scene"></g></g>
+    <rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+  </svg>
+</div>
+<script>
+
+window.__timelines = window.__timelines || {};
+// Illustration: five items at 50% off. One buys them all ($300 spent, "$300 saved"); one walks past and keeps $300.
+var D = window.DUR, TL = 14.2, PAY = 12.5, CX = 640;
+var ITEMS = [{ n: 'SNEAKERS', o: 120 }, { n: 'JACKET', o: 160 }, { n: 'LAMP', o: 80 }, { n: 'HEADPHONES', o: 140 }, { n: 'BLENDER', o: 100 }];
+ITEMS.forEach(function (it, i) { it.p = it.o / 2; it.t = .4 + 1.4 * i; it.tb = it.t + 1.0; it.b = it.p / 10; });
+var LANES = [{ z: 1000, gold: false, name: 'BUYS EVERY DEAL' }, { z: 1420, gold: true, name: 'WALKS PAST' }];
+function cl(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function sm(e0, e1, t) { var u = cl((t - e0) / (e1 - e0), 0, 1); return u * u * (3 - 2 * u); }
+function mix(a, b, u) { return a + (b - a) * u; }
+function usd(x) { return '$' + Math.round(x).toLocaleString('en-US'); }
+function spent(t) { var s = 0; ITEMS.forEach(function (it) { s += it.p * sm(it.tb - .3, it.tb + .1, t); }); return s; }
+function tag(x, y, sc, op, it, col) {
+  var g = '<g transform="translate(' + x.toFixed(1) + ',' + y.toFixed(1) + ') scale(' + sc.toFixed(3) + ')" opacity="' + op.toFixed(2) + '">';
+  g += '<rect x="-125" y="-70" width="250" height="140" rx="16" fill="#1b1b1b" stroke="' + col + '" stroke-width="4"/>';
+  g += '<rect x="70" y="-92" width="78" height="40" rx="20" fill="#c0574a"/><text x="109" y="-64" text-anchor="middle" font-family="Inter" font-weight="700" font-size="22" fill="#f1ede4">-50%</text>';
+  g += '<text x="0" y="-30" text-anchor="middle" font-family="Inter" font-weight="600" font-size="20" fill="#8a8a8a" letter-spacing="3">' + it.n + '</text>';
+  g += '<text x="-58" y="28" text-anchor="middle" font-family="Inter" font-weight="500" font-size="28" fill="#6a6a6a">$' + it.o + '</text><line x1="-96" y1="18" x2="-20" y2="18" stroke="#c0574a" stroke-width="3"/>';
+  g += '<text x="48" y="36" text-anchor="middle" font-family="Inter Display" font-weight="600" font-size="50" fill="' + col + '">$' + it.p + '</text>';
+  return g + '</g>';
+}
+function bag(x, z, n, t) {
+  var g = '';
+  for (var i = 0; i < n; i++) g += '<rect x="' + (x - 60 + i * 26) + '" y="' + (z - 205 - 12 * (i % 2)) + '" width="34" height="50" rx="4" fill="#5a5750" stroke="#3a3936" stroke-width="2"/>';
+  g += '<path d="M' + (x - 50) + ',' + (z - 170) + ' Q' + (x - 50) + ',' + (z - 225) + ' ' + x + ',' + (z - 225) + ' Q' + (x + 50) + ',' + (z - 225) + ' ' + (x + 50) + ',' + (z - 170) + '" fill="none" stroke="#6d6a64" stroke-width="7"/>';
+  g += '<path d="M' + (x - 85) + ',' + (z - 170) + ' L' + (x + 85) + ',' + (z - 170) + ' L' + (x + 75) + ',' + z + ' L' + (x - 75) + ',' + z + ' Z" fill="#3c3a36"/>';
+  g += '<text x="' + x + '" y="' + (z - 70) + '" text-anchor="middle" font-family="Inter" font-weight="700" font-size="30" fill="#8d8a84">SALE</text>';
+  return g;
+}
+function build(t) {
+  var s = '', sp = spent(t), shelf = t * 140;
+  for (var L = 0; L < 2; L++) {
+    var C = LANES[L], z = C.z, G = C.gold, col = G ? '#e8b54a' : '#8d8a84', wal = G ? 300 : 300 - sp;
+    if (G) s += '<ellipse cx="300" cy="' + (z - 160) + '" rx="380" ry="230" fill="url(#key)" opacity="' + (.5 + .5 * sm(11, 11.6, t)).toFixed(2) + '"/>';
+    s += '<rect x="-20" y="' + (z + 2) + '" width="1120" height="3" fill="#2e2e2e"/>';
+    for (var k = -1; k < 9; k++) { var dx = ((k * 160 - shelf) % 1280 + 1280) % 1280 - 100; s += '<rect x="' + dx.toFixed(1) + '" y="' + (z + 26) + '" width="70" height="5" rx="2" fill="#262626"/>'; }
+    // wallet: a stack of $10 bills
+    var nb = Math.round(wal / 10), wg = G ? sm(11, 11.5, t) : 0;
+    var st = ''; for (var b = 0; b < nb; b++) st += '<rect x="60" y="' + (z - 14 - b * 5.4).toFixed(1) + '" width="170" height="11" rx="3" fill="' + (b % 2 ? '#c9a24a' : '#e0b956') + '" stroke="#5c4613" stroke-width="1.5"/>';
+    s += (G ? '<g filter="url(#glow)" opacity="' + (.85 + .15 * wg).toFixed(2) + '">' + st + '</g>' : '<g opacity=".75">' + st + '</g>');
+    // labels
+    var ly = z - 330;
+    s += '<text x="60" y="' + ly + '" font-family="Inter" font-weight="600" font-size="26" fill="' + (G ? '#e8b54a' : '#6d6d6d') + '" letter-spacing="5">' + C.name + '</text>';
+    s += '<text x="60" y="' + (ly + 48) + '" font-family="Inter" font-weight="600" font-size="40" fill="' + (G ? '#f1ede4' : '#bdb6a6') + '">wallet ' + usd(wal) + '</text>';
+    s += '<text x="60" y="' + (ly + 92) + '" font-family="Inter" font-weight="600" font-size="28" fill="' + (G ? '#8a8a8a' : '#c0574a') + '">spent ' + usd(G ? 0 : sp) + '</text>';
+    if (!G) s += '<text x="300" y="' + (ly + 92) + '" font-family="Inter" font-weight="500" font-size="28" fill="#6a6a6a">· “saved” ' + usd(sp) + '</text>';
+    // items
+    var inBag = 0;
+    ITEMS.forEach(function (it) {
+      if (t < it.t) return;
+      var e = sm(it.t, it.t + .55, t), x = mix(1220, CX, e), y = z - 110, sc = 1, op = 1;
+      if (!G) { var u = sm(it.tb, it.tb + .5, t); x = mix(x, 930, u); y = mix(y, z - 150, u); sc = mix(1, .3, u); op = 1 - u * u; if (u >= 1) { inBag++; return; }
+        // bills fly from the wallet to the tag
+        for (var b = 0; b < it.b; b++) { var bt = it.tb - .35 + b * .04, q = cl((t - bt) / .3, 0, 1); if (q <= 0 || q >= 1) continue;
+          var bx = mix(145, CX, q), by = mix(z - 14 - (nb + b) * 5.4, z - 110, q) - 120 * Math.sin(Math.PI * q);
+          s += '<rect x="' + (bx - 40).toFixed(1) + '" y="' + (by - 6).toFixed(1) + '" width="80" height="12" rx="3" fill="#e0b956" opacity="' + (1 - q).toFixed(2) + '"/>'; } }
+      else { var u = sm(it.tb + .1, it.tb + .9, t); x = mix(x, -220, u); op = 1 - u; if (u >= 1) return; }
+      s += tag(x, y, sc, op, it, G ? '#e8b54a' : '#bdb6a6');
+    });
+    if (!G) {
+      s += bag(930, z, inBag, t);
+      // the receipt
+      var r = sm(9.0, 9.6, t); if (r > 0) { var ry = mix(z - 180, z - 470, r), rx = 740;
+        s += '<g opacity="' + r.toFixed(2) + '" transform="rotate(' + (-4 * r).toFixed(1) + ' ' + (rx + 130) + ' ' + ry.toFixed(0) + ')"><path d="M' + rx + ',' + ry.toFixed(0) + ' l260,0 l0,250 l-20,12 l-20,-12 l-20,12 l-20,-12 l-20,12 l-20,-12 l-20,12 l-20,-12 l-20,12 l-20,-12 l-20,12 l-20,-12 l-20,12 l-20,-12 Z" fill="#e9e3d6"/>' +
+          '<text x="' + (rx + 130) + '" y="' + (ry + 46).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="700" font-size="22" fill="#333" letter-spacing="4">RECEIPT</text>' +
+          '<text x="' + (rx + 24) + '" y="' + (ry + 100).toFixed(0) + '" font-family="Inter" font-weight="500" font-size="24" fill="#333">5 items</text><text x="' + (rx + 236) + '" y="' + (ry + 100).toFixed(0) + '" text-anchor="end" font-family="Inter" font-weight="700" font-size="24" fill="#333">$300</text>' +
+          '<line x1="' + (rx + 24) + '" y1="' + (ry + 125).toFixed(0) + '" x2="' + (rx + 236) + '" y2="' + (ry + 125).toFixed(0) + '" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>' +
+          '<text x="' + (rx + 130) + '" y="' + (ry + 172).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="800" font-size="27" fill="#c0574a">YOU SAVED $300!</text>' +
+          '<text x="' + (rx + 130) + '" y="' + (ry + 214).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="500" font-size="22" fill="#555">thank you for shopping</text></g>'; }
+    }
+  }
+  var n = 0; ITEMS.forEach(function (it, i) { if (t >= it.t) n = i + 1; });
+  var tick = t < 8.6 ? 'ITEM ' + Math.max(1, n) + ' OF 5' : 'CHECKOUT';
+  s += '<text x="540" y="560" text-anchor="middle" font-family="Inter" font-weight="600" font-size="30" fill="#bdb6a6" letter-spacing="6">' + tick + '</text>';
+  s += '<text x="540" y="602" text-anchor="middle" font-family="Inter" font-weight="400" font-size="22" fill="#6a6a6a" letter-spacing="2">one sale · illustration</text>';
+  s += '<text x="540" y="390" text-anchor="middle" font-family="Inter Display" font-weight="300" font-size="60" fill="#f1ede4" letter-spacing="1">50% off. Buy it?</text>';
+  var p = sm(PAY, PAY + .5, t);
+  s += '<text x="540" y="' + (468 + 14 * (1 - p)).toFixed(0) + '" text-anchor="middle" font-family="Inter Display" font-weight="500" font-size="52" fill="#e8b54a" letter-spacing="1" opacity="' + p.toFixed(2) + '">One “saved” $300. One still has it.</text>';
+  return s;
+}
+function draw(t) {
+  var u = sm(TL, D, t), s = build(t);
+  if (u > 0) s += '<g opacity="' + u.toFixed(3) + '"><rect x="-200" y="-200" width="1480" height="2320" fill="#0e0e0e"/>' + build(0) + '</g>';
+  document.getElementById("scene").innerHTML = s;
+  var z = 1 + .04 * (Math.min(t, TL) / TL) * (1 - u); document.getElementById("cam").setAttribute("transform", "translate(" + (540 - 540 * z).toFixed(1) + "," + (1000 - 1000 * z).toFixed(1) + ") scale(" + z.toFixed(4) + ")");
+}
+var tl = gsap.timeline({ paused: true }), clock = { t: 0 };
+tl.to(clock, { t: D, duration: D, ease: "none", onUpdate: function () { draw(clock.t); } }, 0);
+draw(0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
