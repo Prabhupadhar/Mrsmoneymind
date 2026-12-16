@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Five percent interest lost to a weekly meeting.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 2.003
+ },
+ {
+  "text": "You'd save more if the bank paid you more, right?",
+  "mood": "curious",
+  "start": 2.303,
+  "end": 4.129
+ },
+ {
+  "text": "In Chile, researchers opened savings accounts for about twenty-seven hundred small business owners.",
+  "mood": "neutral",
+  "start": 4.429,
+  "end": 9.256
+ },
+ {
+  "text": "Some got five percent interest instead of point three. Others announced a savings goal at their weekly group.",
+  "mood": "neutral",
+  "start": 9.556,
+  "end": 15.016
+ },
+ {
+  "text": "The group savers deposited three and a half times as often. Most high-interest savers didn't react.",
+  "mood": "curious",
+  "start": 15.366,
+  "end": 20.202
+ },
+ {
+  "text": "But then a weekly text message worked almost as well. No meeting at all.",
+  "mood": "shocked",
+  "start": 20.702,
+  "end": 24.439
+ },
+ {
+  "text": "What mattered was someone checking in.",
+  "mood": "curious",
+  "start": 24.789,
+  "end": 26.205
+ },
+ {
+  "text": "So get a weekly check-in on your savings goal.",
+  "mood": "warm",
+  "start": 26.555,
+  "end": 28.716
+ },
+ {
+  "text": "That's how a meeting beat five percent.",
+  "mood": "warm",
+  "start": 29.066,
+  "end": 30.908
+ }
+]

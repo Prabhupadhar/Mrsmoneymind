@@ -1,0 +1,11 @@
+[
+ ["Sixty cents scared off sixty percent of them.", 0.1, 1.24, "excited"],
+ ["Free feels different. You'll grab a free thing you'd never pay a cent for.", 0.3, 1.24, "curious"],
+ ["In Kenya, twenty prenatal clinics offered pregnant women bed nets against malaria, at random prices.", 0.3, 1.24, "neutral"],
+ ["Some clinics gave them free. Others charged a few cents, up to sixty.", 0.35, 1.24, "neutral"],
+ ["From free to sixty cents, the number of women taking a net fell by sixty percent.", 0.35, 1.24, "curious"],
+ ["But the women who got it free? They used it just as much.", 0.5, 1.24, "shocked"],
+ ["Free didn't mean wasted. The tiny price just kept nets away.", 0.35, 1.24, "curious"],
+ ["So notice when a few cents is doing the deciding for you.", 0.35, 1.24, "warm"],
+ ["That's how sixty cents scared off sixty percent.", 0.35, 1.24, "warm"]
+]

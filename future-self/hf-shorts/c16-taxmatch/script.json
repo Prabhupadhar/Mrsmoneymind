@@ -1,0 +1,56 @@
+[
+ [
+  "Add a match. Savers went from three to fourteen percent.",
+  0.1,
+  1.24,
+  "excited"
+ ],
+ [
+  "Tax refund day. Saving some of it feels like a sacrifice.",
+  0.3,
+  1.24,
+  "curious"
+ ],
+ [
+  "At sixty tax offices in St. Louis, fourteen thousand people got a random offer.",
+  0.3,
+  1.24,
+  "neutral"
+ ],
+ [
+  "No match, twenty percent, or fifty percent on retirement savings.",
+  0.35,
+  1.24,
+  "neutral"
+ ],
+ [
+  "No match: three percent saved. Twenty percent: eight. Fifty percent: fourteen.",
+  0.35,
+  1.24,
+  "curious"
+ ],
+ [
+  "But the tax code already had a bigger match, up to a hundred percent. It barely moved anyone.",
+  0.5,
+  1.24,
+  "shocked"
+ ],
+ [
+  "One match was simple and clear. The other was buried in tax rules.",
+  0.35,
+  1.24,
+  "curious"
+ ],
+ [
+  "So if you're offered a match, make sure you actually understand it.",
+  0.35,
+  1.24,
+  "warm"
+ ],
+ [
+  "A clear match turned three percent into fourteen.",
+  0.35,
+  1.24,
+  "warm"
+ ]
+]

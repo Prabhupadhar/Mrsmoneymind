@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Cross eighty thousand miles. Lose about two hundred dollars.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 2.576
+ },
+ {
+  "text": "You're selling your car. The odometer says seventy-nine thousand nine hundred.",
+  "mood": "curious",
+  "start": 2.876,
+  "end": 6.319
+ },
+ {
+  "text": "Economists studied over twenty-two million used-car auction sales.",
+  "mood": "neutral",
+  "start": 6.619,
+  "end": 9.882
+ },
+ {
+  "text": "Cars just under eighty thousand miles sold for about two hundred ten dollars more than cars just over.",
+  "mood": "neutral",
+  "start": 10.232,
+  "end": 15.749
+ },
+ {
+  "text": "But only ten dollars less than cars a hundred miles earlier.",
+  "mood": "curious",
+  "start": 16.099,
+  "end": 19.11
+ },
+ {
+  "text": "Every ten-thousand-mile mark had the same cliff.",
+  "mood": "shocked",
+  "start": 19.61,
+  "end": 21.995
+ },
+ {
+  "text": "Our brains read the first digit, and stop.",
+  "mood": "curious",
+  "start": 22.345,
+  "end": 24.357
+ },
+ {
+  "text": "And sellers noticed: more cars showed up at auction just before the mark.",
+  "mood": "neutral",
+  "start": 24.707,
+  "end": 28.211
+ },
+ {
+  "text": "So sell before the digit flips. Buy just after it.",
+  "mood": "warm",
+  "start": 28.561,
+  "end": 31.481
+ }
+]

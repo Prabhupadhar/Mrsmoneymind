@@ -1,0 +1,11 @@
+[
+ ["You sell your winners. You keep your losers.", 0.1, 1.24, "excited"],
+ ["Selling a winner feels great. Selling a loser means admitting it.", 0.3, 1.24, "curious"],
+ ["So an economist went through ten thousand brokerage accounts, from 1987 to 1993.", 0.3, 1.24, "neutral"],
+ ["Every day someone sold, he checked: a winner, or a loser?", 0.35, 1.24, "neutral"],
+ ["A stock that was up was about fifty percent more likely to be sold.", 0.35, 1.24, "curious"],
+ ["And the winners they sold beat the losers they kept, by three point four percent the next year.", 0.5, 1.24, "shocked"],
+ ["Holding the loser wasn't patience. It cost them.", 0.35, 1.24, "curious"],
+ ["So for every stock you own, ask: would I buy it today?", 0.35, 1.24, "warm"],
+ ["If not, it might be the loser you're keeping.", 0.35, 1.24, "warm"]
+]

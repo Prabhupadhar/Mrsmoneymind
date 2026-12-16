@@ -1,0 +1,56 @@
+[
+ {
+  "text": "One warm week. Convertible sales jumped.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.823
+ },
+ {
+  "text": "You'll own a car for years. But today's weather may pick it.",
+  "mood": "curious",
+  "start": 2.123,
+  "end": 4.802
+ },
+ {
+  "text": "Economists looked at over forty million car sales across the US.",
+  "mood": "neutral",
+  "start": 5.102,
+  "end": 8.601
+ },
+ {
+  "text": "In a week twenty degrees warmer than normal, convertibles' share of sales rose about eight and a half percent.",
+  "mood": "neutral",
+  "start": 8.951,
+  "end": 13.989
+ },
+ {
+  "text": "After a big snowstorm, four-wheel drives jumped about six percent, for weeks.",
+  "mood": "curious",
+  "start": 14.339,
+  "end": 18.285
+ },
+ {
+  "text": "And cars bought on odd-weather days were traded back in faster.",
+  "mood": "shocked",
+  "start": 18.785,
+  "end": 21.619
+ },
+ {
+  "text": "We assume tomorrow will feel like today. It won't.",
+  "mood": "curious",
+  "start": 21.969,
+  "end": 24.369
+ },
+ {
+  "text": "So don't let one sunny day choose something you'll keep for years.",
+  "mood": "warm",
+  "start": 24.719,
+  "end": 27.486
+ },
+ {
+  "text": "Because one warm week sold more convertibles.",
+  "mood": "warm",
+  "start": 27.836,
+  "end": 30.168
+ }
+]

@@ -1,0 +1,6 @@
+{"dur": 9, "beds": [{"file": "bg/wind.wav", "gain": 0.06}],
+ "ev": [{"t": 0.67, "type": "pop", "pan": 0.1}, {"t": 1.79, "type": "pop", "pan": -0.2}, {"t": 2.37, "type": "pop", "pan": 0.2},
+        {"t": 2.95, "type": "pop", "pan": -0.2}, {"t": 4.32, "type": "pop", "pan": -0.2},
+        {"t": 4.6, "type": "sfx", "file": "bg/fall.wav", "v": 0.6, "pan": -0.3},
+        {"t": 5.3, "type": "sfx", "file": "bg/bright.wav", "v": 0.45, "pan": 0.2},
+        {"t": 6.0, "type": "reveal"}]}

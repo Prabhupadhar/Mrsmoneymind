@@ -1,0 +1,11 @@
+[
+ ["Your friend invested. Suddenly, you want in.", 0.1, 1.24, "excited"],
+ ["You'd decide on your own, right? Researchers tested that.", 0.3, 1.24, "curious"],
+ ["A brokerage in Brazil offered a new investment to a hundred and fifty pairs of friends and relatives.", 0.3, 1.24, "neutral"],
+ ["Heard nothing about their friend? Forty-two percent bought.", 0.3, 1.24, "neutral"],
+ ["Heard their friend wanted it, but lost a lottery and couldn't buy? Seventy-one percent.", 0.35, 1.24, "curious"],
+ ["But heard their friend actually got it? Ninety-three percent.", 0.5, 1.24, "shocked"],
+ ["We copy what friends choose, and we want what they own.", 0.35, 1.24, "curious"],
+ ["So before you copy a friend's investment, ask: would I buy this alone?", 0.35, 1.24, "warm"],
+ ["That's why when your friend invests, you suddenly want in.", 0.35, 1.24, "warm"]
+]

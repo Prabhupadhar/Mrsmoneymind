@@ -1,0 +1,11 @@
+[
+ ["Four identical funds. Smart people still paid more.", 0.1, 1.24, "excited"],
+ ["You'd pick the cheapest copy of the same thing, right?", 0.3, 1.24, "curious"],
+ ["Researchers gave seven hundred thirty people ten thousand dollars to split across four S&P 500 index funds.", 0.3, 1.24, "neutral"],
+ ["Same stocks inside. The only real difference was the fee.", 0.3, 1.24, "neutral"],
+ ["These were Harvard staff and Wharton business students.", 0.35, 1.24, "curious"],
+ ["But even with every fee on one page, eight or nine in ten still skipped the cheapest.", 0.5, 1.24, "shocked"],
+ ["They chased past returns, which meant nothing here.", 0.35, 1.24, "curious"],
+ ["So when two funds hold the same thing, check the fee first.", 0.35, 1.24, "warm"],
+ ["Same funds. Different fees. That's the whole game.", 0.35, 1.24, "warm"]
+]

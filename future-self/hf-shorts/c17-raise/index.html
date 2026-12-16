@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 96px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="35" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="35" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+      <g id="clock"><circle r="150" fill="#f4efe4" stroke="#1a120c" stroke-width="10"/><circle r="8" fill="#1a120c"/></g>
+      <g id="book"><rect x="-70" y="-16" width="140" height="32" rx="4" stroke="#1a120c" stroke-width="4"/></g>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s5" class="scene"><g id="c5"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s7" class="scene"><g id="c7"></g></g>
+    <g id="s8" class="scene"><g id="c8"></g></g>
+    <g id="s9" class="scene"><g id="c9"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t5" class="cap t clip" data-start="0" data-duration="35"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+// a 90-minute arc on a clock face (quarter + half = 270 deg = 90 of 120 min? no: a clock shows 60 min; 90 min = 1.5 turns, so draw one full ring + half)
+function arc(id, r, col) { return '<circle id="' + id + '" r="' + r + '" fill="none" stroke="' + col + '" stroke-width="26" stroke-dasharray="' + (2 * Math.PI * r) + '" stroke-dashoffset="' + (2 * Math.PI * r) + '" transform="rotate(-90)"/>'; }
+var C = 2 * Math.PI * 120;
+
+// ---------- S1 HOOK: clock sweeps 90 minutes; the boost fades ----------
+K.add("#c1", bg("b1", "#5a3a0c", "#060403", ".5", ".45") +
+  '<g transform="translate(540,720)"><use href="#clock"/>' + arc("ar1", 120, "#ff8a3a") + '<g id="hand1"><path d="M0,0 L0,-110" stroke="#1a120c" stroke-width="10" stroke-linecap="round"/></g>' +
+  '<text y="220" text-anchor="middle" class="lk" font-size="80" fill="#ffd23b" stroke-width="10">90 MIN</text></g>' +
+  actor("a1", 540, 1280, 0.95, { light: [0, -1], rim: "#ffd27a" }, { grin: { lid: 0.0, brow: -0.2, mouth: "grin", pupil: 10, look: [0, -26] }, flat: { lid: 0.4, brow: -0.3, mouth: "flat", look: [0, -26] } }, "grin"));
+K.show(tl, "#s1", 0);
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "a surprise raise. it worked for <b>90 minutes.</b>", V[1] - 0.25);
+tl.fromTo("#ar1", { strokeDashoffset: C }, { strokeDashoffset: 0, duration: 1.6, ease: "power1.inOut" }, 0);
+tl.fromTo("#hand1", { rotation: 0, transformOrigin: "50% 100%" }, { rotation: 540, transformOrigin: "50% 100%", duration: 1.6, ease: "power1.inOut" }, 0);
+ex("a1", "grin", "flat", 1.6); breathe("a1", 0, V[1]);
+
+// ---------- S2: your boss pays more than promised ----------
+K.add("#c2", bg("b2", "#5a3a0c", "#060403", ".5", ".55") +
+  actor("a2", 540, 920, 1.15, { light: [0, 1], rim: "#ffd27a" }, { read: { lid: 0.25, brow: 0, mouth: "flat", look: [0, 26] }, joy: { lid: 0.0, brow: -0.2, mouth: "grin", look: [0, 26], pupil: 10 } }, "read") +
+  '<g transform="translate(540,1340)"><g id="pay"><rect x="-260" y="-110" width="520" height="220" rx="16" fill="#7dd88f" stroke="#1a120c" stroke-width="8"/><text y="-20" text-anchor="middle" class="ar" font-size="40" fill="#1d5a32">PROMISED $12/HR</text>' +
+  '<text id="p20" y="70" text-anchor="middle" class="lk" font-size="90" fill="#fff" stroke-width="10" opacity="0">NOW $20!</text></g></g>');
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+tl.fromTo("#pay", { y: 260 }, { y: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, V[1] + 0.1);
+K.pop(tl, "#p20", V[1] + 1.0, 0.4);
+ex("a2", "read", "joy", V[1] + 1.0); react("a2", V[1] + 1.05); breathe("a2", V[1], V[2]);
+
+// ---------- S3: six-hour library job, $12/h; some told $20 on arrival ----------
+var bk = ""; var cols = ["#c2273a", "#2f4a8a", "#5a8a6a", "#c98a1c", "#8a5aa8"];
+for (var i = 0; i < 8; i++) bk += '<g transform="translate(' + (300 + (i % 2) * 10) + ',' + (1300 - i * 34) + ')"><use href="#book" fill="' + cols[i % 5] + '"/></g>';
+K.add("#c3", bg("b3", "#4a3214", "#060403", ".4", ".45") + bk +
+  '<g transform="translate(700,820)"><rect x="-230" y="-200" width="460" height="400" rx="12" fill="#f4efe4" stroke="#1a120c" stroke-width="8"/>' +
+  '<text y="-110" text-anchor="middle" class="ar" font-size="46" fill="#1a120c">LIBRARY JOB</text><text y="-30" text-anchor="middle" class="ar" font-size="40" fill="#6b6257">6 HOURS</text>' +
+  '<text id="w12" y="90" text-anchor="middle" class="ar" font-size="80" fill="#1a120c">$12/HR</text>' +
+  '<g id="st20" opacity="0" transform="rotate(-12)"><rect x="-170" y="20" width="340" height="120" rx="14" fill="none" stroke="#d61f36" stroke-width="10"/><text y="110" text-anchor="middle" class="lk" font-size="88" fill="#d61f36" stroke-width="0">$20/HR</text></g></g>' +
+  actor("a3", 700, 1330, 0.7, { light: [-1, -0.5], rim: "#ffd27a" }, { n: { lid: 0.25, brow: 0, mouth: "flat", look: [0, -26] }, w: { lid: 0, brow: -0.3, mouth: "o", look: [0, -26], pupil: 9 } }, "n"));
+xf("#s2", "#s3", V[2] - 0.3, V[4] - V[2] + 0.6);
+K.pop(tl, "#st20", V[3] + 1.2, 1.6);
+tl.to("#w12", { opacity: 0.25, duration: 0.3 }, V[3] + 1.2);
+ex("a3", "n", "w", V[3] + 1.25); react("a3", V[3] + 1.3); breathe("a3", V[2], V[4]);
+
+// ---------- S5: first 90 minutes: about 25% more books ----------
+var stackA = "", stackB = "";
+for (var j = 0; j < 10; j++) stackA += '<g transform="translate(330,' + (1250 - j * 34) + ')"><g class="sa" opacity="0"><use href="#book" fill="' + cols[j % 5] + '"/></g></g>';
+for (var k = 0; k < 13; k++) stackB += '<g transform="translate(750,' + (1250 - k * 34) + ')"><g class="sb" opacity="0"><use href="#book" fill="' + cols[(k + 2) % 5] + '"/></g></g>';
+K.add("#c5", bg("b5", "#4a3214", "#060403", ".5", ".5") +
+  '<text x="540" y="520" text-anchor="middle" class="ar" font-size="46" fill="#e6dccb">FIRST 90 MINUTES</text>' + stackA + stackB +
+  '<g class="ar" font-size="40" fill="#e6dccb" text-anchor="middle"><text x="330" y="1320">$12</text><text x="750" y="1320">$20</text></g>' +
+  '<text id="p25" x="750" y="760" text-anchor="middle" class="lk" font-size="110" fill="#7dff9a" stroke-width="12" opacity="0">+25%</text>');
+xf("#s3", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
+tl.to(".sa", { opacity: 1, duration: 0.1, stagger: 0.09 }, V[4] + 0.3);
+tl.to(".sb", { opacity: 1, duration: 0.1, stagger: 0.09 }, V[4] + 0.3);
+K.pop(tl, "#p25", V[4] + 1.8, 0.5);
+
+// ---------- S6 TWIST: after 90 minutes, no difference ----------
+K.add("#c6", bg("b6", "#3a1a10", "#060403", ".5", ".45") +
+  '<text x="540" y="470" text-anchor="middle" class="ar" font-size="44" fill="#e6dccb">BOOKS PER 90 MINUTES</text>' +
+  '<line x1="120" y1="1050" x2="960" y2="1050" stroke="#e6dccb" stroke-width="6"/>' +
+  '<g id="bars6"></g>' +
+  '<g class="ar" font-size="34" fill="#c9c0b0" text-anchor="middle"><text x="230" y="1100">1st</text><text x="430" y="1100">2nd</text><text x="630" y="1100">3rd</text><text x="830" y="1100">4th</text></g>' +
+  '<g class="ar" font-size="34"><rect x="300" y="1150" width="30" height="30" fill="#7a7068"/><text x="345" y="1176" fill="#e6dccb">$12</text><rect x="560" y="1150" width="30" height="30" fill="#ff8a3a"/><text x="605" y="1176" fill="#e6dccb">$20</text></g>' +
+  actor("a6", 540, 1420, 0.6, { light: [0, -1], rim: "#ff8a3a" }, { look: { lid: 0.2, brow: 0, mouth: "flat", look: [0, -26] }, wide: { lid: 0.0, brow: -0.6, mouth: "o", look: [0, -26], pupil: 8 } }, "look"));
+// heights: 1st block gift clearly taller (paper: 51.7 vs 40.7), later blocks equal height (paper: not different; no numbers drawn)
+var b6 = ""; [[40.7, 51.7], [44, 44], [44, 44], [44, 44]].forEach(function (p, n) { var x = 180 + n * 200;
+  b6 += '<rect class="b6" x="' + x + '" y="' + (1050 - p[0] * 9) + '" width="46" height="' + p[0] * 9 + '" fill="#7a7068" stroke="#1a120c" stroke-width="4"/>' +
+        '<rect class="b6" x="' + (x + 54) + '" y="' + (1050 - p[1] * 9) + '" width="46" height="' + p[1] * 9 + '" fill="#ff8a3a" stroke="#1a120c" stroke-width="4"/>'; });
+document.querySelector("#bars6").innerHTML = b6;
+xf("#s5", "#s6", V[5] - 0.3, V[6] - V[5] + 0.6);
+tl.set(".b6", { scaleY: 0, svgOrigin: "0 1050" }, 0);
+tl.to(".b6", { scaleY: 1, svgOrigin: "0 1050", duration: 0.4, stagger: 0.18, ease: "expo.out" }, V[5] + 0.2);
+ex("a6", "look", "wide", V[5] + 1.6); react("a6", V[5] + 1.6); breathe("a6", V[5], V[6]);
+txt("#t2", "effort: <b>gone.</b>", V[5] + 1.5, V[6] - 0.25);
+
+// ---------- S7: door-to-door fundraisers paid double: big morning, back to normal after lunch ----------
+K.add("#c7", bg("b7", "#16305a", "#04050b", ".5", ".45") +
+  '<g transform="translate(220,880)"><rect x="-110" y="-230" width="220" height="460" rx="8" fill="#5a3a24" stroke="#1a120c" stroke-width="7"/><circle cx="70" cy="10" r="12" fill="#ffd23b"/></g>' +
+  '<text x="680" y="480" text-anchor="middle" class="ar" font-size="40" fill="#e6eaf5">$ RAISED PER HOUR</text>' +
+  '<line x1="420" y1="1100" x2="980" y2="1100" stroke="#e6eaf5" stroke-width="5"/>' +
+  '<rect class="f7" x="440" y="' + (1100 - 6.40 * 45) + '" width="100" height="' + 6.40 * 45 + '" fill="#7a7068"/><rect class="f7" x="550" y="' + (1100 - 11.00 * 45) + '" width="100" height="' + 11.00 * 45 + '" fill="#ff8a3a"/>' +
+  '<rect class="f7" x="740" y="' + (1100 - 6.63 * 45) + '" width="100" height="' + 6.63 * 45 + '" fill="#7a7068"/><rect class="f7" x="850" y="' + (1100 - 7.03 * 45) + '" width="100" height="' + 7.03 * 45 + '" fill="#ff8a3a"/>' +
+  '<g class="ar" font-size="30" fill="#e6eaf5" text-anchor="middle"><text x="545" y="1150">before lunch</text><text x="845" y="1150">after lunch</text></g>' +
+  '<g class="ar" font-size="34" fill="#fff" text-anchor="middle"><text x="490" y="' + (1100 - 6.40 * 45 - 14) + '">$6.40</text><text x="600" y="' + (1100 - 11.00 * 45 - 14) + '">$11</text><text x="790" y="' + (1100 - 6.63 * 45 - 14) + '">$6.63</text><text x="900" y="' + (1100 - 7.03 * 45 - 14) + '">$7.03</text></g>' +
+  actor("a7", 220, 1380, 0.6, { light: [1, -0.4], rim: "#8fc4ff" }, { n: { lid: 0.3, brow: 0, mouth: "flat", look: [20, -10] } }, "n"));
+xf("#s6", "#s7", V[6] - 0.3, V[7] - V[6] + 0.6);
+tl.set(".f7", { scaleY: 0, svgOrigin: "0 1100" }, 0);
+tl.to(".f7", { scaleY: 1, svgOrigin: "0 1100", duration: 0.45, stagger: 0.25, ease: "expo.out" }, V[6] + 0.4);
+breathe("a7", V[6], V[7]);
+
+// ---------- S8: caveat (small groups), thank-you faded ----------
+K.add("#c8", bg("b8", "#2a2440", "#050407", ".5", ".5") +
+  '<text x="540" y="640" text-anchor="middle" class="lk" font-size="100" fill="#ffd23b" stroke-width="10">19 + 23 WORKERS</text>' +
+  '<text x="540" y="740" text-anchor="middle" class="ar" font-size="46" fill="#e6eaf5">small groups: hold it loosely</text>' +
+  actor("a8", 540, 1150, 1.0, { light: [0, -1], rim: "#b8a4ff" }, { shrug: { lid: 0.3, brow: -0.3, mouth: "wobble" } }, "shrug"));
+xf("#s7", "#s8", V[7] - 0.3, V[8] - V[7] + 0.6);
+breathe("a8", V[7], V[8]); blink("a8", V[7] + 1.4);
+
+// ---------- S9: payoff + loop: a burst, not a habit; 90 minutes; pill ----------
+var rays = ""; for (var r = 0; r < 12; r++) { var a = r * Math.PI / 6; rays += '<line class="ry" x1="' + (540 + Math.cos(a) * 60) + '" y1="' + (820 + Math.sin(a) * 60) + '" x2="' + (540 + Math.cos(a) * 200) + '" y2="' + (820 + Math.sin(a) * 200) + '" stroke="#ffd23b" stroke-width="16" stroke-linecap="round"/>'; }
+K.add("#c9", bg("b9", "#5a3a0c", "#060403", ".5", ".55") + '<g id="burst">' + rays + '</g>' +
+  '<g transform="translate(540,820)"><g id="ck9" opacity="0"><use href="#clock"/>' + arc("ar9", 120, "#ff8a3a") + '<text y="220" text-anchor="middle" class="lk" font-size="80" fill="#ffd23b" stroke-width="10">90 MIN</text></g></g>' +
+  actor("a9", 540, 1330, 0.9, { light: [0, -1], rim: "#ffd27a" }, { firm: { lid: 0.2, brow: 0.4, mouth: "flat", look: [0, -26] }, warm: { lid: 0.15, brow: 0, mouth: "smile", look: [0, -26] } }, "firm") +
+  '<g id="cta" opacity="0"><rect x="40" y="470" width="1000" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="550" text-anchor="middle" class="ar" font-size="35" fill="#fff">Would a raise make you work harder? <tspan fill="#7dff9a">YES</tspan> / <tspan fill="#ff5a6a">NO</tspan></text></g>');
+xf("#s8", "#s9", V[8] - 0.3, D - V[8] + 0.6);
+tl.fromTo(".ry", { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.02, immediateRender: false }, V[8] + 0.3);
+tl.to("#burst", { opacity: 0, scale: 1.4, svgOrigin: "540 820", duration: 0.8, ease: "power2.in" }, V[8] + 1.2);
+tl.to("#ck9", { opacity: 1, duration: 0.4 }, V[9] - 0.1);
+tl.fromTo("#ar9", { strokeDashoffset: C }, { strokeDashoffset: 0, duration: 1.5, ease: "power1.inOut", immediateRender: false }, V[9]);
+txt("#t3", "a burst, <b>not a habit.</b>", V[8] + 0.2, V[9] - 0.2);
+ex("a9", "firm", "warm", V[9] + 1.4);
+K.pop(tl, "#cta", V[9] + 1.9, 0.6);
+breathe("a9", V[8], D); blink("a9", V[9] + 0.5);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

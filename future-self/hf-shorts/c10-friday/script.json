@@ -1,0 +1,11 @@
+[
+ ["Companies save their bad news for Friday.", 0.1, 1.24, "excited"],
+ ["Because on Friday, you're thinking about the weekend, not your stocks.", 0.3, 1.24, "curious"],
+ ["Two economists checked over a hundred and twenty thousand earnings reports, from nine years.", 0.3, 1.24, "neutral"],
+ ["Only about one in twenty came out on a Friday.", 0.3, 1.24, "neutral"],
+ ["But those Friday reports were forty-five percent more likely to miss expectations.", 0.35, 1.24, "curious"],
+ ["And the price barely moved at first. Most of the reaction came after the weekend.", 0.5, 1.24, "shocked"],
+ ["Investors looked away, and it seems companies know it.", 0.35, 1.24, "curious"],
+ ["So when money news lands on a Friday evening, read it twice.", 0.35, 1.24, "warm"],
+ ["That's why the bad news waits for Friday.", 0.35, 1.24, "warm"]
+]

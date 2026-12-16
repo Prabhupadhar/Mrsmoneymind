@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Paid more? They didn't use it more.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.46
+ },
+ {
+  "text": "You paid a lot for it, so you'll use it. Right?",
+  "mood": "curious",
+  "start": 1.76,
+  "end": 3.825
+ },
+ {
+  "text": "In Zambia, researchers sold a water-cleaning liquid door to door, to about a thousand homes.",
+  "mood": "neutral",
+  "start": 4.125,
+  "end": 8.973
+ },
+ {
+  "text": "Each home got a random price. Then buyers got a surprise discount, also random.",
+  "mood": "neutral",
+  "start": 9.323,
+  "end": 13.813
+ },
+ {
+  "text": "So people paid different amounts for the same bottle.",
+  "mood": "curious",
+  "start": 14.113,
+  "end": 16.487
+ },
+ {
+  "text": "Two weeks later, the researchers tested their drinking water.",
+  "mood": "neutral",
+  "start": 16.837,
+  "end": 19.668
+ },
+ {
+  "text": "Paying more didn't make people use it more.",
+  "mood": "shocked",
+  "start": 20.168,
+  "end": 21.977
+ },
+ {
+  "text": "Who used it? The homes that were willing to pay more in the first place.",
+  "mood": "curious",
+  "start": 22.327,
+  "end": 25.538
+ },
+ {
+  "text": "So a high price won't make you use it. Only buy what you'd use anyway.",
+  "mood": "warm",
+  "start": 25.888,
+  "end": 29.634
+ }
+]

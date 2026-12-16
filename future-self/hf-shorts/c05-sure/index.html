@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 92px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="35" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="35" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s4" class="scene"><g id="c4"></g></g>
+    <g id="s5" class="scene"><g id="c5"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s8" class="scene"><g id="c8"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="35"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+function people(cls, x0, y0, gap, r) { var m = ""; for (var i = 0; i < 100; i++) m += '<g transform="translate(' + (x0 + (i % 10) * gap) + ',' + (y0 + Math.floor(i / 10) * gap) + ')"><g class="' + cls + '"><circle cy="' + (-r * 0.9) + '" r="' + (r * 0.55) + '" fill="#6a6a78"/><path d="M' + (-r * 0.8) + ',' + (r * 0.9) + ' C' + (-r * 0.8) + ',0 ' + (r * 0.8) + ',0 ' + (r * 0.8) + ',' + (r * 0.9) + 'Z" fill="#6a6a78"/></g></g>'; return m; }
+function paint(cls, n, col, t, dur) { var els = Array.prototype.slice.call(document.querySelectorAll("." + cls)).slice(0, n); var parts = []; els.forEach(function (e) { parts.push.apply(parts, e.querySelectorAll("circle,path")); }); tl.to(parts, { fill: col, duration: 0.05, stagger: dur / parts.length }, t); }
+// a prize card: chance ring + amount
+function card(id, x, y, pct, amt, col) { var r = 70, C = 2 * Math.PI * r;
+  return '<g transform="translate(' + x + ',' + y + ')"><g id="' + id + '"><rect x="-200" y="-200" width="400" height="400" rx="26" fill="#14121c" stroke="' + col + '" stroke-width="7"/>' +
+    '<circle cy="-50" r="' + r + '" fill="none" stroke="#2a2836" stroke-width="26"/><circle id="' + id + 'r" cy="-50" r="' + r + '" fill="none" stroke="' + col + '" stroke-width="26" stroke-dasharray="' + C + '" stroke-dashoffset="' + (C * (1 - pct / 100)) + '" transform="rotate(-90 0 -50)"/>' +
+    '<text id="' + id + 'p" y="-38" text-anchor="middle" class="ar" font-size="34" fill="#fff">' + pct + '%</text><text y="130" text-anchor="middle" class="lk" font-size="96" fill="' + col + '" stroke-width="10">' + amt + '</text></g></g>'; }
+var C70 = 2 * Math.PI * 70;
+
+// ---------- S1 HOOK: 80% pick the smaller, sure prize ----------
+K.add("#c1", bg("b1", "#3a2a10", "#050403", ".5", ".55") + card("k1a", 290, 1300, 100, "3,000", "#ffd23b") + card("k1b", 790, 1300, 80, "4,000", "#8fc4ff") +
+  actor("a1", 540, 800, 0.85, { light: [0, 1], rim: "#ffd27a" }, { shock: { lid: 0.02, brow: -0.5, mouth: "o", pupil: 9, look: [0, 26] } }, "shock") +
+  '<text id="p80" x="290" y="1050" text-anchor="middle" class="lk" font-size="110" fill="#ffd23b" stroke-width="12">80%</text>');
+K.show(tl, "#s1", 0);
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "<b>80%</b> chose the smaller prize. then <b>flipped.</b>", V[1] - 0.25);
+tl.fromTo(["#k1a", "#k1b"], { y: 260 }, { y: 0, duration: 0.55, stagger: 0.1, ease: "back.out(1.6)" }, 0);
+tl.fromTo("#p80", { scale: 1.4, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 0);
+react("a1", 1.4); breathe("a1", 0, V[1]);
+
+// ---------- S2: pick one ----------
+K.add("#c2", bg("b2", "#2a2440", "#050407", ".5", ".5") + card("k2a", 290, 1250, 100, "3,000", "#ffd23b") + card("k2b", 790, 1250, 80, "4,000", "#8fc4ff") +
+  '<g class="ar" font-size="40" fill="#e6e8ff" text-anchor="middle"><text x="290" y="1500">sure</text><text x="790" y="1500">80% chance</text></g>' +
+  actor("a2", 540, 760, 0.85, { light: [0, 1], rim: "#b8a4ff" }, { torn: { lid: 0.25, brow: -0.3, mouth: "wobble", look: [-26, 20] }, torn2: { lid: 0.25, brow: -0.3, mouth: "wobble", look: [26, 20] } }, "torn"));
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+ex("a2", "torn", "torn2", V[1] + 1.4); ex("a2", "torn2", "torn", V[1] + 2.6); breathe("a2", V[1], V[2]);
+
+// ---------- S3: 95 people in Israel; 3,000 pounds ~ a month's family income ----------
+K.add("#c3", bg("b3", "#16305a", "#04050b", ".5", ".45") +
+  '<text id="n95" x="540" y="620" text-anchor="middle" class="lk" font-size="160" fill="#8fc4ff" stroke-width="14" opacity="0">95</text>' +
+  '<text x="540" y="720" text-anchor="middle" class="ar" font-size="48" fill="#e6eaf5">people asked · Israel</text>' +
+  '<g transform="translate(540,1000)"><g id="inc" opacity="0"><rect x="-400" y="-90" width="800" height="180" rx="20" fill="#f4efe4" stroke="#1a120c" stroke-width="7"/><text y="-12" text-anchor="middle" class="ar" font-size="46" fill="#1a120c">3,000 Israeli pounds</text><text y="56" text-anchor="middle" class="ar" font-size="38" fill="#6b6257">≈ a month\'s family income</text></g></g>' +
+  actor("a3", 540, 1330, 0.6, { light: [0, -1], rim: "#8fc4ff" }, { n: { lid: 0.25, brow: 0, mouth: "flat", look: [0, -26] } }, "n"));
+xf("#s2", "#s3", V[2] - 0.3, V[3] - V[2] + 0.6);
+K.pop(tl, "#n95", V[2] + 0.3, 0.5); K.pop(tl, "#inc", V[2] + 2.6, 0.6); breathe("a3", V[2], V[3]);
+
+// ---------- S4: 80% took the sure thing; the gamble is worth 3,200 on average ----------
+K.add("#c4", bg("b4", "#3a2a10", "#050403", ".5", ".45") + people("p4", 175, 520, 81, 24) +
+  '<text id="t80" x="540" y="1400" text-anchor="middle" class="lk" font-size="70" fill="#ffd23b" stroke-width="9" opacity="0">80% TOOK THE SURE 3,000</text>' +
+  '<text id="ev" x="540" y="1480" text-anchor="middle" class="ar" font-size="38" fill="#8fc4ff" opacity="0">the gamble averaged 3,200</text>');
+xf("#s3", "#s4", V[3] - 0.3, V[4] - V[3] + 0.6);
+paint("p4", 80, "#ffd23b", V[3] + 0.3, 1.2);
+K.pop(tl, "#t80", V[3] + 1.4, 0.5); K.pop(tl, "#ev", V[3] + 2.4, 0.5);
+
+// ---------- S5: cut both chances to a quarter: 25% x 3,000 vs 20% x 4,000 ----------
+K.add("#c5", bg("b5", "#2a2440", "#050407", ".5", ".5") + card("k5a", 290, 1050, 100, "3,000", "#ffd23b") + card("k5b", 790, 1050, 80, "4,000", "#8fc4ff") +
+  '<text id="q4" x="540" y="1380" text-anchor="middle" class="lk" font-size="80" fill="#fff" stroke-width="9" opacity="0">BOTH ÷ 4</text>');
+xf("#s4", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
+K.pop(tl, "#q4", V[4] + 0.6, 0.5);
+tl.to("#k5ar", { strokeDashoffset: C70 * 0.75, duration: 0.8, ease: "power2.inOut" }, V[4] + 1.4);
+tl.to("#k5br", { strokeDashoffset: C70 * 0.80, duration: 0.8, ease: "power2.inOut" }, V[4] + 1.4);
+K.counter(tl, "#k5ap", 100, 25, V[4] + 1.4, 0.8, function (v) { return Math.round(v) + "%"; });
+K.counter(tl, "#k5bp", 80, 20, V[4] + 1.4, 0.8, function (v) { return Math.round(v) + "%"; });
+
+// ---------- S6 TWIST: now 65% take the bigger prize ----------
+K.add("#c6", bg("b6", "#0f2a3a", "#030506", ".5", ".45") + people("p6", 175, 500, 81, 24) +
+  '<text id="t65" x="540" y="1380" text-anchor="middle" class="lk" font-size="150" fill="#8fc4ff" stroke-width="14" opacity="0">65%</text>' +
+  '<text x="540" y="1460" text-anchor="middle" class="ar" font-size="40" fill="#e6eaf5">took the 4,000</text>' +
+  actor("a6", 900, 1300, 0.45, { light: [0, -1], rim: "#8fc4ff" }, { wide: { lid: 0.0, brow: -0.6, mouth: "o", pupil: 8, look: [-20, -20] } }, "wide"));
+xf("#s5", "#s6", V[5] - 0.4, V[6] - V[5] + 0.6);
+paint("p6", 65, "#8fc4ff", V[5] + 0.2, 0.9);
+K.pop(tl, "#t65", V[5] + 0.9, 0.5);
+react("a6", V[5] + 0.95); breathe("a6", V[5], V[6]);
+txt("#t2", "certainty <b>stopped pulling.</b>", V[6] + 0.1, V[7] - 0.25);
+
+// ---------- S8: payoff + loop ----------
+K.add("#c8", bg("b8", "#5a3a0c", "#060403", ".5", ".6") +
+  actor("a8", 540, 960, 1.05, { light: [0, 1], rim: "#ffd27a" }, { firm: { lid: 0.2, brow: 0.4, mouth: "flat" }, sure: { lid: 0.15, brow: 0.1, mouth: "smile" } }, "firm") +
+  '<g transform="translate(540,1350)"><g id="chk" opacity="0"><rect x="-380" y="-90" width="760" height="180" rx="20" fill="#f4efe4" stroke="#1a120c" stroke-width="8"/><text y="18" text-anchor="middle" class="ar" font-size="44" fill="#1a120c">What is it really worth?</text></g></g>' +
+  '<g id="cta" opacity="0"><rect x="110" y="470" width="860" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="550" text-anchor="middle" class="ar" font-size="40" fill="#fff">Sure thing or gamble? <tspan fill="#ffd23b">SURE</tspan> / <tspan fill="#8fc4ff">GAMBLE</tspan></text></g>');
+xf("#s6", "#s8", V[7] - 0.3, D - V[7] + 0.6);
+K.pop(tl, "#chk", V[7] + 0.8, 0.5);
+ex("a8", "firm", "sure", V[7] + 1.4); react("a8", V[7] + 1.5);
+txt("#t3", "<b>80%</b> chose the smaller prize.", V[8] + 0.2);
+K.pop(tl, "#cta", V[8] + 1.4, 0.6);
+breathe("a8", V[7], D); blink("a8", V[8] + 0.5);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+[
+ ["Undercover clients walked into financial advisers' offices.", 0.1, 1.24, "excited"],
+ ["You'd hope an adviser fixes your mistakes, right?", 0.3, 1.24, "curious"],
+ ["In Boston, researchers sent trained actors on two hundred eighty-four visits to real advisers.", 0.3, 1.24, "neutral"],
+ ["Some brought a cheap, spread-out index fund portfolio, the kind textbooks recommend.", 0.3, 1.24, "neutral"],
+ ["At first, advisers praised it more than any other portfolio.", 0.35, 1.24, "curious"],
+ ["But then, in eighty-five percent of those visits, they said to change it.", 0.5, 1.24, "shocked"],
+ ["Usually toward actively managed funds, with higher fees.", 0.35, 1.24, "curious"],
+ ["So before you take advice, ask how the adviser gets paid.", 0.35, 1.24, "warm"],
+ ["Praise first, then change it. That's what the undercover clients found.", 0.35, 1.24, "warm"]
+]

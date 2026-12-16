@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Sixty cents scared off sixty percent of them.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.838
+ },
+ {
+  "text": "Free feels different. You'll grab a free thing you'd never pay a cent for.",
+  "mood": "curious",
+  "start": 2.138,
+  "end": 5.372
+ },
+ {
+  "text": "In Kenya, twenty prenatal clinics offered pregnant women bed nets against malaria, at random prices.",
+  "mood": "neutral",
+  "start": 5.672,
+  "end": 10.924
+ },
+ {
+  "text": "Some clinics gave them free. Others charged a few cents, up to sixty.",
+  "mood": "neutral",
+  "start": 11.274,
+  "end": 14.938
+ },
+ {
+  "text": "From free to sixty cents, the number of women taking a net fell by sixty percent.",
+  "mood": "curious",
+  "start": 15.288,
+  "end": 19.322
+ },
+ {
+  "text": "But the women who got it free? They used it just as much.",
+  "mood": "shocked",
+  "start": 19.822,
+  "end": 22.428
+ },
+ {
+  "text": "Free didn't mean wasted. The tiny price just kept nets away.",
+  "mood": "curious",
+  "start": 22.778,
+  "end": 25.903
+ },
+ {
+  "text": "So notice when a few cents is doing the deciding for you.",
+  "mood": "warm",
+  "start": 26.253,
+  "end": 29.361
+ },
+ {
+  "text": "That's how sixty cents scared off sixty percent.",
+  "mood": "warm",
+  "start": 29.711,
+  "end": 32.148
+ }
+]

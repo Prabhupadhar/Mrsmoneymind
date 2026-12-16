@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Companies save their bad news for Friday.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.687
+ },
+ {
+  "text": "Because on Friday, you're thinking about the weekend, not your stocks.",
+  "mood": "curious",
+  "start": 1.987,
+  "end": 5.09
+ },
+ {
+  "text": "Two economists checked over a hundred and twenty thousand earnings reports, from nine years.",
+  "mood": "neutral",
+  "start": 5.39,
+  "end": 9.865
+ },
+ {
+  "text": "Only about one in twenty came out on a Friday.",
+  "mood": "neutral",
+  "start": 10.165,
+  "end": 12.452
+ },
+ {
+  "text": "But those Friday reports were forty-five percent more likely to miss expectations.",
+  "mood": "curious",
+  "start": 12.802,
+  "end": 17.057
+ },
+ {
+  "text": "And the price barely moved at first. Most of the reaction came after the weekend.",
+  "mood": "shocked",
+  "start": 17.557,
+  "end": 21.288
+ },
+ {
+  "text": "Investors looked away, and it seems companies know it.",
+  "mood": "curious",
+  "start": 21.638,
+  "end": 24.161
+ },
+ {
+  "text": "So when money news lands on a Friday evening, read it twice.",
+  "mood": "warm",
+  "start": 24.511,
+  "end": 27.652
+ },
+ {
+  "text": "That's why the bad news waits for Friday.",
+  "mood": "warm",
+  "start": 28.002,
+  "end": 29.972
+ }
+]

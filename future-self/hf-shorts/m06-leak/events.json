@@ -1,0 +1,8 @@
+{"dur": 9, "beds": [],
+ "ev": [{"t": 0.05, "type": "sfx", "file": "bg/drop.wav", "v": 0.35},
+        {"t": 0.8, "type": "pop", "pan": -0.3}, {"t": 1.6, "type": "pop", "pan": 0.3}, {"t": 2.4, "type": "pop", "pan": -0.3},
+        {"t": 3.2, "type": "pop", "pan": 0.3}, {"t": 4.0, "type": "pop", "pan": -0.3},
+        {"t": 1.95, "type": "sfx", "file": "bg/drop.wav", "v": 0.3, "pan": 0.5}, {"t": 2.75, "type": "sfx", "file": "bg/drop.wav", "v": 0.3, "pan": 0.5},
+        {"t": 3.55, "type": "sfx", "file": "bg/drop.wav", "v": 0.3, "pan": 0.5}, {"t": 4.35, "type": "sfx", "file": "bg/drop.wav", "v": 0.3, "pan": 0.5},
+        {"t": 5.0, "type": "stage"}, {"t": 5.3, "type": "sfx", "file": "bg/bright.wav", "v": 0.45, "pan": 0.3},
+        {"t": 6.0, "type": "reveal"}]}

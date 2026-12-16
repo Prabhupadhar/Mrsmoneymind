@@ -1,0 +1,56 @@
+[
+ {
+  "text": "They chose a money box they couldn't open.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.617
+ },
+ {
+  "text": "Who would give up access to their own money?",
+  "mood": "curious",
+  "start": 1.917,
+  "end": 3.468
+ },
+ {
+  "text": "In the Philippines, a bank offered seven hundred clients a new savings account.",
+  "mood": "neutral",
+  "start": 3.768,
+  "end": 7.463
+ },
+ {
+  "text": "No extra interest. Just a rule: no withdrawals until you hit your goal.",
+  "mood": "neutral",
+  "start": 7.763,
+  "end": 11.604
+ },
+ {
+  "text": "Plus a locked box for cash. Only the bank had the key.",
+  "mood": "curious",
+  "start": 11.954,
+  "end": 14.811
+ },
+ {
+  "text": "But more than one in four said yes. A year later, that group had eighty percent more savings.",
+  "mood": "shocked",
+  "start": 15.311,
+  "end": 19.965
+ },
+ {
+  "text": "They knew future them would be tempted, so they took the choice away.",
+  "mood": "curious",
+  "start": 20.315,
+  "end": 23.252
+ },
+ {
+  "text": "So if you can't stop spending, lock it away from yourself.",
+  "mood": "warm",
+  "start": 23.602,
+  "end": 26.533
+ },
+ {
+  "text": "That's why they chose a box they couldn't open.",
+  "mood": "warm",
+  "start": 26.883,
+  "end": 28.959
+ }
+]

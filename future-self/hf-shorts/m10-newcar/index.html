@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>#root, html, body { background: #0c0c0c; }</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+  <svg id="art" class="clip" data-start="0" data-duration="15" viewBox="0 0 1080 1920">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121212"/><stop offset=".55" stop-color="#0c0c0c"/><stop offset="1" stop-color="#050505"/></linearGradient>
+      <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+      <radialGradient id="key" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e7c8" stop-opacity=".22"/><stop offset="1" stop-color="#f6e7c8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="pg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9cc4ff" stop-opacity=".45"/><stop offset="1" stop-color="#9cc4ff" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gold" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fff1c4"/><stop offset=".35" stop-color="#f0c25a"/><stop offset="1" stop-color="#9a6a14"/></radialGradient>
+      <radialGradient id="grey" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#b8b4ac"/><stop offset=".4" stop-color="#7d7a74"/><stop offset="1" stop-color="#3a3936"/></radialGradient>
+      <filter id="b3"><feGaussianBlur stdDeviation="3"/></filter>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0"/></filter>
+    </defs>
+    <rect width="1080" height="1920" fill="url(#bg)"/>
+    <g id="cam"><g id="scene"></g></g>
+    <rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+  </svg>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+// Illustration of typical depreciation: new $40,000 car loses ~20% in year 1 and ~60% by year 5 ($16,000).
+// A 3-year-old $15,000 car loses ~40% over the same 5 years ($9,000). Repairs, insurance and loans not counted.
+var D = window.DUR, TL = 14.2, PAY = 12.5, CX = 600;
+var CARS = [{ z0: 1050, p: 40000, gold: false, name: 'BUYS NEW' }, { z0: 1450, p: 15000, gold: true, name: 'BUYS 3 YEARS OLD' }];
+function cl(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function sm(e0, e1, t) { var u = cl((t - e0) / (e1 - e0), 0, 1); return u * u * (3 - 2 * u); }
+function mix(a, b, u) { return a + (b - a) * u; }
+function yrs(t) { return t < 8.3 ? cl((t - .3) / 8, 0, 1) : t < 9.0 ? 1 : mix(1, 5, sm(9.0, 10.5, t)); }
+function val(c, y) { return c === 0 ? (y <= 1 ? 40000 * Math.pow(.8, y) : 32000 * Math.pow(.5, (y - 1) / 4)) : 15000 * Math.pow(.6, y / 5); }
+function usd(x) { return '$' + (Math.round(x / 100) * 100).toLocaleString('en-US'); }
+// chip launch times: one chip per $1,000 lost (precomputed, deterministic)
+var CHIPS = [[], []];
+(function () { for (var c = 0; c < 2; c++) { var k = 1; for (var t = 0; t <= D; t += 1 / 240) { var lost = CARS[c].p - val(c, yrs(t)); while (lost >= 1000 * k) { CHIPS[c].push(t); k++; } } } })();
+function car(cx, z, col, ang, op) {
+  var P = 'M-210,-40 L-210,-88 Q-206,-100 -172,-102 L-112,-108 L-62,-160 L72,-160 L122,-106 L188,-100 Q210,-95 210,-62 L210,-40 Z';
+  var g = '<g transform="translate(' + cx.toFixed(1) + ',' + z.toFixed(1) + ')" opacity="' + op.toFixed(2) + '"><path d="' + P + '" fill="' + col + '"/>';
+  g += '<path d="M-98,-110 L-56,-150 L0,-150 L0,-110 Z M12,-110 L12,-150 L66,-150 L106,-110 Z" fill="#141414" opacity=".85"/>';
+  [-130, 130].forEach(function (wx) {
+    g += '<circle cx="' + wx + '" cy="-42" r="42" fill="#0d0d0d" stroke="' + col + '" stroke-width="5"/><circle cx="' + wx + '" cy="-42" r="11" fill="' + col + '"/>';
+    for (var k = 0; k < 3; k++) { var a = ang + k * 2.094; g += '<line x1="' + wx + '" y1="-42" x2="' + (wx + 30 * Math.cos(a)).toFixed(1) + '" y2="' + (-42 + 30 * Math.sin(a)).toFixed(1) + '" stroke="' + col + '" stroke-width="4" stroke-linecap="round"/>'; }
+  });
+  return g + '</g>';
+}
+function build(t) {
+  var s = '', y = yrs(t), ff = sm(9.0, 9.4, t) * (1 - sm(10.2, 10.6, t)), big = sm(11.0, 11.4, t);
+  var dist = t * 520 + 1400 * Math.max(0, Math.min(t, 10.5) - 9.0);
+  for (var c = 0; c < 2; c++) {
+    var C = CARS[c], z = C.z0, G = C.gold, col = G ? '#e8b54a' : '#8d8a84', v = val(c, y), lost = C.p - v;
+    if (G) s += '<ellipse cx="' + CX + '" cy="' + (z - 90) + '" rx="380" ry="220" fill="url(#key)"/>';
+    // road with moving dashes
+    s += '<rect x="-20" y="' + (z + 2) + '" width="1120" height="3" fill="#2e2e2e"/>';
+    for (var k = -1; k < 9; k++) { var dx = ((k * 160 - dist) % 1280 + 1280) % 1280 - 100; s += '<rect x="' + dx.toFixed(1) + '" y="' + (z + 26) + '" width="70" height="5" rx="2" fill="#262626"/>'; }
+    // chips flying off the back
+    for (var i = 0; i < C.p / 1000; i++) { var tk = CHIPS[c][i]; if (tk === undefined || t < tk || t > tk + 1.2) continue; var e = t - tk;
+      var cx = CX - 190 - 360 * e - 14 * (i % 3), cy = Math.min(z - 18, z - 130 + 40 * (i % 2) - 160 * e + 520 * e * e);
+      s += '<rect x="' + (cx - 17).toFixed(1) + '" y="' + (cy - 17).toFixed(1) + '" width="34" height="34" rx="5" fill="' + col + '" opacity="' + (1 - e / 1.2).toFixed(2) + '" transform="rotate(' + (cy >= z - 18 ? 0 : 240 * e).toFixed(0) + ' ' + cx.toFixed(1) + ' ' + cy.toFixed(1) + ')"/>'; }
+    var bob = 2 * Math.sin(t * 9 + c);
+    var cg = car(CX, z + bob, col, t * 9 + 6 * ff * t, 1);
+    s += G ? '<g filter="url(#glow)">' + cg + '</g>' : cg;
+    // labels
+    var ly = z - 330;
+    s += '<text x="60" y="' + ly + '" font-family="Inter" font-weight="600" font-size="26" fill="' + (G ? '#e8b54a' : '#6d6d6d') + '" letter-spacing="5">' + C.name + '</text>';
+    s += '<text x="60" y="' + (ly + 48) + '" font-family="Inter" font-weight="600" font-size="40" fill="' + (G ? '#f1ede4' : '#bdb6a6') + '">' + usd(v) + '</text>';
+    s += '<text x="60" y="' + (ly + 92 + 8 * big) + '" font-family="Inter" font-weight="600" font-size="' + (26 + 12 * big).toFixed(0) + '" fill="#c0574a">lost ' + usd(lost) + '</text>';
+  }
+  var tick = t < 9 ? 'MONTH ' + Math.max(1, Math.min(12, Math.floor(12 * y) + 1)) : 'YEAR ' + Math.max(2, Math.ceil(y - 1e-6));
+  s += '<text x="540" y="560" text-anchor="middle" font-family="Inter" font-weight="600" font-size="30" fill="#bdb6a6" letter-spacing="6">' + tick + '</text>';
+  s += '<text x="540" y="602" text-anchor="middle" font-family="Inter" font-weight="400" font-size="22" fill="#6a6a6a" letter-spacing="2">typical value loss · illustration</text>';
+  if (ff > 0) s += '<text x="540" y="640" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" fill="#8a8a8a" letter-spacing="8" opacity="' + ff.toFixed(2) + '">▶▶</text>';
+  s += '<text x="540" y="390" text-anchor="middle" font-family="Inter Display" font-weight="300" font-size="56" fill="#f1ede4" letter-spacing="1">Brand new, or 3 years old?</text>';
+  var p = sm(PAY, PAY + .5, t);
+  s += '<text x="540" y="' + (468 + 14 * (1 - p)).toFixed(0) + '" text-anchor="middle" font-family="Inter Display" font-weight="500" font-size="56" fill="#e8b54a" letter-spacing="1" opacity="' + p.toFixed(2) + '">The new-car smell: $18,000.</text>';
+  return s;
+}
+function draw(t) {
+  var u = sm(TL, D, t), s = build(t);
+  if (u > 0) s += '<g opacity="' + u.toFixed(3) + '"><rect x="-200" y="-200" width="1480" height="2320" fill="#0e0e0e"/>' + build(0) + '</g>';
+  document.getElementById("scene").innerHTML = s;
+  var z = 1 + .04 * (Math.min(t, TL) / TL) * (1 - u); document.getElementById("cam").setAttribute("transform", "translate(" + (540 - 540 * z).toFixed(1) + "," + (1000 - 1000 * z).toFixed(1) + ") scale(" + z.toFixed(4) + ")");
+}
+var tl = gsap.timeline({ paused: true }), clock = { t: 0 };
+tl.to(clock, { t: D, duration: D, ease: "none", onUpdate: function () { draw(clock.t); } }, 0);
+draw(0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

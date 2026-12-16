@@ -1,0 +1,56 @@
+[
+ {
+  "text": "One letter compared them to a hundred neighbors.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.717
+ },
+ {
+  "text": "Your power use, printed next to your neighbors'. And you're above average.",
+  "mood": "curious",
+  "start": 2.017,
+  "end": 5.192
+ },
+ {
+  "text": "An energy company mailed these, and researchers tracked two hundred thirty-four thousand homes.",
+  "mood": "neutral",
+  "start": 5.492,
+  "end": 10.067
+ },
+ {
+  "text": "Within days of each report, people cut their electricity. Then slowly slid back.",
+  "mood": "neutral",
+  "start": 10.417,
+  "end": 14.568
+ },
+ {
+  "text": "But each new report pushed them down again, and the slide got smaller.",
+  "mood": "curious",
+  "start": 14.918,
+  "end": 18.104
+ },
+ {
+  "text": "After two years, some letters stopped. The savings barely faded.",
+  "mood": "shocked",
+  "start": 18.604,
+  "end": 21.745
+ },
+ {
+  "text": "Keep them coming, and later years were fifty to sixty percent stronger.",
+  "mood": "curious",
+  "start": 22.095,
+  "end": 25.503
+ },
+ {
+  "text": "A neighbor comparison can drain you, or train you.",
+  "mood": "warm",
+  "start": 25.853,
+  "end": 28.269
+ },
+ {
+  "text": "All from one letter about a hundred neighbors.",
+  "mood": "warm",
+  "start": 28.619,
+  "end": 30.9
+ }
+]

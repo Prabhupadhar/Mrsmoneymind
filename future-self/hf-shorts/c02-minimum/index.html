@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 92px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="35" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="35" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+      <g id="bill"><rect x="-300" y="-190" width="600" height="380" rx="16" fill="#f4efe4" stroke="#1a120c" stroke-width="8"/>
+        <rect x="-300" y="-190" width="600" height="64" rx="16" fill="#2f4a8a"/><text x="-266" y="-146" class="ar" font-size="32" fill="#fff">CARD STATEMENT</text>
+        <text x="-262" y="-60" class="ar" font-size="36" fill="#6b6257">Balance</text><text x="262" y="-60" text-anchor="end" class="ar" font-size="44" fill="#1a120c">£435.76</text>
+        <line x1="-262" y1="-20" x2="262" y2="-20" stroke="#cfc6b8" stroke-width="4"/></g>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s5" class="scene"><g id="c5"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s8" class="scene"><g id="c8"></g></g>
+    <g id="s9" class="scene"><g id="c9"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="35"></div>
+  <div id="t5" class="cap t clip" data-start="0" data-duration="35"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+var MIN = '<text x="-262" y="40" class="ar" font-size="36" fill="#6b6257">Minimum payment</text><text x="262" y="40" text-anchor="end" class="ar" font-size="44" fill="#d61f36">£5.42</text>';
+
+// ---------- S1 HOOK: the bill with the minimum, -43% ----------
+K.add("#c1", bg("b1", "#16305a", "#04050b", ".5", ".65") +
+  actor("a1", 540, 1070, 1.2, { light: [0, 1], rim: "#8fc4ff", glow: [0, 150, "#7fb8ff"] }, { shock: { lid: 0.02, brow: -0.5, mouth: "o", pupil: 9, sweat: 1, look: [0, 20] } }, "shock") +
+  '<g transform="translate(540,1380) rotate(-3)"><g id="bl1"><use href="#bill"/>' + MIN + '<g id="ring1" opacity="0"><ellipse cx="200" cy="26" rx="110" ry="44" fill="none" stroke="#d61f36" stroke-width="7"/></g></g></g>' +
+  '<text id="p43" x="540" y="700" text-anchor="middle" class="lk" font-size="150" fill="#ff5a6a" stroke-width="14">-0%</text>');
+K.show(tl, "#s1", 0);
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "show the minimum. they repay <b>43% less.</b>", V[1] - 0.25);
+tl.fromTo("#bl1", { y: 260, rotation: 8 }, { y: 0, rotation: 0, duration: 0.6, ease: "back.out(1.8)" }, 0);
+K.pop(tl, "#ring1", 0.7, 0.5);
+tl.fromTo("#p43", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.3);
+K.counter(tl, "#p43", 0, 43, 0.3, 1.0, function (v) { return "-" + Math.round(v) + "%"; });
+react("a1", 1.9); breathe("a1", 0, V[1]);
+
+// ---------- S2: you open the bill at the kitchen table ----------
+K.add("#c2", bg("b2", "#3a2a10", "#060403", ".5", ".55") +
+  '<rect x="0" y="1180" width="1080" height="120" fill="#2a1a12"/><rect x="0" y="1170" width="1080" height="16" fill="#5a3a24"/>' +
+  actor("a2", 540, 950, 1.15, { light: [0, -1], rim: "#ffd27a" }, { read: { lid: 0.3, brow: -0.2, mouth: "flat", look: [0, 24] }, find: { lid: 0.15, brow: 0.2, mouth: "smile", look: [0, 24] } }, "read") +
+  '<g transform="translate(540,1240)"><g id="env"><rect x="-170" y="-80" width="340" height="160" rx="10" fill="#e9e2d2" stroke="#1a120c" stroke-width="6"/><path d="M-170,-80 L0,10 L170,-80" fill="none" stroke="#1a120c" stroke-width="5"/></g></g>');
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+tl.fromTo("#env", { y: 200 }, { y: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, V[1] + 0.1);
+ex("a2", "read", "find", V[1] + 1.4); breathe("a2", V[1], V[2]); blink("a2", V[1] + 0.8);
+
+// ---------- S3: 400+ people, two versions of the same bill ----------
+var ppl = ""; for (var i = 0; i < 40; i++) ppl += '<g transform="translate(' + (160 + (i % 10) * 84) + ',' + (520 + Math.floor(i / 10) * 84) + ')"><g class="pp"><circle cy="-14" r="16" fill="#cbb796"/><path d="M-22,24 C-22,0 22,0 22,24Z" fill="#cbb796"/></g></g>';
+K.add("#c3", bg("b3", "#2a2440", "#050407", ".5", ".5") + '<g id="ppl" opacity="0">' + ppl + '</g>' +
+  '<text id="n400" x="540" y="930" text-anchor="middle" class="ar" font-size="50" fill="#ffd27a" opacity="0">413 PEOPLE · ENGLAND · SAME BILL</text>' +
+  '<g transform="translate(300,1250) scale(.78)"><g id="bA" opacity="0"><use href="#bill"/>' + MIN + '</g></g>' +
+  '<g transform="translate(780,1250) scale(.78)"><g id="bB" opacity="0"><use href="#bill"/><text x="-262" y="40" class="ar" font-size="36" fill="#b8b0a4">(no minimum)</text></g></g>');
+xf("#s2", "#s3", V[2] - 0.3, V[4] - V[2] + 0.6);
+tl.to("#ppl", { opacity: 1, duration: 0.3 }, V[2] + 0.4);
+tl.fromTo(".pp", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.25, stagger: 0.03, ease: "back.out(2)", immediateRender: false }, V[2] + 0.4);
+K.pop(tl, "#n400", V[2] + 1.6, 0.6);
+tl.fromTo(["#bA", "#bB"], { opacity: 0, y: 300 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.2, ease: "back.out(1.6)", immediateRender: false }, V[3] + 0.2);
+tl.fromTo("#bA", { scale: 1 }, { scale: 1.08, transformOrigin: "50% 50%", duration: 0.25, yoyo: true, repeat: 1, immediateRender: false }, V[3] + 3.6);
+
+// ---------- S5: paying in full: 55% either way ----------
+K.add("#c5", bg("b5", "#1e2a3a", "#040507", ".5", ".5") +
+  '<text x="540" y="560" text-anchor="middle" class="ar" font-size="50" fill="#e6eaf5">PAID IN FULL</text>' +
+  '<line x1="200" y1="1250" x2="880" y2="1250" stroke="#e6eaf5" stroke-width="6"/>' +
+  '<rect id="f1" x="250" y="' + (1250 - 5.5 * 100) + '" width="220" height="550" fill="#7a8aa8" stroke="#1a120c" stroke-width="6"/>' +
+  '<rect id="f2" x="610" y="' + (1250 - 5.5 * 100) + '" width="220" height="550" fill="#7a8aa8" stroke="#1a120c" stroke-width="6"/>' +
+  '<g class="ar" font-size="56" fill="#fff" text-anchor="middle"><text id="v1" x="360" y="670" opacity="0">55%</text><text id="v2" x="720" y="670" opacity="0">55%</text></g>' +
+  '<g class="ar" font-size="38" fill="#c9d0e0" text-anchor="middle"><text x="360" y="1310">with min.</text><text x="720" y="1310">without</text></g>');
+xf("#s3", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
+tl.set(["#f1", "#f2"], { scaleY: 0, svgOrigin: "0 1250" }, 0);
+tl.to(["#f1", "#f2"], { scaleY: 1, svgOrigin: "0 1250", duration: 0.7, stagger: 0.15, ease: "expo.out" }, V[4] + 0.3);
+K.pop(tl, "#v1", V[4] + 1.0, 0.5); K.pop(tl, "#v2", V[4] + 1.15, 0.5);
+txt("#t2", "no <b>change.</b>", V[4] + 0.6, V[5] - 0.25);
+
+// ---------- S6: part-payers: £99 with the minimum ... £175 without (TWIST) ----------
+K.add("#c6", bg("b6", "#0f3a24", "#030604", ".5", ".45") +
+  '<text x="540" y="520" text-anchor="middle" class="ar" font-size="44" fill="#e6f5ea">PAYING PART OF IT (AVERAGE)</text>' +
+  '<line x1="160" y1="1080" x2="920" y2="1080" stroke="#e6f5ea" stroke-width="6"/>' +
+  '<rect id="r99" x="210" y="' + (1080 - 99 * 2.6) + '" width="260" height="' + 99 * 2.6 + '" fill="#d61f36" stroke="#1a120c" stroke-width="6"/>' +
+  '<rect id="r175" x="610" y="' + (1080 - 175 * 2.6) + '" width="260" height="' + 175 * 2.6 + '" fill="#7dff9a" stroke="#1a120c" stroke-width="6"/>' +
+  '<text id="t99" x="340" y="' + (1080 - 99 * 2.6 - 26) + '" text-anchor="middle" class="lk" font-size="86" fill="#ff7a8a" stroke-width="10">£0</text>' +
+  '<text id="t175" x="740" y="' + (1080 - 175 * 2.6 - 26) + '" text-anchor="middle" class="lk" font-size="86" fill="#7dff9a" stroke-width="10" opacity="0">£0</text>' +
+  '<g class="ar" font-size="38" fill="#c9d6cc" text-anchor="middle"><text x="340" y="1140">with min.</text><text x="740" y="1140">without</text></g>' +
+  actor("a6", 540, 1380, 0.7, { light: [0, -1], rim: "#7dff9a" }, { look: { lid: 0.2, brow: 0, mouth: "flat", look: [0, -26] }, wide: { lid: 0.0, brow: -0.6, mouth: "o", look: [0, -26], pupil: 8 } }, "look"));
+xf("#s5", "#s6", V[5] - 0.3, V[7] - V[5] + 0.6);
+tl.set(["#r99", "#r175"], { scaleY: 0, svgOrigin: "0 1080" }, 0);
+tl.to("#r99", { scaleY: 1, svgOrigin: "0 1080", duration: 0.6, ease: "expo.out" }, V[5] + 1.6);
+K.counter(tl, "#t99", 0, 99, V[5] + 1.6, 0.6, function (v) { return "£" + Math.round(v); });
+tl.to("#r175", { scaleY: 1, svgOrigin: "0 1080", duration: 0.8, ease: "expo.out" }, V[6] + 0.35);
+tl.set("#t175", { opacity: 1 }, V[6] + 0.35);
+K.counter(tl, "#t175", 0, 175, V[6] + 0.35, 0.8, function (v) { return "£" + Math.round(v); });
+ex("a6", "look", "wide", V[6] + 0.3); react("a6", V[6] + 0.35); breathe("a6", V[5], V[7]);
+
+// ---------- S8: the anchor drags the payment down ----------
+K.add("#c8", bg("b8", "#0c2440", "#030507", ".5", ".4") +
+  '<g transform="translate(540,760)"><g id="slider"><rect x="-380" y="-24" width="760" height="48" rx="24" fill="#22304a"/><rect id="fill" x="-380" y="-24" width="760" height="48" rx="24" fill="#7dff9a"/>' +
+  '<text x="-380" y="-50" class="ar" font-size="36" fill="#c9d0e0">£0</text><text x="380" y="-50" text-anchor="end" class="ar" font-size="36" fill="#c9d0e0">£435.76</text></g></g>' +
+  '<g transform="translate(540,1000)"><g id="anc"><path d="M0,-160 L0,120 M-110,40 Q-100,140 0,140 Q100,140 110,40 M-60,-100 L60,-100" fill="none" stroke="#c9d0e0" stroke-width="22" stroke-linecap="round"/><circle cy="-180" r="30" fill="none" stroke="#c9d0e0" stroke-width="16"/>' +
+  '<text y="250" text-anchor="middle" class="ar" font-size="56" fill="#ff7a8a">£5.42</text></g></g>' +
+  actor("a8", 540, 1400, 0.65, { light: [0, -1], rim: "#8fc4ff" }, { sad: { lid: 0.35, brow: -0.6, mouth: "frown", look: [0, -20] } }, "sad"));
+xf("#s6", "#s8", V[7] - 0.3, V[8] - V[7] + 0.6);
+tl.fromTo("#anc", { y: -700 }, { y: 0, duration: 0.7, ease: "bounce.out", immediateRender: false }, V[7] + 0.2);
+tl.fromTo("#fill", { scaleX: 0.4 }, { scaleX: 0.23, transformOrigin: "0% 50%", duration: 1.0, ease: "power3.inOut", immediateRender: false }, V[7] + 0.9);
+tl.set("#fill", { scaleX: 0.4, transformOrigin: "0% 50%" }, 0);
+txt("#t3", "less repaid = <b>more interest.</b>", V[7] + 2.0, V[8] - 0.25);
+breathe("a8", V[7], V[8]);
+
+// ---------- S9: payoff + loop: cover the minimum, choose first; it's an anchor ----------
+K.add("#c9", bg("b9", "#5a3a0c", "#060403", ".5", ".6") +
+  actor("a9", 540, 880, 1.15, { light: [0, 1], rim: "#ffd27a" }, { firm: { lid: 0.2, brow: 0.45, mouth: "flat", look: [0, 22] }, sure: { lid: 0.15, brow: 0.2, mouth: "smile", look: [0, 22] } }, "firm") +
+  '<g transform="translate(540,1330) rotate(-2)"><use href="#bill"/>' + MIN +
+  '<g id="hand"><rect x="20" y="-6" width="270" height="76" rx="22" fill="#cbb796" stroke="#1a120c" stroke-width="6"/></g>' +
+  '<g id="mine" opacity="0"><text x="-262" y="140" class="ar" font-size="38" fill="#1a120c">I\'ll pay:</text><text x="262" y="140" text-anchor="end" class="ar" font-size="50" fill="#1d8a4a">£200</text></g></g>' +
+  '<g id="cta" opacity="0"><rect x="160" y="420" width="760" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="500" text-anchor="middle" class="ar" font-size="42" fill="#fff">Pay just the minimum? <tspan fill="#ff5a6a">YES</tspan> / <tspan fill="#7dff9a">NO</tspan></text></g>');
+xf("#s8", "#s9", V[8] - 0.3, D - V[8] + 0.6);
+tl.fromTo("#hand", { x: 400, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out", immediateRender: false }, V[8] + 0.5);
+tl.set("#hand", { opacity: 0 }, 0);
+K.pop(tl, "#mine", V[8] + 1.4, 0.5);
+ex("a9", "firm", "sure", V[8] + 1.4); react("a9", V[8] + 1.5);
+txt("#t4", "it's an <b>anchor.</b>", V[9] + 1.2);
+tl.to("#hand", { x: 400, opacity: 0, duration: 0.4, ease: "power2.in" }, V[9] + 0.6);
+K.pop(tl, "#cta", V[9] + 2.0, 0.6);
+breathe("a9", V[8], D); blink("a9", V[9] + 0.5);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

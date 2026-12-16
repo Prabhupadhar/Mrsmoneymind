@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #050407; }
+  .t { top: 210px; font-family: "Lucky", sans-serif; font-size: 100px; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 88px !important; top: 180px !important; }
+  .lk { font-family: "Lucky", sans-serif; paint-order: stroke; stroke: #000; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="32" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="32" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    </defs>
+    <rect width="1080" height="1920" fill="#050407"/>
+    <g id="s1" class="scene"><g id="c1"></g></g>
+    <g id="s2" class="scene"><g id="c2"></g></g>
+    <g id="s3" class="scene"><g id="c3"></g></g>
+    <g id="s4" class="scene"><g id="c4"></g></g>
+    <g id="s5" class="scene"><g id="c5"></g></g>
+    <g id="s6" class="scene"><g id="c6"></g></g>
+    <g id="s7" class="scene"><g id="c7"></g></g>
+    <g id="s8" class="scene"><g id="c8"></g></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t3" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t4" class="cap t clip" data-start="0" data-duration="32"></div>
+  <div id="t5" class="cap t clip" data-start="0" data-duration="32"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), V = window.VO, D = window.DUR;
+function bg(id, a, b, cx, cy) { return '<defs><radialGradient id="' + id + '" cx="' + cx + '" cy="' + cy + '" r=".7"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#' + id + ')"/>'; }
+function week(id, y) { var d = ["MON", "TUE", "WED", "THU", "FRI"], s = '<g id="' + id + '">';
+  for (var i = 0; i < 5; i++) s += '<g transform="translate(' + (150 + i * 195) + ',' + y + ')"><rect x="-85" y="-110" width="170" height="220" rx="14" fill="' + (i == 4 ? "#2a0a10" : "#efe8da") + '" stroke="' + (i == 4 ? "#ff5a6a" : "#1a120c") + '" stroke-width="7"/><text y="-55" text-anchor="middle" class="ar" font-size="40" fill="' + (i == 4 ? "#ff7a8a" : "#5a4a3a") + '">' + d[i] + '</text></g>';
+  return s + '</g>'; }
+function paper(id, txt, col) { return '<g id="' + id + '"><rect x="-75" y="-60" width="150" height="110" rx="8" fill="#fff" stroke="#1a120c" stroke-width="6"/><text y="0" text-anchor="middle" class="lk" font-size="34" fill="' + col + '" stroke-width="0">' + txt + '</text><rect x="-50" y="18" width="100" height="8" fill="#bbb"/></g>'; }
+
+// ---------- S1 HOOK: bad news drops into FRIDAY ----------
+K.add("#c1", bg("b1", "#4a0a18", "#060407", ".5", ".55") + week("wk1", 820) +
+  '<g transform="translate(930,850)">' + paper("bn1", "BAD", "#c2273a") + '</g>' +
+  actor("a1", 540, 1290, 0.8, { light: [0, -1], rim: "#ff7a8a" }, { shock: { lid: 0.02, brow: -0.5, mouth: "o", pupil: 9, look: [26, -26] } }, "shock"));
+K.show(tl, "#s1", 0);
+tl.fromTo("#c1", { scale: 1, svgOrigin: "540 960" }, { scale: 1.07, svgOrigin: "540 960", duration: V[1], ease: "none" }, 0);
+K.hook(tl, "#t1", "companies save bad news <b>for friday</b>", V[1] - 0.25);
+tl.fromTo("#bn1", { y: -380, rotation: -20 }, { y: 0, rotation: 6, duration: 0.7, ease: "bounce.out" }, 0);
+react("a1", 0.8); breathe("a1", 0, V[1]);
+
+// ---------- S2: you're thinking about the weekend ----------
+K.add("#c2", bg("b2", "#5a3a0c", "#060403", ".7", ".3") +
+  '<g transform="translate(820,560)"><g id="sun"><circle r="110" fill="#ffd23b"/><g stroke="#ffd23b" stroke-width="14" stroke-linecap="round"><line x1="0" y1="-150" x2="0" y2="-200"/><line x1="150" y1="0" x2="200" y2="0"/><line x1="-150" y1="0" x2="-200" y2="0"/><line x1="0" y1="150" x2="0" y2="200"/><line x1="106" y1="106" x2="141" y2="141"/><line x1="-106" y1="106" x2="-141" y2="141"/><line x1="106" y1="-106" x2="141" y2="-141"/><line x1="-106" y1="-106" x2="-141" y2="-141"/></g></g></g>' +
+  '<text id="wkd" x="540" y="1460" text-anchor="middle" class="lk" font-size="110" fill="#ffd23b" stroke-width="12">WEEKEND!</text>' +
+  actor("a2", 460, 1000, 1.1, { light: [1, -1], rim: "#ffd27a" }, { chill: { lid: 0.35, brow: 0.2, mouth: "grin", look: [26, -26] } }, "chill"));
+xf("#s1", "#s2", V[1] - 0.3, V[2] - V[1] + 0.6);
+tl.fromTo("#sun", { rotation: 0, transformOrigin: "50% 50%" }, { rotation: 40, duration: V[2] - V[1], ease: "none", immediateRender: false }, V[1]);
+K.pop(tl, "#wkd", V[1] + 1.2, 0.6);
+breathe("a2", V[1], V[2]); blink("a2", V[1] + 2.0);
+
+// ---------- S3: 121,381 earnings reports, 1995-2004 ----------
+var pile = ""; for (var i = 0; i < 40; i++) pile += '<g transform="translate(' + (190 + (i % 8) * 100) + ',' + (520 + Math.floor(i / 8) * 110) + ')"><g class="rp"><rect x="-38" y="-48" width="76" height="96" rx="6" fill="#efe8da" stroke="#1a120c" stroke-width="4"/><rect x="-24" y="-28" width="48" height="7" fill="#9a8a7a"/><rect x="-24" y="-10" width="40" height="7" fill="#9a8a7a"/><rect x="-24" y="8" width="44" height="7" fill="#9a8a7a"/></g></g>';
+K.add("#c3", bg("b3", "#2a2a3a", "#040406", ".5", ".45") + pile +
+  '<text id="n12" x="540" y="1180" text-anchor="middle" class="lk" font-size="140" fill="#fff" stroke-width="12">0</text>' +
+  '<text id="n12b" x="540" y="1270" text-anchor="middle" class="ar" font-size="46" fill="#e6dccb" opacity="0">EARNINGS REPORTS · 1995–2004</text>');
+xf("#s2", "#s3", V[2] - 0.3, V[3] - V[2] + 0.6);
+tl.fromTo(".rp", { opacity: 0, y: -80 }, { opacity: 1, y: 0, duration: 0.25, stagger: 0.03, ease: "power2.out", immediateRender: false }, V[2] + 0.1);
+tl.fromTo(["#n12", "#n12b"], { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, V[2] + 1.0);
+K.counter(tl, "#n12", 0, 121381, V[2] + 1.0, 1.4, function (v) { return Math.round(v).toLocaleString("en-US"); });
+
+// ---------- S4: 1 in 20 on Friday ----------
+var tw = ""; for (var i = 0; i < 20; i++) tw += '<g transform="translate(' + (210 + (i % 5) * 165) + ',' + (560 + Math.floor(i / 5) * 190) + ')"><g class="' + (i == 19 ? "fr" : "nf") + '"><rect x="-55" y="-70" width="110" height="140" rx="8" fill="' + (i == 19 ? "#2a0a10" : "#efe8da") + '" stroke="' + (i == 19 ? "#ff5a6a" : "#1a120c") + '" stroke-width="6"/>' + (i == 19 ? '<text y="14" text-anchor="middle" class="ar" font-size="34" fill="#ff7a8a">FRI</text>' : '') + '</g></g>';
+K.add("#c4", bg("b4", "#2a2a3a", "#040406", ".5", ".45") + tw +
+  '<text id="oi" x="540" y="1420" text-anchor="middle" class="lk" font-size="110" fill="#fff" stroke-width="12" opacity="0">1 in 20</text>');
+xf("#s3", "#s4", V[3] - 0.3, V[4] - V[3] + 0.6);
+tl.to(".nf", { opacity: 0.35, duration: 0.4 }, V[3] + 0.9);
+tl.fromTo(".fr", { scale: 1, transformOrigin: "50% 50%" }, { scale: 1.25, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, V[3] + 0.9);
+K.pop(tl, "#oi", V[3] + 1.0, 0.5);
+
+// ---------- S5: +45% more likely to miss ----------
+K.add("#c5", bg("b5", "#4a0a18", "#060407", ".5", ".45") +
+  '<text id="p45" x="540" y="640" text-anchor="middle" class="lk" font-size="170" fill="#ff5a6a" stroke-width="14">+0%</text>' +
+  '<text x="540" y="740" text-anchor="middle" class="ar" font-size="46" fill="#e6dccb">more likely to MISS</text>' +
+  '<g transform="translate(540,1000)">' + paper("bn5", "FRI", "#c2273a") + '</g>' +
+  actor("a5", 540, 1370, 0.8, { light: [0, -1], rim: "#ff7a8a" }, { worry: { lid: 0.2, brow: 0.5, mouth: "wobble", look: [0, -26] } }, "worry"));
+xf("#s4", "#s5", V[4] - 0.3, V[5] - V[4] + 0.6);
+tl.fromTo("#p45", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, V[4] + 1.0);
+K.counter(tl, "#p45", 0, 45, V[4] + 1.0, 1.0, function (v) { return "+" + Math.round(v) + "%"; });
+breathe("a5", V[4], V[5]); react("a5", V[4] + 2.2);
+
+// ---------- S6 TWIST: price barely moves Friday, drops after weekend ----------
+K.add("#c6", bg("b6", "#4a0a18", "#060407", ".5", ".45") +
+  '<text x="540" y="470" text-anchor="middle" class="ar" font-size="44" fill="#e6dccb">STOCK PRICE AFTER A FRIDAY MISS</text>' +
+  '<line x1="120" y1="1200" x2="960" y2="1200" stroke="#e6dccb" stroke-width="5"/>' +
+  '<rect x="430" y="560" width="230" height="640" fill="#fff" opacity=".06"/><text x="545" y="1260" text-anchor="middle" class="ar" font-size="38" fill="#c9c0b0">weekend</text>' +
+  '<text x="200" y="1260" text-anchor="middle" class="ar" font-size="38" fill="#ff7a8a">FRI</text><text x="870" y="1260" text-anchor="middle" class="ar" font-size="38" fill="#c9c0b0">MON →</text>' +
+  '<path id="ln" d="M140,640 L330,640 L340,700 L440,690 L650,700 L700,900 L760,1020 L940,1060" fill="none" stroke="#ff5a6a" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>' +
+  actor("a6", 540, 1500, 0.55, { light: [0, -1], rim: "#ff7a8a" }, { look: { lid: 0.2, brow: 0, mouth: "flat", look: [0, -26] }, wide: { lid: 0.0, brow: -0.6, mouth: "o", look: [0, -26], pupil: 8 } }, "look"));
+xf("#s5", "#s6", V[5] - 0.3, V[6] - V[5] + 0.6);
+tl.set("#ln", { strokeDasharray: 1400, strokeDashoffset: 1400 }, 0);
+tl.to("#ln", { strokeDashoffset: 700, duration: 1.2, ease: "none" }, V[5] + 0.3);
+tl.to("#ln", { strokeDashoffset: 0, duration: 0.9, ease: "power2.in" }, V[5] + 2.2);
+ex("a6", "look", "wide", V[5] + 3.0); react("a6", V[5] + 3.0); breathe("a6", V[5], V[6]);
+txt("#t2", "<b>delayed.</b>", V[5] + 3.0, V[6] - 0.25);
+
+// ---------- S7: investors looked away ----------
+K.add("#c7", bg("b7", "#3a2a10", "#050403", ".3", ".45") +
+  '<g transform="translate(800,800)"><g id="scr"><rect x="-170" y="-130" width="340" height="260" rx="16" fill="#1a1a22" stroke="#e6dccb" stroke-width="7"/><path d="M-130,-40 L-40,-30 L20,60 L130,90" fill="none" stroke="#ff5a6a" stroke-width="10"/></g></g>' +
+  actor("a7", 330, 1050, 1.0, { light: [-1, -1], rim: "#ffd27a" }, { away: { lid: 0.4, brow: 0.2, mouth: "smile", look: [-26, -10] } }, "away"));
+xf("#s6", "#s7", V[6] - 0.3, V[7] - V[6] + 0.6);
+tl.fromTo("#scr", { opacity: 0, x: 200 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, V[6] + 0.1);
+tl.to("#scr", { opacity: 0.4, duration: 0.5 }, V[6] + 1.5);
+breathe("a7", V[6], V[7]); blink("a7", V[6] + 1.0);
+
+// ---------- S8: read it twice; loop; pill ----------
+K.add("#c8", bg("b8", "#4a0a18", "#060407", ".5", ".6") + week("wk8", 1390) +
+  actor("a8", 540, 860, 0.85, { light: [0, 1], rim: "#ff7a8a" }, { firm: { lid: 0.2, brow: 0.4, mouth: "flat" }, warm: { lid: 0.15, brow: 0, mouth: "smile" } }, "firm") +
+  '<g id="cta" opacity="0"><rect x="50" y="470" width="980" height="120" rx="60" fill="#000" opacity=".6"/><text x="540" y="550" text-anchor="middle" class="ar" font-size="36" fill="#fff">Read money news on Fridays? <tspan fill="#7dff9a">YES</tspan> / <tspan fill="#ff5a6a">NO</tspan></text></g>');
+xf("#s7", "#s8", V[7] - 0.3, D - V[7] + 0.6);
+tl.fromTo("#wk8", { y: 300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, V[7] + 0.2);
+ex("a8", "firm", "warm", V[7] + 1.5); react("a8", V[7] + 1.6);
+txt("#t3", "read it <b>twice.</b>", V[7] + 1.4);
+K.pop(tl, "#cta", V[8] + 0.6, 0.6);
+breathe("a8", V[7], D); blink("a8", V[8] + 1.0);
+
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

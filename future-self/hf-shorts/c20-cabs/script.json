@@ -1,0 +1,11 @@
+[
+ ["Best day to earn? Cab drivers quit early.", 0.1, 1.24, "excited"],
+ ["You'd work longer when the money's flowing, right?", 0.3, 1.24, "curious"],
+ ["Economists studied thousands of New York cab drivers' trip sheets.", 0.3, 1.24, "neutral"],
+ ["Drivers rent the cab for a twelve-hour shift and choose when to quit.", 0.3, 1.24, "neutral"],
+ ["On rainy, busy days, every hour pays more.", 0.35, 1.24, "curious"],
+ ["But on those days, they drove fewer hours. Pay up, hours down.", 0.5, 1.24, "shocked"],
+ ["Many seemed to aim for a daily target, then go home.", 0.35, 1.24, "curious"],
+ ["Driving the same hours every day would have earned them about five percent more.", 0.35, 1.24, "warm"],
+ ["That's why on the best days, they quit early.", 0.35, 1.24, "warm"]
+]

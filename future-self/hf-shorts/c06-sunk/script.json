@@ -1,0 +1,11 @@
+[
+ ["Paid more? They didn't use it more.", 0.1, 1.24, "excited"],
+ ["You paid a lot for it, so you'll use it. Right?", 0.3, 1.24, "curious"],
+ ["In Zambia, researchers sold a water-cleaning liquid door to door, to about a thousand homes.", 0.3, 1.24, "neutral"],
+ ["Each home got a random price. Then buyers got a surprise discount, also random.", 0.35, 1.24, "neutral"],
+ ["So people paid different amounts for the same bottle.", 0.3, 1.24, "curious"],
+ ["Two weeks later, the researchers tested their drinking water.", 0.35, 1.24, "neutral"],
+ ["Paying more didn't make people use it more.", 0.5, 1.24, "shocked"],
+ ["Who used it? The homes that were willing to pay more in the first place.", 0.35, 1.24, "curious"],
+ ["So a high price won't make you use it. Only buy what you'd use anyway.", 0.35, 1.24, "warm"]
+]

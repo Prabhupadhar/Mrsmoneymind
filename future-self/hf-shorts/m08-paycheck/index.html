@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>#root, html, body { background: #0c0c0c; }</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+  <svg id="art" class="clip" data-start="0" data-duration="15" viewBox="0 0 1080 1920">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121212"/><stop offset=".55" stop-color="#0c0c0c"/><stop offset="1" stop-color="#050505"/></linearGradient>
+      <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+      <radialGradient id="key" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e7c8" stop-opacity=".22"/><stop offset="1" stop-color="#f6e7c8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="pg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9cc4ff" stop-opacity=".45"/><stop offset="1" stop-color="#9cc4ff" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gold" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fff1c4"/><stop offset=".35" stop-color="#f0c25a"/><stop offset="1" stop-color="#9a6a14"/></radialGradient>
+      <radialGradient id="grey" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#b8b4ac"/><stop offset=".4" stop-color="#7d7a74"/><stop offset="1" stop-color="#3a3936"/></radialGradient>
+      <filter id="b3"><feGaussianBlur stdDeviation="3"/></filter>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0"/></filter>
+    </defs>
+    <rect width="1080" height="1920" fill="url(#bg)"/>
+    <g id="cam"><g id="scene"></g></g>
+    <rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+  </svg>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+// Illustration: $3,000 paycheck a month. Top spends it all (small overdraft dip each month). Bottom spends $2,700 and keeps $300:
+// $1,500 after 5 months, $18,000 after 5 years (no interest). Job lost at month 60.5: no paychecks, spending $2,700 a month.
+var D = window.DUR, S = 230, TL = 14.2, FXS = 700, J = 60.5, JOB = 11.0, PAY = 12.5;
+var LANES = [{ z0: 1000, gold: false }, { z0: 1440, gold: true }];
+function cl(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function sm(e0, e1, t) { var u = cl((t - e0) / (e1 - e0), 0, 1); return u * u * (3 - 2 * u); }
+function mix(a, b, u) { return a + (b - a) * u; }
+function pose(ph, walk, phone, fall) {
+  var sw = walk, j = {};
+  j.hip = [0, -.40]; j.sh = [.03 * sw + .005, -.70]; j.head = [.06 * sw + .03 * (1 - sw) + .01 * phone, -.885 + .01 * phone];
+  var fa = [.13 * Math.sin(ph) * sw + .065 * (1 - sw), -.035 * Math.max(0, Math.cos(ph)) * sw],
+      fb = [-.13 * Math.sin(ph) * sw - .065 * (1 - sw), -.035 * Math.max(0, -Math.cos(ph)) * sw];
+  j.fa = fa; j.fb = fb;
+  j.ka = [fa[0] / 2 + .035 * sw + .045 * (1 - sw), -.20]; j.kb = [fb[0] / 2 + .035 * sw - .045 * (1 - sw), -.20];
+  var swing = .09 * Math.sin(ph) * sw;
+  var ha0 = [.09 + swing, -.42], hb0 = [-.09 - swing, -.42], ea0 = [.075 + swing / 2, -.55], eb0 = [-.07 - swing / 2, -.55];
+  var haP = [.15, -.66], hbP = [.13, -.64], eaP = [.09, -.55], ebP = [.04, -.55];
+  var haF = [.22, -.93], hbF = [-.10, -.96], eaF = [.16, -.80], ebF = [-.06, -.82];
+  function M(a, b, c) { return [mix(mix(a[0], b[0], phone), c[0], fall), mix(mix(a[1], b[1], phone), c[1], fall)]; }
+  j.ha = M(ha0, haP, haF); j.hb = M(hb0, hbP, hbF); j.ea = M(ea0, eaP, eaF); j.eb = M(eb0, ebP, ebF);
+  j.phone = [.16, -.67];
+  return j;
+}
+function fig(x, y, s, j, col, rot, op, filt, phoneOn, glow) {
+  function P(k) { return (x + j[k][0] * s).toFixed(1) + "," + (y + j[k][1] * s).toFixed(1); }
+  function L(a, b, c, w) { return '<path d="M' + P(a) + ' L' + P(b) + (c ? ' L' + P(c) : '') + '" fill="none" stroke="' + col + '" stroke-width="' + (w * s).toFixed(1) + '" stroke-linecap="round" stroke-linejoin="round"/>'; }
+  var g = L('hip', 'kb', 'fb', .072) + L('sh', 'eb', 'hb', .062) + L('sh', 'hip', null, .135) + L('hip', 'ka', 'fa', .072) + L('sh', 'ea', 'ha', .062);
+  g += '<circle cx="' + (x + j.head[0] * s).toFixed(1) + '" cy="' + (y + j.head[1] * s).toFixed(1) + '" r="' + (.083 * s).toFixed(1) + '" fill="' + col + '"/>';
+  if (phoneOn > 0.01) { var px = x + j.phone[0] * s, py = y + j.phone[1] * s;
+    g += '<g opacity="' + phoneOn.toFixed(2) + '"><rect x="' + (px - .015 * s).toFixed(1) + '" y="' + (py - .025 * s).toFixed(1) + '" width="' + (.03 * s).toFixed(1) + '" height="' + (.05 * s).toFixed(1) + '" rx="3" fill="#cfe3ff"/><circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="' + (.09 * s).toFixed(1) + '" fill="url(#pg)"/></g>'; }
+  return '<g transform="rotate(' + rot.toFixed(1) + ' ' + x.toFixed(1) + ' ' + (y - .4 * s).toFixed(1) + ')" opacity="' + op.toFixed(2) + '"' + (filt ? ' filter="url(#' + filt + ')"' : '') + '>' + g + '</g>';
+}
+function bal(l, m) {
+  if (m >= J) return bal(l, J - 1e-6) - 2700 * (m - J);
+  var i = Math.floor(m), f = m - i;
+  return l === 0 || i < 0 ? 3000 * (1 - 1.04 * f) : 300 * i + 3000 - 2700 * f;
+}
+function month(t) { return t < 8.3 ? 5 * cl((t - .3) / 8, 0, 1) : t < 9.0 ? 5 : t < 10.5 ? mix(5, 60, sm(9.0, 10.5, t)) : t < JOB ? 60 + .5 * (t - 10.5) / .5 : 60.5 + 1.0 * (t - JOB) / .4 * (t < 12.6 ? 1 : 1); }
+function build(t) {
+  var s = '', zm = sm(9.0, 10.5, t), MW = 300 / mix(1, 14, zm), K = .05 / mix(1, 5, zm), M = Math.min(month(t), 66), job = sm(JOB, JOB + .2, t);
+  for (var l = 0; l < 2; l++) {
+    var L = LANES[l], G = L.gold, z0 = L.z0, col = G ? '#e8b54a' : '#8d8a84';
+    function X(m) { return FXS + (m - M) * MW; } function Y(b) { return z0 - b * K; }
+    if (G) s += '<ellipse cx="' + FXS + '" cy="' + (z0 - 200) + '" rx="320" ry="300" fill="url(#key)"/>';
+    s += '<rect x="-20" y="' + (z0 - 1) + '" width="1120" height="2" fill="#333"/><text x="1030" y="' + (z0 + 30) + '" text-anchor="end" font-family="Inter" font-weight="600" font-size="20" fill="#555" letter-spacing="4">$0</text>';
+    // balance line: linear inside each month, jumps at payday
+    var m0 = Math.floor(M - FXS / MW) - 1, m1 = Math.min(66, Math.ceil(M + (1100 - FXS) / MW) + 1), d = '';
+    for (var i = m0; i <= m1; i++) {
+      var a = i, b = i + 1 - 1e-4; if (a < J && b > J) { d += (d ? 'L' : 'M') + X(a).toFixed(1) + ',' + Y(bal(l, a)).toFixed(1) + ' L' + X(J).toFixed(1) + ',' + Y(bal(l, J)).toFixed(1) + ' L' + X(b).toFixed(1) + ',' + Y(bal(l, b)).toFixed(1); continue; }
+      if (a >= J) { d += 'L' + X(b).toFixed(1) + ',' + Y(bal(l, b)).toFixed(1); continue; }
+      d += (d ? 'L' : 'M') + X(a).toFixed(1) + ',' + Y(bal(l, a)).toFixed(1) + ' L' + X(b).toFixed(1) + ',' + Y(bal(l, b)).toFixed(1); }
+    s += '<defs><clipPath id="past' + l + '"><rect x="-20" y="0" width="' + (FXS + 20) + '" height="1920"/></clipPath></defs><g clip-path="url(#past' + l + ')">';
+    s += '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="5" stroke-linejoin="round" opacity=".9"' + (G ? ' filter="url(#glow)"' : '') + '/>';
+    s += '<path d="' + d + '" fill="none" stroke="#c0574a" stroke-width="6" stroke-linejoin="round" clip-path="url(#neg' + l + ')"/></g>';
+    s += '<defs><clipPath id="neg' + l + '"><rect x="-20" y="' + (z0 + 2) + '" width="1120" height="400"/></clipPath></defs>';
+    // payday pops (act 1)
+    for (var p = 1; p <= 5; p++) { var pt = .3 + 1.6 * p, pu = cl((t - pt) / .8, 0, 1); if (pu > 0 && pu < 1 && t < 9) s += '<text x="' + (FXS + 45) + '" y="' + (Y(bal(l, p)) - S * .55 - 40 * pu).toFixed(0) + '" font-family="Inter" font-weight="700" font-size="24" fill="' + (G ? '#e8b54a' : '#a9a49a') + '" opacity="' + (1 - pu).toFixed(2) + '">PAYDAY</text>'; }
+    // figure on the line
+    var b0 = bal(l, M), fy = Y(b0), rot = 0, op = 1, fall = 0, walk = 1;
+    if (!G && t > 11.7) { var e = t - 11.7; fy += 900 * e * e; rot = -30 - 120 * e; op = cl(1 - e / .6, 0, 1); fall = sm(0, .25, e); walk = 1 - fall; }
+    var fg = fig(FXS, fy, S, pose(t * 6, walk, 0, fall), G ? '#f3eee4' : '#8d8a84', rot, op, null, 0);
+    s += G ? '<g filter="url(#glow)">' + fg + '</g>' : fg;
+    // label + savings
+    var saved = G ? 300 * Math.floor(Math.min(M, J)) : 0, ly = z0 - 330;
+    s += '<text x="60" y="' + ly + '" text-anchor="start" font-family="Inter" font-weight="600" font-size="26" fill="' + (G ? '#e8b54a' : '#6d6d6d') + '" letter-spacing="5">' + (G ? 'KEEPS 10%' : 'SPENDS IT ALL') + '</text>';
+    var line2 = t < JOB + .3 ? 'savings $' + saved.toLocaleString('en-US') : (G ? '~6 months of runway' : 'runway: 0 days');
+    s += '<text x="60" y="' + (ly + 40) + '" text-anchor="start" font-family="Inter" font-weight="600" font-size="' + (27 + 5 * job).toFixed(0) + '" fill="' + (G ? '#cfae6c' : (t > JOB ? '#c0574a' : '#7a7a7a')) + '">' + line2 + '</text>';
+  }
+  var M2 = month(t), tick = M2 < 12 ? 'MONTH ' + Math.max(1, Math.min(5, Math.floor(M2) + 1)) : 'YEAR ' + Math.min(5, Math.ceil(M2 / 12 - 1e-6));
+  s += '<text x="540" y="560" text-anchor="middle" font-family="Inter" font-weight="600" font-size="30" fill="#bdb6a6" letter-spacing="6">' + tick + '</text>';
+  s += '<text x="540" y="602" text-anchor="middle" font-family="Inter" font-weight="400" font-size="22" fill="#6a6a6a" letter-spacing="2">same $3,000 paycheck · illustration</text>';
+  if (zm > 0 && zm < 1) s += '<text x="540" y="640" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" fill="#8a8a8a" letter-spacing="8" opacity="' + Math.sin(Math.PI * zm).toFixed(2) + '">▶▶</text>';
+  s += '<text x="540" y="390" text-anchor="middle" font-family="Inter Display" font-weight="300" font-size="56" fill="#f1ede4" letter-spacing="1">Payday. Broke. Payday. Broke.</text>';
+  var job = sm(JOB, JOB + .2, t);
+  if (job > 0 && t < 12.4) s += '<g opacity="' + (job * (1 - sm(12.0, 12.4, t))).toFixed(2) + '"><rect x="420" y="622" width="240" height="56" rx="10" fill="#e9e4da"/><text x="540" y="660" text-anchor="middle" font-family="Inter" font-weight="700" font-size="30" fill="#141414" letter-spacing="3">JOB LOST</text></g>';
+  var p = sm(PAY, PAY + .5, t);
+  s += '<text x="540" y="' + (468 + 14 * (1 - p)).toFixed(0) + '" text-anchor="middle" font-family="Inter Display" font-weight="500" font-size="56" fill="#e8b54a" letter-spacing="1" opacity="' + p.toFixed(2) + '">Keep 10%. Break the cycle.</text>';
+  return s;
+}
+function draw(t) {
+  var u = sm(TL, D, t), s = build(t);
+  if (u > 0) s += '<g opacity="' + u.toFixed(3) + '"><rect x="-200" y="-200" width="1480" height="2320" fill="#0e0e0e"/>' + build(0) + '</g>';
+  document.getElementById("scene").innerHTML = s;
+  var z = 1 + .04 * (Math.min(t, TL) / TL) * (1 - u); document.getElementById("cam").setAttribute("transform", "translate(" + (540 - 540 * z).toFixed(1) + "," + (1000 - 1000 * z).toFixed(1) + ") scale(" + z.toFixed(4) + ")");
+}
+var tl = gsap.timeline({ paused: true }), clock = { t: 0 };
+tl.to(clock, { t: D, duration: D, ease: "none", onUpdate: function () { draw(clock.t); } }, 0);
+draw(0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

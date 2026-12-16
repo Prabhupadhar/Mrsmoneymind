@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<script src="kit.js"></script>
+<script src="cine.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+  @font-face { font-family: "Lucky"; src: url("assets/LuckiestGuy-Regular.ttf") format("truetype"); font-display: block; }
+  #root, html, body { background: #0b0a09; }
+  .t { top: 190px; font-family: "Lucky", sans-serif; font-size: 84px; color: #fff; -webkit-text-stroke: 10px #000; paint-order: stroke fill; letter-spacing: 2px; }
+  .t b { color: #ffd23b; }
+  .hook { font-size: 84px !important; top: 190px !important; }
+  .ar { font-family: "Archivo Black", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5" data-width="1080" data-height="1920" data-motion-blur="on">
+  <svg id="art" class="clip" data-start="0" data-duration="5" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="bgg" cx=".5" cy=".5" r=".75"><stop offset="0" stop-color="#2e271e"/><stop offset="1" stop-color="#070605"/></radialGradient>
+      <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".5"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="1080" height="1920" fill="url(#bgg)"/>
+    <line x1="540" y1="430" x2="540" y2="1480" stroke="#4a4238" stroke-width="3" stroke-dasharray="10 14"/>
+    <line x1="40" y1="1240" x2="1040" y2="1240" stroke="#4a4238" stroke-width="5"/>
+    <text x="270" y="470" text-anchor="middle" class="ar" font-size="40" fill="#9aa0a8">Saves what's left</text>
+    <text x="810" y="470" text-anchor="middle" class="ar" font-size="40" fill="#ffd27a">Pays self first</text>
+    <g id="L"></g><g id="R"></g>
+  </svg>
+  <div id="t1" class="cap t clip" data-start="0" data-duration="5"></div>
+  <div id="t2" class="cap t clip" data-start="0" data-duration="5"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true }), D = window.DUR;
+function env(x) { return '<g transform="translate(' + x + ',600)"><rect x="-110" y="-62" width="220" height="124" rx="10" fill="#efe8da" stroke="#1a120c" stroke-width="6"/><path d="M-110,-62 L0,10 L110,-62" fill="none" stroke="#1a120c" stroke-width="5"/><text y="48" text-anchor="middle" class="ar" font-size="30" fill="#1a8a4a">PAYDAY</text></g>'; }
+function jar(id, x, col) { return '<g transform="translate(' + x + ',1236)"><rect x="-80" y="-230" width="160" height="230" rx="28" fill="#bfe3ff" fill-opacity=".1" stroke="' + col + '" stroke-width="6"/><rect x="-62" y="-256" width="124" height="28" rx="8" fill="#c99a4a" stroke="#1a120c" stroke-width="4"/><rect id="' + id + '" x="-70" y="-214" width="140" height="208" rx="22" fill="#ffd23b"/><text y="40" text-anchor="middle" class="ar" font-size="28" fill="' + col + '">SAVINGS</text></g>'; }
+function cart(x) { return '<g transform="translate(' + x + ',1236)"><path d="M-110,-150 L-80,-150 L-55,-20 L85,-20 L105,-120 L-70,-120" fill="none" stroke="#c9c0b0" stroke-width="10" stroke-linejoin="round"/><circle cx="-40" cy="-4" r="14" fill="#c9c0b0"/><circle cx="70" cy="-4" r="14" fill="#c9c0b0"/><text y="40" text-anchor="middle" class="ar" font-size="28" fill="#c9c0b0">SPENDING</text></g>'; }
+function coins(pre, x) { var s = ""; for (var i = 0; i < 10; i++) s += '<circle id="' + pre + i + '" cx="' + x + '" cy="700" r="24" fill="#ffd23b" stroke="#1a120c" stroke-width="4" opacity="0"/>'; return s; }
+K.add("#L", env(270) + cart(170) + jar("jl", 385, "#9aa0a8") + coins("cl", 270) +
+  actor("a", 270, 1370, 0.36, { light: [1, -1], rim: "#9aa0a8" }, { calm: { lid: 0.2, brow: 0.1, mouth: "smile", look: [0, -26] }, worry: { lid: 0.3, brow: 0.7, mouth: "wobble", look: [26, -26], sweat: 1 } }, "calm"));
+K.add("#R", '<circle id="gl" cx="810" cy="1370" r="160" fill="url(#glow)" opacity="0"/>' + env(810) + jar("jr", 700, "#ffd27a") + cart(915) + coins("cr", 810) +
+  actor("b", 810, 1370, 0.36, { light: [-1, -1], rim: "#ffd27a" }, { calm: { lid: 0.2, brow: 0.1, mouth: "smile", look: [0, -26] }, grin: { lid: 0.05, brow: -0.3, mouth: "grin", look: [-26, -26] } }, "calm"));
+K.hook(tl, "#t1", "same paycheck.", 3.3);
+tl.set(["#jl", "#jr"], { scaleY: 0.02, svgOrigin: "0 -6" }, 0);
+// coins: left goes to the cart first (8), jar gets the last 2; right goes to the jar first (6), cart gets 4
+for (var i = 0; i < 10; i++) {
+  var t = 0.2 + i * 0.22;
+  var lx = i < 8 ? 170 - 50 + (i % 4) * 30 : 385, ly = i < 8 ? 1150 - Math.floor(i / 4) * 30 : 1100;
+  var rx = i < 6 ? 700 : 915 - 50 + (i % 4) * 30, ry = i < 6 ? 1100 : 1150 - Math.floor((i - 6) / 2) * 30;
+  tl.set("#cl" + i, { opacity: 1 }, t); tl.fromTo("#cl" + i, { x: 0, y: 0 }, { x: lx - 270, y: ly - 700, duration: 0.45, ease: "power2.in", immediateRender: false }, t);
+  tl.set("#cr" + i, { opacity: 1 }, t); tl.fromTo("#cr" + i, { x: 0, y: 0 }, { x: rx - 810, y: ry - 700, duration: 0.45, ease: "power2.in", immediateRender: false }, t);
+  if (i >= 8) tl.to("#cl" + i, { opacity: 0, duration: 0.1 }, t + 0.45);
+  if (i < 6) tl.to("#cr" + i, { opacity: 0, duration: 0.1 }, t + 0.45);
+}
+tl.to("#jr", { scaleY: 0.85, svgOrigin: "0 -6", duration: 1.3, ease: "power1.out" }, 0.6);
+tl.to("#jl", { scaleY: 0.14, svgOrigin: "0 -6", duration: 0.4, ease: "power1.out" }, 2.4);
+breathe("a", 0, 5); breathe("b", 0, 5);
+ex("a", "calm", "worry", 3.0); react("a", 3.05);
+ex("b", "calm", "grin", 2.2); react("b", 2.25); tl.to("#gl", { opacity: 1, duration: 0.6 }, 2.2);
+txt("#t2", "same paycheck. <b>different order.</b>", 3.4);
+tl.set({}, {}, D);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

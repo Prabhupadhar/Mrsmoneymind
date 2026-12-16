@@ -1,0 +1,8 @@
+{"dur": 15, "beds": [{"file": "bg/wind.wav", "gain": 0.05}],
+ "ev": [{"t": 2.0, "type": "pop", "pan": 0.2}, {"t": 4.0, "type": "pop", "pan": 0.2},
+        {"t": 5.6, "type": "stage"},
+        {"t": 6.0, "type": "sfx", "file": "bg/fall.wav", "v": 0.5},
+        {"t": 8.0, "type": "sfx", "file": "bg/fallw.wav", "v": 0.45},
+        {"t": 9.0, "type": "stage"},
+        {"t": 11.0, "type": "sfx", "file": "bg/bright.wav", "v": 0.4},
+        {"t": 12.5, "type": "reveal"}]}

@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Four identical funds. Smart people still paid more.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 2.168
+ },
+ {
+  "text": "You'd pick the cheapest copy of the same thing, right?",
+  "mood": "curious",
+  "start": 2.468,
+  "end": 4.56
+ },
+ {
+  "text": "Researchers gave seven hundred thirty people ten thousand dollars to split across four S&P 500 index funds.",
+  "mood": "neutral",
+  "start": 4.86,
+  "end": 11.618
+ },
+ {
+  "text": "Same stocks inside. The only real difference was the fee.",
+  "mood": "neutral",
+  "start": 11.918,
+  "end": 14.861
+ },
+ {
+  "text": "These were Harvard staff and Wharton business students.",
+  "mood": "curious",
+  "start": 15.211,
+  "end": 17.633
+ },
+ {
+  "text": "But even with every fee on one page, eight or nine in ten still skipped the cheapest.",
+  "mood": "shocked",
+  "start": 18.133,
+  "end": 22.187
+ },
+ {
+  "text": "They chased past returns, which meant nothing here.",
+  "mood": "curious",
+  "start": 22.537,
+  "end": 24.801
+ },
+ {
+  "text": "So when two funds hold the same thing, check the fee first.",
+  "mood": "warm",
+  "start": 25.151,
+  "end": 28.058
+ },
+ {
+  "text": "Same funds. Different fees. That's the whole game.",
+  "mood": "warm",
+  "start": 28.408,
+  "end": 31.101
+ }
+]

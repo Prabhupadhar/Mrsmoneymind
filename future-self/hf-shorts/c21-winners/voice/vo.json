@@ -1,0 +1,56 @@
+[
+ {
+  "text": "You sell your winners. You keep your losers.",
+  "mood": "excited",
+  "start": 0.1,
+  "end": 1.7
+ },
+ {
+  "text": "Selling a winner feels great. Selling a loser means admitting it.",
+  "mood": "curious",
+  "start": 2.0,
+  "end": 5.067
+ },
+ {
+  "text": "So an economist went through ten thousand brokerage accounts, from 1987 to 1993.",
+  "mood": "neutral",
+  "start": 5.367,
+  "end": 11.25
+ },
+ {
+  "text": "Every day someone sold, he checked: a winner, or a loser?",
+  "mood": "neutral",
+  "start": 11.6,
+  "end": 14.411
+ },
+ {
+  "text": "A stock that was up was about fifty percent more likely to be sold.",
+  "mood": "curious",
+  "start": 14.761,
+  "end": 18.035
+ },
+ {
+  "text": "And the winners they sold beat the losers they kept, by three point four percent the next year.",
+  "mood": "shocked",
+  "start": 18.535,
+  "end": 22.884
+ },
+ {
+  "text": "Holding the loser wasn't patience. It cost them.",
+  "mood": "curious",
+  "start": 23.234,
+  "end": 25.521
+ },
+ {
+  "text": "So for every stock you own, ask: would I buy it today?",
+  "mood": "warm",
+  "start": 25.871,
+  "end": 28.851
+ },
+ {
+  "text": "If not, it might be the loser you're keeping.",
+  "mood": "warm",
+  "start": 29.201,
+  "end": 31.275
+ }
+]
