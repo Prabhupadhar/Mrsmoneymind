@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>#root, html, body { background: #0c0c0c; }</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+  <svg id="art" class="clip" data-start="0" data-duration="15" viewBox="0 0 1080 1920">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121212"/><stop offset=".55" stop-color="#0c0c0c"/><stop offset="1" stop-color="#050505"/></linearGradient>
+      <radialGradient id="key" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e7c8" stop-opacity=".22"/><stop offset="1" stop-color="#f6e7c8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="red" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c0574a" stop-opacity=".25"/><stop offset="1" stop-color="#c0574a" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gold" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fff1c4"/><stop offset=".35" stop-color="#f0c25a"/><stop offset="1" stop-color="#9a6a14"/></radialGradient>
+      <radialGradient id="grey" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#b8b4ac"/><stop offset=".4" stop-color="#7d7a74"/><stop offset="1" stop-color="#3a3936"/></radialGradient>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0"/></filter>
+    </defs>
+    <rect width="1080" height="1920" fill="url(#bg)"/>
+    <g id="cam"><g id="scene"></g></g>
+    <rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+  </svg>
+</div>
+<script>
+
+window.__timelines = window.__timelines || {};
+// Illustration: 5 gadgets ($150, $100, $300, $50, $200); a protection plan costs 20% of the price ($30+$20+$60+$10+$40 = $160). One buys every plan. One puts the same $160 in a jar. Only the blender breaks: a $50 repair, paid from the jar, so $110 is left.
+var D = window.DUR, TL = 14.2, PAY = 12.5, GOLD = '#e8b54a', GREY = '#8d8a84', RED = '#c0574a', INK = '#f1ede4';
+function cl(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function sm(e0, e1, t) { var u = cl((t - e0) / (e1 - e0), 0, 1); return u * u * (3 - 2 * u); }
+function mix(a, b, u) { return a + (b - a) * u; }
+function usd(x) { return '$' + Math.round(x).toLocaleString('en-US'); }
+function usd100(x) { return '$' + (Math.round(x / 100) * 100).toLocaleString('en-US'); }
+function T(x, y, str, o) {
+  o = o || {};
+  return '<text x="' + (+x).toFixed(1) + '" y="' + (+y).toFixed(1) + '" text-anchor="' + (o.a || 'start') + '" font-family="' + (o.f || 'Inter') + '" font-weight="' + (o.w || 600) + '" font-size="' + (+(o.s || 30)).toFixed(0) + '" fill="' + (o.c || INK) + '"' +
+    (o.ls ? ' letter-spacing="' + o.ls + '"' : '') + (o.op != null ? ' opacity="' + cl(o.op, 0, 1).toFixed(2) + '"' : '') + (o.fl ? ' filter="url(#glow)"' : '') + '>' + str + '</text>';
+}
+// lane floor: key light on the gold lane (brightens at 11 s), a floor line and road dashes drifting left
+function ground(z, G, t) {
+  var s = '', sw = t * 140;
+  if (G) s += '<ellipse cx="300" cy="' + (z - 140) + '" rx="380" ry="230" fill="url(#key)" opacity="' + (.5 + .5 * sm(11, 11.6, t)).toFixed(2) + '"/>';
+  s += '<rect x="-20" y="' + (z + 2) + '" width="1120" height="3" fill="#2e2e2e"/>';
+  for (var k = -1; k < 9; k++) { var dx = ((k * 160 - sw) % 1280 + 1280) % 1280 - 100; s += '<rect x="' + dx.toFixed(1) + '" y="' + (z + 26) + '" width="70" height="5" rx="2" fill="#262626"/>'; }
+  return s;
+}
+// lane labels: name (+ right note), big line, small line; bg / sg grow a line at the twist
+function labels(z, G, o) {
+  var ly = z - 330, bg = o.bg || 0, sg = o.sg || 0, s = '';
+  s += T(60, ly, o.name, { s: 26, c: G ? GOLD : '#6d6d6d', ls: 5 });
+  if (o.right) s += T(1020, ly, o.right, { a: 'end', w: 500, s: 26, c: '#6a6a6a' });
+  s += T(60, ly + 48 + 6 * bg, o.big, { s: 40 + 12 * bg, c: o.bc || (G ? INK : '#bdb6a6') });
+  if (o.small) s += T(60, ly + 92 + 10 * bg + 8 * sg, o.small, { s: 28 + 10 * sg, c: o.sc || '#8a8a8a', w: o.sw || 600 });
+  return s;
+}
+function jar(x, z, lev, G, h) {
+  h = h || 190; var top = z - 10 - h, bot = z - 10, w = 72, wy = bot - lev * (bot - top - 16), g = '';
+  if (lev > 0) g += '<rect x="' + (x - w) + '" y="' + wy.toFixed(1) + '" width="' + 2 * w + '" height="' + (bot - wy).toFixed(1) + '" rx="10" fill="url(#gold)"' + (G ? ' filter="url(#glow)"' : '') + '/>';
+  g += '<path d="M' + (x - w - 5) + ',' + top + ' L' + (x - w - 5) + ',' + (bot - 14) + ' Q' + (x - w - 5) + ',' + (bot + 5) + ' ' + (x - w + 14) + ',' + (bot + 5) + ' L' + (x + w - 14) + ',' + (bot + 5) + ' Q' + (x + w + 5) + ',' + (bot + 5) + ' ' + (x + w + 5) + ',' + (bot - 14) + ' L' + (x + w + 5) + ',' + top + '" fill="none" stroke="' + (G ? GOLD : '#5a5a5a') + '" stroke-width="5"/>';
+  return g;
+}
+function card(x, y, col, op) {
+  return '<g opacity="' + (op == null ? 1 : op).toFixed(2) + '"><rect x="' + x + '" y="' + y + '" width="170" height="108" rx="12" fill="#262522" stroke="' + col + '" stroke-width="3"/>' +
+    '<rect x="' + x + '" y="' + (y + 20) + '" width="170" height="18" fill="#3a3936"/><rect x="' + (x + 18) + '" y="' + (y + 52) + '" width="32" height="24" rx="4" fill="#bfa25a"/>' +
+    '<rect x="' + (x + 18) + '" y="' + (y + 86) + '" width="90" height="7" rx="3" fill="#4a4844"/></g>';
+}
+// title (frame 0 hook), payoff line, tick, then the A/B question
+function head(t, H) {
+  var s = '', q = sm(PAY + .3, PAY + .8, t), p = sm(PAY, PAY + .5, t);
+  s += T(540, 560, H.tick, { a: 'middle', s: 30, c: '#bdb6a6', ls: 6, op: 1 - q });
+  s += T(540, 602, H.sub, { a: 'middle', w: 400, s: 22, c: '#6a6a6a', ls: 2, op: 1 - q });
+  if (q > 0) {
+    s += T(540, 552 + 10 * (1 - q), 'WHICH ONE ARE YOU?', { a: 'middle', s: 28, c: '#bdb6a6', ls: 6, op: q });
+    s += '<text x="540" y="' + (610 + 10 * (1 - q)).toFixed(1) + '" text-anchor="middle" font-family="Inter Display" font-weight="600" font-size="44" letter-spacing="2" opacity="' + q.toFixed(2) + '"><tspan fill="#a9a59c">' + H.qa + '</tspan><tspan fill="#6a6a6a" font-weight="300"> or </tspan><tspan fill="' + GOLD + '">' + H.qb + '?</tspan></text>';
+  }
+  s += T(540, 390, H.title, { a: 'middle', f: 'Inter Display', w: 300, s: H.ts || 58, c: INK, ls: 1 });
+  s += T(540, 468 + 14 * (1 - p), H.pay, { a: 'middle', f: 'Inter Display', w: 500, s: H.ps || 54, c: GOLD, ls: 1, op: p });
+  return s;
+}
+var GD = [{ n: 'HEADPHONES', p: 150 }, { n: 'BLENDER', p: 100, brk: 1 }, { n: 'TABLET', p: 300 }, { n: 'KETTLE', p: 50 }, { n: 'SPEAKER', p: 200 }];
+GD.forEach(function (g, i) { g.t = .5 + 1.5 * i; g.plan = g.p / 5; g.x = 620 + i * 96; });
+var BR = 9.0;
+var LANES = [{ z: 1000, G: false, name: 'BUYS EVERY PLAN' }, { z: 1420, G: true, name: 'SKIPS THEM, FILLS A JAR' }];
+function plans(t) { var s = 0; GD.forEach(function (g) { s += g.plan * sm(g.t + 1.0, g.t + 1.3, t); }); return s; }
+function tag(x, y, op, g, col) {
+  return '<g opacity="' + op.toFixed(2) + '"><rect x="' + (x - 125) + '" y="' + (y - 50) + '" width="250" height="100" rx="14" fill="#1b1b1b" stroke="' + col + '" stroke-width="4"/>' +
+    T(x, y - 12, g.n, { a: 'middle', s: 20, c: '#8a8a8a', ls: 3 }) + T(x, y + 32, '$' + g.p, { a: 'middle', f: 'Inter Display', s: 42, c: col }) + '</g>';
+}
+function shield(x, y, sc, col, op) {
+  return '<g opacity="' + op.toFixed(2) + '" transform="translate(' + x.toFixed(1) + ',' + y.toFixed(1) + ') scale(' + sc.toFixed(2) + ')"><path d="M0,-30 L24,-20 L22,6 Q18,24 0,32 Q-18,24 -22,6 L-24,-20 Z" fill="' + col + '" stroke="#0c0c0c" stroke-width="3"/>' +
+    '<path d="M-9,1 L-2,9 L11,-8" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linecap="round"/></g>';
+}
+function build(t) {
+  var s = '', pl = plans(t), n = 0, brk = sm(BR, BR + .3, t), fix = sm(10.2, 10.6, t);
+  GD.forEach(function (g) { if (t >= g.t + .6) n++; });
+  for (var L = 0; L < 2; L++) {
+    var C = LANES[L], z = C.z, G = C.G, col = G ? GOLD : '#bdb6a6';
+    s += ground(z, G, t);
+    GD.forEach(function (g) {
+      var e = sm(g.t, g.t + .4, t), d = sm(g.t + .5, g.t + .8, t); if (e <= 0) return;
+      // tag shows the gadget, then it lands on the shelf as a box
+      if (d < 1) s += tag(mix(1240, 820, e), z - 220, 1 - d, g, col);
+      if (d > 0) {
+        var h = 60 + g.p / 5, w = 76, shake = g.brk ? 6 * Math.sin(t * 60) * brk * (1 - fix) : 0, bx = g.x + shake, red = g.brk ? brk * (1 - fix) : 0;
+        s += '<g opacity="' + d.toFixed(2) + '"><rect x="' + (bx - w / 2).toFixed(1) + '" y="' + (z - h) + '" width="' + w + '" height="' + h + '" rx="6" fill="' + (red > .5 ? '#5a2a24' : (G ? '#3c3a36' : '#4a4844')) + '" stroke="' + (red > 0 ? RED : '#0c0c0c') + '" stroke-width="3"/>' +
+          '<rect x="' + (bx - w / 2 + 10).toFixed(1) + '" y="' + (z - h + 12) + '" width="' + (w - 20) + '" height="10" rx="3" fill="' + (G ? '#6a5a34' : '#6d6a64') + '"/></g>';
+        if (red > 0) s += '<path d="M' + (bx - 20) + ',' + (z - h + 30) + ' l14,14 l-8,10 l14,12" fill="none" stroke="' + RED + '" stroke-width="4" opacity="' + red.toFixed(2) + '"/>' +
+          T(bx, z - h - 20, 'BROKE', { a: 'middle', w: 800, s: 22, c: RED, ls: 2, op: red });
+        // plan: a shield on every box (gray lane) / the same money drops into the jar (gold lane)
+        var q = sm(g.t + 1.0, g.t + 1.3, t);
+        if (!G && q > 0) s += shield(bx, z - h / 2 + 6, .62 + .2 * (1 - q), red > 0 ? '#e9e3d6' : '#8d8a84', q);
+        var fq = cl((t - g.t - 1.0) / .5, 0, 1);
+        if (fq > 0 && fq < 1) {
+          if (!G) s += T(bx, z - h - 10 - 40 * fq, '+$' + g.plan, { a: 'middle', s: 26, c: RED, op: 1 - fq * fq });
+          else { var cx = mix(bx, 160, fq), cy = mix(z - h, z - 200, fq) - 90 * Math.sin(Math.PI * fq);
+            s += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="16" fill="url(#gold)" opacity="' + (1 - fq * fq).toFixed(2) + '"/>'; }
+        }
+      }
+    });
+    var rq = sm(9.4, 10.0, t);
+    if (!G) {
+      if (brk > 0) s += T(GD[1].x, z - 80 - 48, 'COVERED', { a: 'middle', w: 700, s: 22, c: '#bdb6a6', ls: 3, op: sm(9.5, 9.8, t) * (1 - fix) });
+      var tw = sm(BR, BR + .4, t);
+      s += jar(160, z, 0, G, 180);
+      s += labels(z, G, { name: C.name, right: 'plan = 20% of price', big: 'kept $0', small: 'plans ' + usd(pl), sc: RED, sg: tw });
+    } else {
+      // the repair: $50 leaves the jar for the blender
+      if (rq > 0 && rq < 1) { var bx2 = mix(160, GD[1].x, rq), by2 = mix(z - 120, z - 130, rq) - 120 * Math.sin(Math.PI * rq);
+        s += '<rect x="' + (bx2 - 40).toFixed(1) + '" y="' + (by2 - 12).toFixed(1) + '" width="80" height="24" rx="4" fill="#e0b956" opacity="' + (1 - rq * rq).toFixed(2) + '"/>'; }
+      var jarv = pl - 50 * rq;
+      s += jar(160, z, jarv / 160, G, 180);
+      var g11 = sm(11, 11.4, t);
+      s += labels(z, G, { name: C.name, right: 'plans $0', big: (t < 11 ? 'in the jar ' : 'kept ') + usd(jarv), bg: g11 * .5, small: t < 9.4 ? 'repairs $0' : 'one repair $50', sc: '#8a8a8a' });
+    }
+  }
+  var tick = t < 8.4 ? 'GADGET ' + Math.max(1, n) + ' OF 5' : t < BR ? 'LATER' : '1 OF 5 BREAKS';
+  s += head(t, { tick: tick, sub: 'five gadgets · illustration', title: 'Add the protection plan?', pay: '$160 on plans vs one $50 repair.', qa: 'PLAN', qb: 'JAR' });
+  return s;
+}
+function draw(t) {
+  var u = sm(TL, D, t), s = build(t);
+  if (u > 0) s += '<g opacity="' + u.toFixed(3) + '"><rect x="-200" y="-200" width="1480" height="2320" fill="#0e0e0e"/>' + build(0) + '</g>';
+  document.getElementById("scene").innerHTML = s;
+  var z = 1 + .04 * (Math.min(t, TL) / TL) * (1 - u); document.getElementById("cam").setAttribute("transform", "translate(" + (540 - 540 * z).toFixed(1) + "," + (1000 - 1000 * z).toFixed(1) + ") scale(" + z.toFixed(4) + ")");
+}
+var tl = gsap.timeline({ paused: true }), clock = { t: 0 };
+tl.to(clock, { t: D, duration: D, ease: "none", onUpdate: function () { draw(clock.t); } }, 0);
+draw(0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

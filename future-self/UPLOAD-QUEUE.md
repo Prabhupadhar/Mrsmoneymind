@@ -35,13 +35,13 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Tue 15 Dec | 11. The marshmallow test measured MORE than willpower. | m10-newcar (15 s) | |
 | Wed 16 Dec | 12. They saw coworkers' pay. Half got SADDER. | m11-sale (15 s) | |
 | Thu 17 Dec | 13. Millionaires. Still doing their own chores. | m12-roommate (15 s) | |
-| Fri 18 Dec | 14. A coin said QUIT. 6 months later: happier. | m13 | |
-| Sat 19 Dec | 15. Same $5. Same drive. Different answer. | m14 | |
-| Sun 20 Dec | 16. 10 minutes of help. More kids in COLLEGE. | m15 | |
-| Mon 21 Dec | 17. $40. Two weekends. One felt calmer. | m16 | |
-| Tue 22 Dec | 18. Your brain has a price alarm | m17 | |
-| Wed 23 Dec | 19. $4,000 up front. Their students scored HIGHER. | m18 | |
-| Thu 24 Dec | 20. A woman's photo. Men borrowed like rates DROPPED. | m19 | |
+| Fri 18 Dec | 14. A coin said QUIT. 6 months later: happier. | m13-gifts (15 s) | |
+| Sat 19 Dec | 15. Same $5. Same drive. Different answer. | m14-cart (15 s) | |
+| Sun 20 Dec | 16. 10 minutes of help. More kids in COLLEGE. | m15-coffee (15 s) | |
+| Mon 21 Dec | 17. $40. Two weekends. One felt calmer. | m16-warranty (15 s) | |
+| Tue 22 Dec | 18. Your brain has a price alarm | m17-phone (15 s) | |
+| Wed 23 Dec | 19. $4,000 up front. Their students scored HIGHER. | m18-eggs (15 s) | |
+| Thu 24 Dec | 20. A woman's photo. Men borrowed like rates DROPPED. | m19-cooking (15 s) | |
 | Fri 25 Dec | 21. Money day: full plates. Day 30: up to -15%. | m20 | |
 | Sat 26 Dec | 22. One do-not-disturb box. Donations: -30%. | m21 | |
 | Sun 27 Dec | 23. Biggest bonus. WORST results. | m22 | |
@@ -424,3 +424,80 @@ Illustration only: rent of $1,500 vs $900 a month for 36 months; the $600 differ
 
 #money #rent #shorts
 **Tags:** rent, roommates, saving money, cost of living, money habits
+
+## Fri 18 Dec, 18:00: m13-gifts (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m13-gifts/m13-gifts.mp4
+**Title:** Gifts on the card, or cash? January: $1,200 owed vs $0. #money
+**Description:**
+Same eight gifts on the list. One puts every gift on the credit card. One sets a $500 cash budget and stops when the envelope is empty. Then the January statement arrives: $1,200 owed vs $0. Which one are you? CARD or CASH? Send this to someone who is still holiday shopping.
+
+Illustration only: eight gifts on a card for $1,200 ($120, $180, $150, $200, $90, $160, $140 and $160) vs eight gifts from a $500 cash budget ($60, $80, $50, $70, $40, $90, $60 and $50); no interest counted. Not financial advice.
+
+#money #christmas #shorts
+**Tags:** holiday spending, christmas gifts, credit card debt, gift budget, money habits
+
+## Sat 19 Dec, 18:00: m14-cart (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m14-cart/m14-cart.mp4
+**Title:** Buy now, or wait 24 hours? Next day: $400 vs $100. #money
+**Description:**
+Same cart, same six things. One hits "buy now" and pays $400. One closes the tab and waits 24 hours. The next day, four of the six don't feel needed anymore: $100 spent, $300 still in the account. Which one are you? NOW or WAIT? Send this to someone with a full online cart.
+
+Illustration only: six items ($150, $70, $80, $45, $30 and $25 = $400); after 24 hours only two are still wanted ($70 + $30 = $100). Not financial advice.
+
+#money #shopping #shorts
+**Tags:** impulse buying, 24 hour rule, online shopping, saving money, money habits
+
+## Sun 20 Dec, 18:00: m15-coffee (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m15-coffee/m15-coffee.mp4
+**Title:** A $5 coffee, every workday? 5 years: $6,250 vs $625. #money
+**Description:**
+Same coffee, every workday. One buys it for $5 on the way in. One brews it at home for about 50 cents. One year: $1,250 vs $125. Five years: $6,250 vs $625, and $5,625 kept. Which one are you? CAFÉ or HOME? Send this to your coffee buddy.
+
+Illustration only: 250 workdays a year, $5 a cup vs $0.50 a cup, for 5 years; the difference is kept (no interest counted). Not financial advice.
+
+#money #coffee #shorts
+**Tags:** coffee habit, latte factor, saving money, small expenses, money habits
+
+## Mon 21 Dec, 18:00: m16-warranty (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m16-warranty/m16-warranty.mp4
+**Title:** Add the protection plan? $160 on plans vs one $50 repair. #money
+**Description:**
+Five new gadgets. One says yes to every protection plan at checkout. One says no and drops the same money in a repair jar. Then one of the five breaks. Plans: $160 paid. Jar: one $50 repair, $110 still there. Which one are you? PLAN or JAR? Send this to someone who always ticks "add protection".
+
+Illustration only: five gadgets ($150, $100, $300, $50 and $200), a plan at 20% of the price ($160 in total), and one $50 repair. Real plan prices and repair costs vary. Not financial advice.
+
+#money #shopping #shorts
+**Tags:** extended warranty, protection plan, saving money, impulse spending, money habits
+
+## Tue 22 Dec, 18:00: m17-phone (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m17-phone/m17-phone.mp4
+**Title:** A new phone every year? 8 years: $5,200 vs $1,900. #money
+**Description:**
+Same $1,000 phone. One upgrades every year and trades in the old one. One keeps it 4 years. Eight years later: 8 phones vs 2, and $5,200 vs $1,900 spent, even with trade-ins. Which one are you? NEW or KEEP? Send this to someone eyeing the new model.
+
+Illustration only: a $1,000 phone for 8 years; a 1-year-old phone traded in for $400 and a 4-year-old one for $100 ($8,000 − $2,800 vs $2,000 − $100). Not financial advice.
+
+#money #tech #shorts
+**Tags:** new phone, smartphone upgrade, saving money, lifestyle creep, money habits
+
+## Wed 23 Dec, 18:00: m18-eggs (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m18-eggs/m18-eggs.mp4
+**Title:** All your eggs in one basket? One stock fell. $5,000 vs $12,000. #investing
+**Description:**
+Same $10,000. One puts it all in one hot stock and watches it double. One spreads it across 50 stocks and grows slower. Then the hot stock falls 75%. All in: $5,000. Spread out: the same drop costs $300, and $12,000 is left. Which one are you? ONE or MANY? Send this to someone betting everything on one stock.
+
+Illustration only: $10,000 in one stock that doubles, then falls 75%, vs $200 in each of 50 stocks (that same stock included) that grow to $12,300 together, before its fall costs $300. Real markets can fall together, and past moves don't promise future ones. Not financial advice.
+
+#investing #money #shorts
+**Tags:** diversification, stock market, investing for beginners, risk, money habits
+
+## Thu 24 Dec, 18:00: m19-cooking (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m19-cooking/m19-cooking.mp4
+**Title:** Takeout every night? 1 year: $7,280 vs $3,380. #money
+**Description:**
+Same dinners, every night. One orders takeout all seven nights. One cooks five nights and still orders twice a week. One year later: $7,280 vs $3,380 spent, and $3,900 kept. Which one are you? ORDER or COOK? Send this to someone who knows the delivery driver by name.
+
+Illustration only: takeout at $20 a dinner and home cooking at $5 a meal; 7 takeout nights ($140 a week) vs 5 cooked + 2 takeout nights ($65 a week), for 52 weeks; the difference is kept (no interest counted). Not financial advice.
+
+#money #cooking #shorts
+**Tags:** takeout, cooking at home, food budget, saving money, money habits
