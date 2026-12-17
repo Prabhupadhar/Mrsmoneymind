@@ -1,0 +1,136 @@
+<template>
+  <style>
+    @font-face { font-family: "Hand"; src: url("assets/fonts/PatrickHand-Regular.ttf"); }
+    #root { position: absolute; inset: 0; background: #1a2b66; overflow: hidden; }
+    #gy-art { position: absolute; inset: 0; }
+    .rk { stroke: #0d0f22; stroke-linecap: round; stroke-linejoin: round; }
+    .pop { font-family: Hand; font-size: 150px; fill: #ffb35c; stroke: #0d0f22; stroke-width: 14px; paint-order: stroke; stroke-linejoin: round; }
+    .lab { font-family: Hand; font-size: 56px; fill: #f4f1ff; }
+  </style>
+  <div id="root" data-composition-id="gym" data-width="1920" data-height="1080">
+    <svg id="gy-art" class="clip" data-start="0" data-duration="50" viewBox="0 0 1920 1080" data-layout-allow-overflow>
+      <defs>
+        <radialGradient id="gy-bg" cx="0.5" cy="0.55" r="0.75"><stop offset="0" stop-color="#2a4a9f"/><stop offset="1" stop-color="#111c4c"/></radialGradient>
+        <g id="gy-cake">
+          <rect class="rk" x="-200" y="-40" width="400" height="180" rx="20" fill="#ff8fb1" stroke-width="12"/>
+          <path class="rk" d="M-200,10 C-150,50 -100,-10 -50,30 C0,70 50,-10 100,30 C150,70 180,0 200,20 L200,-20 C200,-40 -200,-40 -200,-20 Z" fill="#f7f3ea" stroke-width="10"/>
+        </g>
+      </defs>
+      <rect width="1920" height="1080" fill="url(#gy-bg)"/>
+      <g fill="#fff" opacity="0.06"><circle cx="300" cy="160" r="4"/><circle cx="1500" cy="960" r="5"/><circle cx="1760" cy="140" r="4"/></g>
+
+      <!-- 16: a card reader at the gym door, a student swiping -->
+      <g id="gy-door" data-out="17,0.0">
+        <rect class="rk" x="160" y="160" width="620" height="760" rx="16" fill="#3a4f9a" stroke-width="12"/>
+        <rect x="200" y="200" width="540" height="300" rx="10" fill="#9fe3ff" opacity="0.35"/>
+        <text x="470" y="390" text-anchor="middle" style="font-family:Hand;font-size:110px;fill:#f4f1ff">GYM</text>
+        <g transform="translate(900,560)"><rect class="rk" x="-60" y="-110" width="120" height="220" rx="16" fill="#2b2f4a" stroke-width="10"/>
+          <circle id="gy-led" cx="0" cy="-60" r="18" fill="#ff5f6d"/><rect x="-36" y="0" width="72" height="12" rx="6" fill="#0d0f22"/></g>
+        <g transform="translate(1180,900) scale(0.5)"><g id="gy-st"><g data-rig="kid" data-p="gs" data-o='{"mouth":"smile","brows":"up","look":[-70,-10],"shirt":"#4fb3a9"}'></g></g></g>
+        <g transform="translate(1010,600)"><g id="gy-card">
+          <rect class="rk" x="-90" y="-56" width="180" height="112" rx="14" fill="#f7f3ea" stroke-width="8"/>
+          <rect x="-90" y="-30" width="180" height="22" fill="#0d0f22"/><circle cx="-45" cy="25" r="18" fill="#e3a63a"/></g></g>
+        <text class="pop" x="1500" y="330" text-anchor="middle" style="font-size:150px" data-in="16,0.6,pop">11,912</text>
+        <text class="lab" x="1500" y="420" text-anchor="middle" data-in="16,0.62,fade">students</text>
+        <text class="lab" x="1500" y="540" text-anchor="middle" style="fill:#ffd2a6" data-in="16,0.85,fade">~15 months</text>
+      </g>
+      <!-- 17-18: week, month, semester light up; bars +33% and +47% -->
+      <g id="gy-cal" data-in="17,0.0,fade" data-out="19,0.0">
+        <g id="gy-chips"></g>
+        <path d="M300,900 L1500,900" stroke="#c9d3ef" stroke-width="8" stroke-linecap="round" data-in="18,0.0,fade"/>
+        <rect class="rk" x="420" y="640" width="240" height="260" rx="10" fill="#7a86b8" stroke-width="8" data-in="18,0.02,grow"/>
+        <rect class="rk" x="760" y="553" width="240" height="347" rx="10" fill="#ffb35c" stroke-width="8" data-in="18,0.15,grow"/>
+        <rect class="rk" x="1100" y="518" width="240" height="382" rx="10" fill="#ff8a2a" stroke-width="8" data-in="18,0.6,grow"/>
+        <text class="lab" x="540" y="970" text-anchor="middle" data-in="18,0.02,fade">baseline</text>
+        <text class="lab" x="880" y="970" text-anchor="middle" data-in="18,0.15,fade">new week</text>
+        <text class="lab" x="1220" y="970" text-anchor="middle" data-in="18,0.6,fade">new semester</text>
+        <text class="pop" x="880" y="520" text-anchor="middle" style="font-size:100px" data-in="18,0.3,pop">+33%</text>
+        <text class="pop" x="1220" y="480" text-anchor="middle" style="font-size:120px" data-in="18,0.85,pop">+47%</text>
+      </g>
+      <!-- 19: after a birthday +7.5%; 20: but the 21st goes down -->
+      <g id="gy-bday" data-in="19,0.0,fade" data-out="22,0.0">
+        <g transform="translate(520,560)"><g id="gy-cake1">
+          <use href="#gy-cake"/>
+          <rect class="rk" x="-70" y="-140" width="24" height="100" rx="8" fill="#9fe3ff" stroke-width="7"/><rect class="rk" x="46" y="-140" width="24" height="100" rx="8" fill="#9fe3ff" stroke-width="7"/>
+          <path d="M-58,-196 C-80,-170 -74,-152 -58,-146 C-42,-152 -36,-170 -58,-196 Z M58,-196 C36,-170 42,-152 58,-146 C74,-152 80,-170 58,-196 Z" fill="#ffb35c"/>
+        </g></g>
+        <path d="M800,560 L940,560" stroke="#c9d3ef" stroke-width="12" stroke-linecap="round" data-in="19,0.55,growx"/>
+        <g transform="translate(1060,560)"><g data-in="19,0.6,pop"><path class="rk" d="M-40,60 L-40,-20 L-80,-20 L0,-100 L80,-20 L40,-20 L40,60 Z" fill="#7cf0a8" stroke-width="10"/></g></g>
+        <text class="pop" x="1060" y="790" text-anchor="middle" style="font-size:120px" data-in="19,0.8,pop">+7.5%</text>
+        <!-- 20: the 21st -->
+        <g data-in="20,0.25,fade">
+          <g transform="translate(1520,560)"><g id="gy-cake21">
+            <use href="#gy-cake"/>
+            <text y="100" text-anchor="middle" style="font-family:Hand;font-size:130px;fill:#0d0f22">21</text>
+          </g></g>
+          <g transform="translate(1520,860)"><g id="gy-down"><path class="rk" d="M-40,-60 L-40,20 L-80,20 L0,100 L80,20 L40,20 L40,-60 Z" fill="#ff5f6d" stroke-width="10"/></g></g>
+        </g>
+        <g transform="translate(200,1010) scale(0.42)"><g id="gy-st2"><g data-rig="kid" data-p="gt" data-o='{"mouth":"grin","brows":"up","look":[60,-40],"shirt":"#4fb3a9"}'></g></g></g>
+        <!-- 21: their guess, a speculation stamp -->
+        <g transform="translate(1520,250) rotate(-8)"><g data-in="21,0.75,pop">
+          <rect x="-260" y="-60" width="520" height="120" rx="14" fill="none" stroke="#ff5f6d" stroke-width="12"/>
+          <text y="28" text-anchor="middle" style="font-family:Hand;font-size:80px;fill:#ff5f6d">speculation</text></g></g>
+        <text class="lab" x="1060" y="250" text-anchor="middle" style="font-size:64px" data-in="21,0.05,fade">their guess</text>
+      </g>
+      <!-- 22: guilt after a feast? 23: goals with nothing to do with food -->
+      <g id="gy-feast" data-in="22,0.0,fade">
+        <g transform="translate(700,620)"><g id="gy-plate">
+          <ellipse class="rk" rx="300" ry="110" fill="#f7f3ea" stroke-width="12"/>
+          <ellipse rx="200" ry="66" fill="#e9dcc6"/>
+          <path class="rk" d="M-160,-10 C-160,-120 140,-140 160,-20 C120,40 -120,40 -160,-10 Z" fill="#c9773a" stroke-width="10"/>
+          <path class="rk" d="M150,-40 L230,-110 M160,-20 L250,-70" stroke-width="16"/>
+          <circle class="rk" cx="238" cy="-118" r="22" fill="#f7f3ea" stroke-width="8"/>
+        </g></g>
+        <path id="gy-x" d="M380,380 L1020,860 M1020,380 L380,860" stroke="#ff3b4a" stroke-width="30" stroke-linecap="round" opacity="0"/>
+        <g transform="translate(1440,1000) scale(0.5)"><g id="gy-kid"><g data-rig="kid" data-p="gk2" data-o='{"mouth":"worry","brows":"worry","look":[-80,-20],"sweat":true}'></g></g></g>
+        <text class="pop" x="1440" y="300" text-anchor="middle" style="font-size:150px;fill:#ff5f6d" data-in="22,0.4,pop" data-out="23,0.0,pop">guilt?</text>
+        <text class="pop" x="1440" y="300" text-anchor="middle" style="font-size:130px" data-in="23,0.55,pop">no food</text>
+      </g>
+    </svg>
+  </div>
+  <script>
+    (function () {
+      var c = document.getElementById("gy-chips"), w = ["week", "month", "semester"], s = "";
+      for (var j = 0; j < 3; j++) {
+        s += '<g transform="translate(' + (420 + j * 540) + ',230)"><g class="gy-chip"><rect class="rk" x="-210" y="-80" width="420" height="160" rx="24" fill="#f7f3ea" stroke-width="10"/>' +
+          '<text y="22" text-anchor="middle" style="font-family:Hand;font-size:70px;fill:#0d0f22">new ' + w[j] + '</text></g></g>';
+      }
+      c.innerHTML = s;
+    })();
+    Rig.fill();
+    const tl = gsap.timeline({ paused: true }), A = s => Rig.at(s, "gym");
+    Rig.run(tl, "gym");
+    // swipe, swipe, swipe: the light flashes green each time
+    for (let k = 0; k < 4; k++) {
+      const t = 0.3 + k * 1.3;
+      tl.to("#gy-card", { x: -110, y: -40, duration: 0.3, ease: "power2.out" }, t);
+      tl.to("#gy-card", { x: 0, y: 0, duration: 0.3, ease: "power2.in" }, t + 0.35);
+      tl.set("#gy-led", { attr: { fill: "#7cf0a8" } }, t + 0.3);
+      tl.set("#gy-led", { attr: { fill: "#ff5f6d" } }, t + 0.8);
+    }
+    Rig.blinks(tl, "gs", 0, 12);
+    tl.to("#gy-st", { y: -14, duration: 0.3, yoyo: true, repeat: 7, ease: "sine.inOut" }, 0.2);
+    // chips light up in turn
+    tl.fromTo(".gy-chip", { scale: 0.4, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, stagger: 0.55, ease: "back.out(2)" }, A("17,0.3"));
+    tl.to(".gy-chip rect", { attr: { fill: "#ffb35c" }, duration: 0.2, stagger: 0.55 }, A("17,0.4"));
+    // birthdays
+    tl.fromTo("#gy-cake1", { scale: 0.4, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.5, ease: "back.out(1.8)" }, A("19,0.05"));
+    Rig.blinks(tl, "gt", A("19,0"), A("21,1") + 1, 0.4);
+    tl.to("#gy-st2", { y: -24, duration: 0.2, yoyo: true, repeat: 3 }, A("19,0.8"));
+    tl.fromTo("#gy-cake21", { scale: 0.4, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.5, ease: "back.out(1.8)" }, A("20,0.25"));
+    tl.fromTo("#gy-down", { y: -60 }, { y: 0, duration: 0.5, ease: "bounce.out" }, A("20,0.7"));
+    Rig.mouth(tl, "gt", "grin", "o", A("20,0.6"));
+    Rig.widen(tl, "gt", A("20,0.6"));
+    Rig.look(tl, "gt", 100, -40, A("20,0.6"));
+    tl.to("#gy-cake21", { rotation: -5, svgOrigin: "0 140", duration: 0.2, yoyo: true, repeat: 5 }, A("21,0.1"));
+    Rig.mouth(tl, "gt", "o", "smile", A("21,0.5"));
+    // the feast
+    tl.fromTo("#gy-plate", { scale: 0.3, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.5, ease: "back.out(1.8)" }, A("22,0.05"));
+    Rig.blinks(tl, "gk2", A("22,0"), A("23,1") + 2, 0.2);
+    tl.to("#gy-kid", { x: 10, duration: 0.06, yoyo: true, repeat: 9 }, A("22,0.5"));
+    tl.to("#gy-x", { opacity: 1, duration: 0.15 }, A("23,0.3"));
+    Rig.mouth(tl, "gk2", "worry", "smile", A("23,0.5"));
+    Rig.brows(tl, "gk2", "up", A("23,0.5"));
+    window.__timelines["gym"] = tl;
+  </script>
+</template>

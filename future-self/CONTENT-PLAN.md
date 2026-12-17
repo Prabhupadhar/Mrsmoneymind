@@ -80,7 +80,7 @@ paper after reading it in full: if it does not, rewrite the hook to what the pap
 | H07 | Behind the scenes | "The famous honesty study had a secret." | The 'sign at the top' study was retracted after its data was found fabricated | Shu et al. 2012 PNAS (retracted 2021) | to verify: deferred 26 Nov 2026, the 2012 PNAS paper is paywalled and could not be read in full (replication, retraction notice and Data Colada [98] were read); facts in the run notes |
 | H08 | Contrarian | "The busiest traders earned the least." | 66,465 households: the most active traders' net returns trailed the market | Barber & Odean 2000, J. Finance | used: h01-traders |
 | H09 | Dilemma | "You lost $10. Would you still buy the ticket?" | Most rebuy after losing cash, few after losing the ticket: same money, different 'account' | Tversky & Kahneman 1981, Science | to verify |
-| H10 | Timely (Dec 28-Jan 1) | "Mondays aren't the problem. They're a cheat code." | Fresh-start effect: gym visits rise after Mondays, birthdays and New Year | Dai, Milkman & Riis 2014, Management Science | to verify |
+| H10 | Timely (Dec 28-Jan 1) | "Mondays aren't the problem. They're a cheat code." | Fresh-start effect: gym visits rise after Mondays, birthdays and New Year | Dai, Milkman & Riis 2014, Management Science | used: v6 long video + v6a/v6b (read in full) |
 | H11 | Shocking number | "One checkbox. Retirement sign-ups more than doubled." | Auto-enrollment: the default did what willpower didn't | Madrian & Shea 2001, QJE | used: h02-default |
 | H12 | Myth bust | "The marshmallow test may have measured money, not willpower." | A bigger replication: family background explained much of the link | Watts, Duncan & Quan 2018, Psych Science | used: P09 (hook rewritten to the paper) |
 | H13 | Weird | "They added free plates. The set lost value." | 24 intact pieces beat 40 pieces with a few broken, when judged alone | Hsee 1998, J. Behavioral Decision Making | used: P08 (hook rewritten to the paper) |
@@ -145,7 +145,7 @@ When fewer than 10 items are left, add 10 new ideas from peer-reviewed money-psy
 | Publish | Topic | Main source | Status |
 |---|---|---|---|
 | 2026-12-09 | Buy Time, Not Things | Whillans et al. 2017 (+ Lok & Dunn 2022, Whillans & West 2022 in the fact check) | scheduled 2026-12-09 16:00 (`v5-buy-time/`); Shorts v5a 10 Dec, v5b 11 Dec 16:00 |
-| 2026-12-30 | Why January 1st Actually Works | Dai, Milkman & Riis 2014 | to verify |
+| 2026-12-30 | Why January 1st Actually Gets You Started (Every Monday Does Too) (retitled: the paper shows when people start, not whether they succeed) | Dai, Milkman & Riis 2014 (read in full) | built 2026-12-17 (`v6-fresh-start/`), in UPLOAD-QUEUE Part 4 for 30 Dec 16:00; Shorts v6a 31 Dec, v6b 1 Jan 16:00 |
 | 2027-01-13 | Why You Can't Sell Your Old Stuff | Kahneman, Knetsch & Thaler 1990 | to verify |
 | 2027-01-27 | You Paid, So You Suffer | Arkes & Blumer 1985 | to verify |
 | 2027-02-10 | Trips Beat Things | Van Boven & Gilovich 2003; Kumar et al. 2014 | to verify |

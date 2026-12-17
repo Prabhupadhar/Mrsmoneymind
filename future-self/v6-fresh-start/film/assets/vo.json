@@ -1,0 +1,302 @@
+[
+ {
+  "text": "Okay. Be honest.",
+  "mood": "curious",
+  "start": 0.3,
+  "end": 1.476
+ },
+ {
+  "text": "How many times have you said: I'll start on Monday?",
+  "mood": "curious",
+  "start": 1.776,
+  "end": 4.339
+ },
+ {
+  "text": "Or the first of the month. Or January first.",
+  "mood": "excited",
+  "start": 4.639,
+  "end": 7.064
+ },
+ {
+  "text": "Your neighbor just laughs. New year, new me. Sure.",
+  "mood": "firm",
+  "start": 7.514,
+  "end": 10.039
+ },
+ {
+  "text": "But three researchers at Wharton dug through years of real records to check.",
+  "mood": "neutral",
+  "start": 10.489,
+  "end": 14.813
+ },
+ {
+  "text": "And the calendar really does move people. Just not only in January.",
+  "mood": "shocked",
+  "start": 15.163,
+  "end": 19.0
+ },
+ {
+  "text": "And one birthday did the exact opposite. Hold that thought.",
+  "mood": "curious",
+  "start": 19.45,
+  "end": 22.806
+ },
+ {
+  "text": "Let's talk about the fresh start effect.",
+  "mood": "warm",
+  "start": 23.206,
+  "end": 25.182
+ },
+ {
+  "text": "Researchers pulled daily Google searches in the US for one word: diet.",
+  "mood": "neutral",
+  "start": 26.282,
+  "end": 30.64
+ },
+ {
+  "text": "Every single day, from two thousand four to the middle of two thousand twelve.",
+  "mood": "neutral",
+  "start": 30.99,
+  "end": 35.118
+ },
+ {
+  "text": "Searches peaked on Mondays, and slid down as the week went on.",
+  "mood": "curious",
+  "start": 35.518,
+  "end": 38.96
+ },
+ {
+  "text": "Every month. Every year.",
+  "mood": "firm",
+  "start": 39.31,
+  "end": 40.779
+ },
+ {
+  "text": "Interest in dieting jumped about fourteen percent at the start of a week.",
+  "mood": "excited",
+  "start": 41.179,
+  "end": 45.098
+ },
+ {
+  "text": "At the start of a new year? Eighty-two percent.",
+  "mood": "shocked",
+  "start": 45.448,
+  "end": 47.848
+ },
+ {
+  "text": "And searches for news, weather, laundry and gardening didn't follow that pattern.",
+  "mood": "firm",
+  "start": 48.248,
+  "end": 52.7
+ },
+ {
+  "text": "But searching is cheap. Did anyone actually show up?",
+  "mood": "curious",
+  "start": 53.2,
+  "end": 56.053
+ },
+ {
+  "text": "A university gym logged every swipe of a student card. Almost twelve thousand students, over about fifteen months.",
+  "mood": "neutral",
+  "start": 57.153,
+  "end": 63.912
+ },
+ {
+  "text": "Visits rose at the start of each week, each month, each semester.",
+  "mood": "neutral",
+  "start": 64.262,
+  "end": 68.1
+ },
+ {
+  "text": "The start of a week: up a third. The start of a semester: up forty-seven percent.",
+  "mood": "excited",
+  "start": 68.501,
+  "end": 73.169
+ },
+ {
+  "text": "Then birthdays. After a birthday, students were about seven and a half percent more likely to go.",
+  "mood": "curious",
+  "start": 73.619,
+  "end": 79.033
+ },
+ {
+  "text": "Except one birthday. After turning twenty-one, gym visits went down.",
+  "mood": "shocked",
+  "start": 79.483,
+  "end": 83.765
+ },
+ {
+  "text": "Their guess? That's the age you can legally buy alcohol in the US. They admit it's speculation.",
+  "mood": "warm",
+  "start": 84.115,
+  "end": 89.985
+ },
+ {
+  "text": "Okay. But maybe that's just guilt after a big weekend, or a holiday feast?",
+  "mood": "curious",
+  "start": 90.485,
+  "end": 94.856
+ },
+ {
+  "text": "So they looked at goals that have nothing to do with food.",
+  "mood": "firm",
+  "start": 95.206,
+  "end": 97.992
+ },
+ {
+  "text": "On a site called stickK, you sign a commitment contract: a goal, a deadline, and, if you dare, money you lose if you fail.",
+  "mood": "neutral",
+  "start": 99.092,
+  "end": 106.173
+ },
+ {
+  "text": "The researchers got sixty-six thousand of these contracts, from forty-three thousand people.",
+  "mood": "neutral",
+  "start": 106.523,
+  "end": 111.691
+ },
+ {
+  "text": "New goals jumped at the start of every week. Sixty-three percent.",
+  "mood": "excited",
+  "start": 112.091,
+  "end": 115.623
+ },
+ {
+  "text": "Right after a public holiday, fifty-five percent.",
+  "mood": "excited",
+  "start": 115.923,
+  "end": 118.706
+ },
+ {
+  "text": "And at the start of a new year? Up one hundred forty-five percent.",
+  "mood": "shocked",
+  "start": 119.056,
+  "end": 122.574
+ },
+ {
+  "text": "And it wasn't just diets. Goals about careers, learning, and money followed the same calendar.",
+  "mood": "firm",
+  "start": 123.024,
+  "end": 128.486
+ },
+ {
+  "text": "So yes, January first is real. It's just the most famous fresh start. You get one every Monday.",
+  "mood": "warm",
+  "start": 128.936,
+  "end": 135.079
+ },
+ {
+  "text": "But why would a date on a calendar change anything?",
+  "mood": "curious",
+  "start": 136.179,
+  "end": 138.683
+ },
+ {
+  "text": "Their idea: a landmark draws a line. The old you, with all the slip-ups, stays on the other side.",
+  "mood": "warm",
+  "start": 139.083,
+  "end": 145.033
+ },
+ {
+  "text": "And it makes you zoom out, from today's to-do list to the big picture.",
+  "mood": "warm",
+  "start": 145.383,
+  "end": 148.936
+ },
+ {
+  "text": "New page, new you. At least, it feels that way.",
+  "mood": "whisper",
+  "start": 149.336,
+  "end": 153.419
+ },
+ {
+  "text": "Now, honesty time.",
+  "mood": "warm",
+  "start": 154.519,
+  "end": 155.916
+ },
+ {
+  "text": "These are real-world records, not experiments. They show when people start. Not whether they finish.",
+  "mood": "firm",
+  "start": 156.266,
+  "end": 162.157
+ },
+ {
+  "text": "This paper never checked whether those diets or goals actually worked.",
+  "mood": "neutral",
+  "start": 162.507,
+  "end": 166.37
+ },
+ {
+  "text": "The boost also fades. Fast after a holiday. Slower over a week or a month.",
+  "mood": "neutral",
+  "start": 166.77,
+  "end": 171.593
+ },
+ {
+  "text": "Part of the January spike might just be everyone else starting too. The authors say so themselves.",
+  "mood": "firm",
+  "start": 171.993,
+  "end": 177.568
+ },
+ {
+  "text": "And the clean slate idea is their best explanation. These data didn't test it directly.",
+  "mood": "neutral",
+  "start": 177.918,
+  "end": 183.161
+ },
+ {
+  "text": "So: a real push to start. Not a promise you'll finish.",
+  "mood": "warm",
+  "start": 183.611,
+  "end": 187.047
+ },
+ {
+  "text": "So here's how to use it.",
+  "mood": "warm",
+  "start": 188.147,
+  "end": 189.584
+ },
+ {
+  "text": "One. Don't wait for January. Give your money goal a start date: next Monday, or the first of the month.",
+  "mood": "curious",
+  "start": 190.034,
+  "end": 195.828
+ },
+ {
+  "text": "Two. Spend the spike on a one-time move. The authors' own example: signing up for automatic savings from your paycheck.",
+  "mood": "firm",
+  "start": 196.328,
+  "end": 203.556
+ },
+ {
+  "text": "Three. If you slip, don't wait a whole year. The next fresh start is never more than a week away.",
+  "mood": "warm",
+  "start": 204.056,
+  "end": 209.647
+ },
+ {
+  "text": "So. Your neighbor, laughing at: I'll start on Monday?",
+  "mood": "curious",
+  "start": 210.747,
+  "end": 213.522
+ },
+ {
+  "text": "He's half right. Monday won't finish it for you.",
+  "mood": "firm",
+  "start": 214.022,
+  "end": 216.512
+ },
+ {
+  "text": "But it's a really good day to start.",
+  "mood": "whisper",
+  "start": 217.012,
+  "end": 219.151
+ },
+ {
+  "text": "Subscribe, and pick your next fresh start. It's closer than January.",
+  "mood": "warm",
+  "start": 220.051,
+  "end": 224.113
+ }
+]

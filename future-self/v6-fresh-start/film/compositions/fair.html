@@ -1,0 +1,107 @@
+<template>
+  <style>
+    @font-face { font-family: "Hand"; src: url("assets/fonts/PatrickHand-Regular.ttf"); }
+    #root { position: absolute; inset: 0; background: #1a2b66; overflow: hidden; }
+    #fr-art { position: absolute; inset: 0; }
+    .rk { stroke: #0d0f22; stroke-linecap: round; stroke-linejoin: round; }
+    .pop { font-family: Hand; font-size: 150px; fill: #ffb35c; stroke: #0d0f22; stroke-width: 14px; paint-order: stroke; stroke-linejoin: round; }
+    .lab { font-family: Hand; font-size: 56px; fill: #f4f1ff; }
+  </style>
+  <div id="root" data-composition-id="fair" data-width="1920" data-height="1080">
+    <svg id="fr-art" class="clip" data-start="0" data-duration="50" viewBox="0 0 1920 1080" data-layout-allow-overflow>
+      <defs>
+        <radialGradient id="fr-bg" cx="0.5" cy="0.55" r="0.75"><stop offset="0" stop-color="#2a4a9f"/><stop offset="1" stop-color="#111c4c"/></radialGradient>
+        <g id="fr-flag"><path d="M0,0 L0,-300" stroke="#c9d3ef" stroke-width="12" stroke-linecap="round"/><path class="rk" d="M0,-300 L170,-250 L0,-200 Z" stroke-width="10"/></g>
+      </defs>
+      <rect width="1920" height="1080" fill="url(#fr-bg)"/>
+      <g fill="#fff" opacity="0.06"><circle cx="300" cy="160" r="4"/><circle cx="1500" cy="960" r="5"/><circle cx="1760" cy="140" r="4"/></g>
+
+      <!-- 36-37: records, not experiments; start yes, finish not measured -->
+      <g id="fr-records" data-out="38,0.0">
+        <g transform="translate(380,330)"><g data-in="36,0.0,pop">
+          <path class="rk" d="M-160,-90 L-60,-90 L-30,-60 L160,-60 L160,110 L-160,110 Z" fill="#e3a63a" stroke-width="10"/>
+          <text y="50" text-anchor="middle" style="font-family:Hand;font-size:60px;fill:#0d0f22">records</text></g></g>
+        <g transform="translate(860,330)"><g data-in="36,0.25,pop">
+          <path class="rk" d="M-40,-110 L40,-110 M-25,-110 L-25,-30 L-100,90 C-110,110 -100,120 -80,120 L80,120 C100,120 110,110 100,90 L25,-30 L25,-110" fill="#9fe3ff" stroke-width="10"/>
+          <path d="M-130,-130 L130,140 M130,-130 L-130,140" stroke="#ff3b4a" stroke-width="18" stroke-linecap="round"/></g></g>
+        <text class="lab" x="860" y="530" text-anchor="middle" data-in="36,0.25,fade">no experiment</text>
+        <path d="M200,880 L1720,880" stroke="#c9d3ef" stroke-width="10" stroke-linecap="round" data-in="36,0.5,growx"/>
+        <g transform="translate(420,880)"><g data-in="36,0.55,up"><use href="#fr-flag" fill="#7cf0a8"/><text class="lab" x="0" y="80" text-anchor="middle">start</text></g></g>
+        <g transform="translate(1500,880)"><g data-in="36,0.8,up"><use href="#fr-flag" fill="#f4f1ff"/><text class="lab" x="0" y="80" text-anchor="middle">finish</text></g></g>
+        <g transform="translate(700,720) scale(0.3)"><g id="fr-run" data-in="36,0.6,fade"><g data-rig="kid" data-p="fr" data-o='{"mouth":"grin","brows":"up","look":[60,0]}'></g></g></g>
+        <text class="pop" x="1620" y="520" text-anchor="middle" style="font-size:200px" data-in="36,0.85,pop">?</text>
+        <g transform="translate(1340,280) rotate(-8)"><g data-in="37,0.55,pop">
+          <rect x="-280" y="-64" width="560" height="128" rx="14" fill="none" stroke="#ff5f6d" stroke-width="12"/>
+          <text y="28" text-anchor="middle" style="font-family:Hand;font-size:84px;fill:#ff5f6d">not measured</text></g></g>
+      </g>
+      <!-- 38: the boost fades: fast after a holiday, slowly over a week or month (shape only) -->
+      <g id="fr-fade" data-in="38,0.0,fade" data-out="39,0.0">
+        <path d="M260,860 L1660,860 M260,860 L260,220" stroke="#c9d3ef" stroke-width="8" stroke-linecap="round"/>
+        <path d="M280,300 C340,820 420,850 1640,850" fill="none" stroke="#ff5f6d" stroke-width="14" stroke-linecap="round" data-in="38,0.3,draw" data-len="1700"/>
+        <path d="M280,320 C700,420 1200,700 1640,820" fill="none" stroke="#ffb35c" stroke-width="14" stroke-linecap="round" data-in="38,0.7,draw" data-len="1700"/>
+        <text class="lab" x="600" y="700" style="fill:#ff8f86" data-in="38,0.35,fade">after a holiday: fast</text>
+        <text class="lab" x="980" y="500" style="fill:#ffd27a" data-in="38,0.75,fade">week, month: slower</text>
+        <text class="lab" x="960" y="940" text-anchor="middle" style="font-size:44px;fill:#c9d3ef">motivation after a fresh start (shape only)</text>
+      </g>
+      <!-- 39: everyone else starts too -->
+      <g id="fr-crowd" data-in="39,0.0,fade" data-out="40,0.0">
+        <g id="fr-heads" transform="translate(330,520)"></g>
+        <g transform="translate(1500,560) scale(0.38)"><g id="fr-kid2"><g data-rig="kid" data-p="fk" data-o='{"mouth":"smile","brows":"up","look":[-80,0]}'></g></g></g>
+        <text class="pop" x="960" y="300" text-anchor="middle" style="font-size:140px" data-in="39,0.4,pop">bandwagon?</text>
+        <text class="lab" x="960" y="920" text-anchor="middle" data-in="39,0.75,fade">the authors' own caveat</text>
+      </g>
+      <!-- 40: the clean slate is a best guess, not tested here -->
+      <g id="fr-bulb" data-in="40,0.0,fade" data-out="41,0.0">
+        <g transform="translate(700,520)"><g id="fr-lb">
+          <circle r="200" fill="#ffd27a" opacity="0.25"/>
+          <path class="rk" d="M0,-170 C-110,-170 -160,-80 -150,-10 C-140,60 -80,90 -70,150 L70,150 C80,90 140,60 150,-10 C160,-80 110,-170 0,-170 Z" fill="#ffd27a" stroke-width="12"/>
+          <rect class="rk" x="-70" y="150" width="140" height="70" rx="12" fill="#c9d3ef" stroke-width="10"/>
+          <rect class="rk" x="-80" y="-70" width="160" height="110" rx="8" fill="#3a4f4a" stroke-width="8"/>
+        </g></g>
+        <text class="lab" x="700" y="880" text-anchor="middle" data-in="40,0.1,fade">clean slate idea</text>
+        <g transform="translate(1340,520) rotate(-8)"><g data-in="40,0.7,pop">
+          <rect x="-300" y="-64" width="600" height="128" rx="14" fill="none" stroke="#ff5f6d" stroke-width="12"/>
+          <text y="28" text-anchor="middle" style="font-family:Hand;font-size:84px;fill:#ff5f6d">not tested here</text></g></g>
+      </g>
+      <!-- 41: a real push to start -->
+      <g id="fr-push" data-in="41,0.0,fade">
+        <g transform="translate(980,880) scale(0.55)"><g id="fr-kid3"><g data-rig="kid" data-p="fp" data-o='{"mouth":"o","brows":"up","look":[60,-10]}'></g></g></g>
+        <g transform="translate(560,640)"><g id="fr-hand">
+          <path class="rk" d="M-400,-30 L-80,-30 C-40,-30 -20,-60 20,-60 L120,-60 C150,-60 150,-24 120,-24 L60,-24 L140,-24 C170,-24 170,12 140,12 L60,12 L130,12 C160,12 160,46 130,46 L40,46 L100,46 C126,46 126,76 100,76 L-80,76 C-140,76 -160,60 -400,60 Z" fill="#f4d2b6" stroke-width="10"/>
+        </g></g>
+        <text class="pop" x="1440" y="360" text-anchor="middle" style="font-size:140px" data-in="41,0.3,pop">a push</text>
+        <text class="lab" x="1440" y="460" text-anchor="middle" style="font-size:64px" data-in="41,0.7,fade">not a promise</text>
+      </g>
+    </svg>
+  </div>
+  <script>
+    (function () {
+      var s = "";
+      for (var i = 0; i < 24; i++) {
+        var x = (i % 12) * 90, y = Math.floor(i / 12) * 130;
+        s += '<g transform="translate(' + x + ',' + y + ')"><g class="fr-h"><path d="M-30,60 C-30,30 30,30 30,60 Z" fill="' + ["#7a86b8", "#4fb3a9", "#c2477a", "#8f7dff"][i % 4] + '"/><circle r="26" fill="#e9c4a6"/></g></g>';
+      }
+      document.getElementById("fr-heads").innerHTML = s;
+    })();
+    Rig.fill();
+    const tl = gsap.timeline({ paused: true }), A = s => Rig.at(s, "fair");
+    Rig.run(tl, "fair");
+    Rig.blinks(tl, "fr", 0, A("37,1"));
+    tl.to("#fr-run", { x: 120, duration: 2.4, ease: "power1.inOut" }, A("36,0.65"));
+    tl.to("#fr-run", { y: -20, duration: 0.15, yoyo: true, repeat: 13 }, A("36,0.65"));
+    // crowd hops, out of sync
+    tl.fromTo(".fr-h", { y: 0 }, { y: -40, duration: 0.25, yoyo: true, repeat: 7, stagger: 0.05, ease: "sine.inOut" }, A("39,0.1"));
+    Rig.blinks(tl, "fk", A("39,0"), A("39,1") + 1);
+    tl.to("#fr-kid2", { y: -40, duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, A("39,0.5"));
+    Rig.mouth(tl, "fk", "smile", "grin", A("39,0.5"));
+    // bulb flickers
+    tl.to("#fr-lb", { opacity: 0.6, duration: 0.08, yoyo: true, repeat: 5 }, A("40,0.6"));
+    // the push
+    tl.fromTo("#fr-hand", { x: -500 }, { x: 0, duration: 0.6, ease: "power2.out" }, A("41,0.05"));
+    tl.to("#fr-kid3", { x: 60, rotation: 6, svgOrigin: "0 300", duration: 0.3, ease: "power2.out" }, A("41,0.18"));
+    tl.to("#fr-kid3", { rotation: 0, svgOrigin: "0 300", duration: 0.3 }, A("41,0.18") + 0.3);
+    Rig.blinks(tl, "fp", A("41,0"), A("41,1") + 2);
+    Rig.mouth(tl, "fp", "o", "smile", A("41,0.6"));
+    window.__timelines["fair"] = tl;
+  </script>
+</template>

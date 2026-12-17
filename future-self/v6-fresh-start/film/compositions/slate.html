@@ -1,0 +1,97 @@
+<template>
+  <style>
+    @font-face { font-family: "Hand"; src: url("assets/fonts/PatrickHand-Regular.ttf"); }
+    #root { position: absolute; inset: 0; background: #1a2b66; overflow: hidden; }
+    #sl-art { position: absolute; inset: 0; }
+    .rk { stroke: #0d0f22; stroke-linecap: round; stroke-linejoin: round; }
+    .pop { font-family: Hand; font-size: 150px; fill: #ffb35c; stroke: #0d0f22; stroke-width: 14px; paint-order: stroke; stroke-linejoin: round; }
+    .lab { font-family: Hand; font-size: 56px; fill: #f4f1ff; }
+  </style>
+  <div id="root" data-composition-id="slate" data-width="1920" data-height="1080">
+    <svg id="sl-art" class="clip" data-start="0" data-duration="40" viewBox="0 0 1920 1080" data-layout-allow-overflow>
+      <defs>
+        <radialGradient id="sl-bg" cx="0.5" cy="0.55" r="0.75"><stop offset="0" stop-color="#2a4a9f"/><stop offset="1" stop-color="#111c4c"/></radialGradient>
+      </defs>
+      <rect width="1920" height="1080" fill="url(#sl-bg)"/>
+      <g fill="#fff" opacity="0.06"><circle cx="300" cy="160" r="4"/><circle cx="1500" cy="960" r="5"/><circle cx="1760" cy="140" r="4"/></g>
+
+      <!-- 31: why would a date change anything? -->
+      <g id="sl-why" data-out="32,0.0">
+        <g transform="translate(1260,420)"><g id="sl-cal">
+          <rect class="rk" x="-150" y="-160" width="300" height="310" rx="20" fill="#f7f3ea" stroke-width="12"/>
+          <rect class="rk" x="-150" y="-160" width="300" height="86" rx="20" fill="#ff5f6d" stroke-width="12"/>
+          <text y="-100" text-anchor="middle" style="font-family:Hand;font-size:58px;fill:#fff">MON</text>
+          <text y="100" text-anchor="middle" style="font-family:Hand;font-size:170px;fill:#0d0f22">1</text></g></g>
+        <g transform="translate(620,900) scale(0.6)"><g id="sl-kid0"><g data-rig="kid" data-p="s0" data-o='{"mouth":"flat","brows":"flat","look":[80,-50]}'></g></g></g>
+        <text class="pop" x="1600" y="300" text-anchor="middle" style="font-size:220px" data-in="31,0.5,pop">?</text>
+      </g>
+      <!-- 32: a line on the floor: the old you stays behind -->
+      <g id="sl-line" data-in="32,0.0,fade" data-out="33,0.0">
+        <path d="M960,120 L960,1000" stroke="#ffb35c" stroke-width="14" stroke-dasharray="40 26" stroke-linecap="round" data-in="32,0.2,fade"/>
+        <g transform="translate(500,820) scale(0.5)"><g id="sl-old" opacity="0.55"><g data-rig="kid" data-p="so" data-o='{"mouth":"sad","brows":"worry","look":[-40,20],"sweat":true}'></g></g></g>
+        <g id="sl-slips" opacity="0.8">
+          <g transform="translate(230,380) rotate(-12)"><circle class="rk" r="56" fill="#d9d2c0" stroke-width="8"/><path d="M-30,-20 L20,10 M-10,30 L30,-25" stroke="#0d0f22" stroke-width="7"/></g>
+          <g transform="translate(720,330) rotate(10)"><path class="rk" d="M-60,-50 L40,-50 L40,60 L-60,60 Z" fill="#c9a27a" stroke-width="8"/><path class="rk" d="M40,-20 C80,-20 80,30 40,30" fill="none" stroke-width="8"/></g>
+          <g transform="translate(330,640)"><path class="rk" d="M-60,30 C-40,-10 40,-10 60,30 Z" fill="#7a5a3a" stroke-width="8"/></g>
+        </g>
+        <text class="lab" x="500" y="200" text-anchor="middle" style="fill:#c9d3ef" data-in="32,0.55,fade">old you</text>
+        <g transform="translate(1420,820) scale(0.5)"><g id="sl-new"><g data-rig="kid" data-p="sn2" data-o='{"mouth":"smile","brows":"up","look":[-30,-30]}'></g></g></g>
+        <text class="pop" x="1420" y="260" text-anchor="middle" style="font-size:130px" data-in="32,0.85,pop">you</text>
+      </g>
+      <!-- 33: zoom out from the to-do list to the big picture -->
+      <g id="sl-zoom" data-in="33,0.0,fade" data-out="34,0.0">
+        <g transform="translate(960,560)"><g id="sl-mtn" opacity="0">
+          <path class="rk" d="M-700,320 L-260,-160 L-60,60 L180,-300 L700,320 Z" fill="#4a5fa8" stroke-width="12"/>
+          <path d="M180,-300 L120,-230 L160,-210 L200,-250 L240,-220 L230,-260 Z" fill="#f7f3ea"/>
+          <path class="rk" d="M180,-300 L180,-420" stroke-width="10"/><path class="rk" d="M180,-420 L280,-390 L180,-360 Z" fill="#ff8a2a" stroke-width="8"/>
+        </g></g>
+        <g transform="translate(960,540)"><g id="sl-todo">
+          <rect class="rk" x="-260" y="-300" width="520" height="600" rx="20" fill="#f7f3ea" stroke-width="12"/>
+          <text x="-190" y="-170" style="font-family:Hand;font-size:64px;fill:#7a809c">emails</text>
+          <text x="-190" y="-60" style="font-family:Hand;font-size:64px;fill:#7a809c">dishes</text>
+          <text x="-190" y="50" style="font-family:Hand;font-size:64px;fill:#7a809c">bills</text>
+          <text x="-190" y="160" style="font-family:Hand;font-size:64px;fill:#7a809c">reply to Sam</text>
+        </g></g>
+        <text class="pop" x="960" y="980" text-anchor="middle" style="font-size:140px" data-in="33,0.75,pop">big picture</text>
+      </g>
+      <!-- 34: a notebook page turns to a clean one -->
+      <g id="sl-page" data-in="34,0.0,fade">
+        <g transform="translate(960,540)">
+          <rect class="rk" x="-420" y="-320" width="840" height="620" rx="20" fill="#5a4f9a" stroke-width="12"/>
+          <rect class="rk" x="0" y="-300" width="400" height="580" rx="10" fill="#f7f3ea" stroke-width="10"/>
+          <rect class="rk" x="-400" y="-300" width="400" height="580" rx="10" fill="#f7f3ea" stroke-width="10"/>
+          <path d="M-360,-200 L-60,-200 M-360,-120 L-80,-120 M-360,-40 L-40,-40 M-360,40 L-100,40" stroke="#c9c2b0" stroke-width="10" stroke-linecap="round"/>
+          <g id="sl-flip"><rect class="rk" x="0" y="-300" width="400" height="580" rx="10" fill="#efe9dc" stroke-width="10"/>
+            <path d="M40,-200 L340,-200 M40,-120 L320,-120 M40,-40 L360,-40 M40,40 L300,40 M40,120 L330,120" stroke="#c9c2b0" stroke-width="10" stroke-linecap="round"/></g>
+        </g>
+        <text class="pop" x="1160" y="560" text-anchor="middle" style="font-size:120px" data-in="34,0.4,pop">new page</text>
+        <g transform="translate(260,1010) scale(0.45)"><g id="sl-kid3" data-in="34,0.1,up"><g data-rig="kid" data-p="s3" data-o='{"happy":true,"mouth":"smile","brows":"up"}'></g></g></g>
+      </g>
+    </svg>
+  </div>
+  <script>
+    Rig.fill();
+    const tl = gsap.timeline({ paused: true }), A = s => Rig.at(s, "slate");
+    Rig.run(tl, "slate");
+    tl.fromTo("#sl-kid0", { x: -60 }, { x: 0, duration: 0.5, ease: "expo.out" }, 0);
+    tl.to("#sl-cal", { rotation: 5, svgOrigin: "0 150", duration: 0.35, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0.2);
+    Rig.blinks(tl, "s0", 0, 6);
+    Rig.brows(tl, "s0", "up", A("31,0.5"));
+    Rig.mouth(tl, "s0", "flat", "o", A("31,0.5"));
+    // the line: you step over it
+    tl.fromTo("#sl-new", { x: -900 }, { x: 0, duration: 0.9, ease: "power2.out" }, A("32,0.5"));
+    Rig.blinks(tl, "sn2", A("32,0"), A("32,1") + 1);
+    Rig.blinks(tl, "so", A("32,0"), A("32,1") + 1, 0.6);
+    Rig.mouth(tl, "sn2", "smile", "grin", A("32,0.85"));
+    tl.to("#sl-new", { y: -24, duration: 0.18, yoyo: true, repeat: 3 }, A("32,0.85"));
+    // zoom out
+    tl.to("#sl-todo", { scale: 0.18, x: -340, y: 220, transformOrigin: "50% 50%", duration: 1.2, ease: "power2.inOut" }, A("33,0.3"));
+    tl.to("#sl-mtn", { opacity: 1, duration: 0.8 }, A("33,0.35"));
+    tl.fromTo("#sl-mtn", { scale: 0.6, transformOrigin: "50% 50%" }, { scale: 1, transformOrigin: "50% 50%", duration: 1.4, ease: "power2.out" }, A("33,0.3"));
+    // the page flips
+    tl.to("#sl-flip", { scaleX: -1, svgOrigin: "0 0", duration: 0.7, ease: "power2.inOut" }, A("34,0.1"));
+    tl.to("#sl-flip", { opacity: 0, duration: 0.01 }, A("34,0.1") + 0.7);
+    Rig.blinks(tl, "s3", A("34,0"), A("34,1") + 2);
+    window.__timelines["slate"] = tl;
+  </script>
+</template>

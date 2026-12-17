@@ -1,0 +1,116 @@
+<template>
+  <style>
+    @font-face { font-family: "Hand"; src: url("assets/fonts/PatrickHand-Regular.ttf"); }
+    #root { position: absolute; inset: 0; background: #1a2b66; overflow: hidden; }
+    #hk-art { position: absolute; inset: 0; }
+    .rk { stroke: #0d0f22; stroke-linecap: round; stroke-linejoin: round; }
+    .pop { font-family: Hand; font-size: 150px; fill: #ffb35c; stroke: #0d0f22; stroke-width: 14px; paint-order: stroke; stroke-linejoin: round; }
+    .lab { font-family: Hand; font-size: 56px; fill: #f4f1ff; }
+    .cal { font-family: Hand; fill: #0d0f22; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <svg id="hk-art" class="clip" data-start="0" data-duration="40" viewBox="0 0 1920 1080" data-layout-allow-overflow>
+      <defs>
+        <radialGradient id="hk-bg" cx="0.5" cy="0.55" r="0.75"><stop offset="0" stop-color="#2a4a9f"/><stop offset="1" stop-color="#111c4c"/></radialGradient>
+        <g id="hk-page">
+          <rect class="rk" x="-120" y="-130" width="240" height="250" rx="18" fill="#f7f3ea" stroke-width="10"/>
+          <rect class="rk" x="-120" y="-130" width="240" height="70" rx="18" fill="#ff5f6d" stroke-width="10"/>
+          <circle cx="-60" cy="-130" r="10" fill="#0d0f22"/><circle cx="60" cy="-130" r="10" fill="#0d0f22"/>
+        </g>
+      </defs>
+      <rect width="1920" height="1080" fill="url(#hk-bg)"/>
+      <g fill="#fff" opacity="0.06"><circle cx="300" cy="160" r="4"/><circle cx="1500" cy="960" r="5"/><circle cx="1760" cy="140" r="4"/></g>
+
+      <!-- 0-3: close-up of you, three start dates pop, the neighbor laughs -->
+      <g id="hk-close" data-out="4,0.02">
+        <g transform="translate(470,720) scale(0.62)"><g id="hk-kid"><g data-rig="kid" data-p="hk" data-o='{"mouth":"smile","brows":"up","look":[40,-10]}'></g></g></g>
+        <g transform="translate(1000,330)"><g id="hk-mon" data-in="1,0.6,pop">
+          <use href="#hk-page"/><text y="-78" text-anchor="middle" style="font-family:Hand;font-size:48px;fill:#fff">MON</text>
+          <text class="cal" y="66" text-anchor="middle" style="font-size:92px">start</text></g></g>
+        <g transform="translate(1330,330) rotate(4)"><g id="hk-first" data-in="2,0.05,pop">
+          <use href="#hk-page"/><text y="-78" text-anchor="middle" style="font-family:Hand;font-size:48px;fill:#fff">MONTH</text>
+          <text class="cal" y="80" text-anchor="middle" style="font-size:150px">1st</text></g></g>
+        <g transform="translate(1660,330) rotate(-4)"><g id="hk-jan" data-in="2,0.6,pop">
+          <use href="#hk-page"/><text y="-78" text-anchor="middle" style="font-family:Hand;font-size:48px;fill:#fff">JAN</text>
+          <text class="cal" y="80" text-anchor="middle" style="font-size:170px">1</text></g></g>
+        <g transform="translate(1520,880) scale(0.5)"><g id="hk-nb" data-in="3,0.0,right"><g data-rig="nb" data-p="hn" data-o='{"mouth":"grin","brows":"up","happy":true}'></g></g></g>
+        <text class="pop" x="1000" y="760" text-anchor="middle" style="font-size:170px;fill:#ff5f6d" data-in="3,0.78,pop">sure.</text>
+      </g>
+      <!-- 4: years of real records: three kinds of data slide in -->
+      <g id="hk-data" data-in="4,0.0,fade" data-out="5,0.02">
+        <g transform="translate(400,500)"><g data-in="4,0.25,up">
+          <rect class="rk" x="-230" y="-60" width="460" height="120" rx="60" fill="#f7f3ea" stroke-width="10"/>
+          <circle class="rk" cx="-160" cy="-6" r="28" fill="none" stroke-width="10"/><path class="rk" d="M-140,14 L-118,36" stroke-width="12"/>
+          <text x="-90" y="22" style="font-family:Hand;font-size:72px;fill:#0d0f22">diet</text>
+          <text class="lab" y="150" text-anchor="middle">searches</text></g></g>
+        <g transform="translate(960,500)"><g data-in="4,0.45,up">
+          <rect class="rk" x="-170" y="-100" width="340" height="210" rx="20" fill="#9fe3ff" stroke-width="10"/>
+          <rect x="-170" y="-60" width="340" height="40" fill="#0d0f22"/>
+          <circle cx="-90" cy="50" r="36" fill="#e3a63a"/><path d="M-10,30 L120,30 M-10,70 L90,70" stroke="#2a4a9f" stroke-width="12" stroke-linecap="round"/>
+          <text class="lab" y="190" text-anchor="middle">gym swipes</text></g></g>
+        <g transform="translate(1520,500)"><g data-in="4,0.65,up">
+          <rect class="rk" x="-150" y="-140" width="300" height="270" rx="12" fill="#f7f3ea" stroke-width="10"/>
+          <path d="M-100,-80 L100,-80 M-100,-30 L100,-30 M-100,20 L40,20" stroke="#7a809c" stroke-width="12" stroke-linecap="round"/>
+          <circle class="rk" cx="80" cy="80" r="40" fill="#ffd27a" stroke-width="8"/><text x="80" y="102" text-anchor="middle" style="font-family:Hand;font-size:60px;fill:#0d0f22">$</text>
+          <text class="lab" y="210" text-anchor="middle">contracts</text></g></g>
+        <text class="pop" x="960" y="930" text-anchor="middle" style="font-size:130px" data-in="4,0.75,pop">real records</text>
+      </g>
+      <!-- 5: a month grid: Mondays and the 1st light up, not only January -->
+      <g id="hk-month" data-in="5,0.0,fade" data-out="6,0.02">
+        <g transform="translate(560,170)" id="hk-grid"></g>
+        <text class="pop" x="960" y="1010" text-anchor="middle" style="font-size:120px" data-in="5,0.62,pop">not only January</text>
+      </g>
+      <!-- 6: a birthday cake with a question mark -->
+      <g id="hk-bday" data-in="6,0.0,fade">
+        <g transform="translate(1180,620)"><g id="hk-cake">
+          <rect class="rk" x="-220" y="-40" width="440" height="200" rx="20" fill="#ff8fb1" stroke-width="12"/>
+          <path class="rk" d="M-220,10 C-170,50 -120,-10 -70,30 C-20,70 30,-10 80,30 C130,70 170,0 220,20 L220,-20 C220,-40 -220,-40 -220,-20 Z" fill="#f7f3ea" stroke-width="10"/>
+          <rect class="rk" x="-14" y="-150" width="28" height="110" rx="8" fill="#9fe3ff" stroke-width="8"/>
+          <path id="hk-flame" d="M0,-210 C-26,-180 -20,-160 0,-152 C20,-160 26,-180 0,-210 Z" fill="#ffb35c" stroke="#0d0f22" stroke-width="6"/>
+        </g></g>
+        <text class="pop" x="1520" y="420" text-anchor="middle" style="font-size:240px" data-in="6,0.35,pop">?</text>
+        <g transform="translate(470,1010) scale(0.55)"><g id="hk-kid2" data-in="6,0.05,up"><g data-rig="kid" data-p="hk2" data-o='{"mouth":"o","brows":"up","look":[60,-20]}'></g></g></g>
+      </g>
+    </svg>
+  </div>
+  <script>
+    // a month grid, 7 x 5, Mondays (column 0) and the 1st glow orange
+    (function () {
+      var g = document.getElementById("hk-grid"), s = "", days = "MTWTFSS";
+      for (var c = 0; c < 7; c++) s += '<text x="' + (c * 115 + 50) + '" y="-14" text-anchor="middle" style="font-family:Hand;font-size:44px;fill:#c9d3ef">' + days[c] + '</text>';
+      for (var i = 0; i < 35; i++) {
+        var c2 = i % 7, r = Math.floor(i / 7), hot = (c2 === 0 || i === 2);
+        s += '<g transform="translate(' + (c2 * 115) + ',' + (r * 120) + ')"><rect class="rk ' + (hot ? "hk-hot" : "hk-day") + '" width="100" height="105" rx="12" fill="#f7f3ea" stroke-width="6"/>' +
+          '<text x="50" y="72" text-anchor="middle" style="font-family:Hand;font-size:50px;fill:#0d0f22">' + (i >= 2 && i <= 32 ? i - 1 : "") + '</text></g>';
+      }
+      g.innerHTML = s;
+    })();
+    Rig.fill();
+    const tl = gsap.timeline({ paused: true }), A = s => Rig.at(s, "hook");
+    Rig.run(tl, "hook");
+    tl.fromTo("#hk-kid", { y: 40 }, { y: 0, duration: 0.6, ease: "expo.out" }, 0);
+    Rig.blinks(tl, "hk", 0, 10);
+    tl.to("#hk-br", { y: -16, duration: 0.2, yoyo: true, repeat: 1, ease: "power2.out" }, A("0,0.4"));
+    Rig.mouth(tl, "hk", "smile", "grin", A("1,0.5"));
+    Rig.look(tl, "hk", 80, -40, A("1,0.6"));
+    Rig.look(tl, "hk", 110, -40, A("2,0.2"));
+    Rig.look(tl, "hk", 130, -40, A("2,0.7"));
+    tl.to("#hk-mon, #hk-first, #hk-jan", { y: -12, duration: 0.4, yoyo: true, repeat: 3, ease: "sine.inOut", stagger: 0.12 }, A("2,0.9"));
+    // the neighbor laughs, you wilt
+    tl.to("#hk-nb", { y: -18, duration: 0.15, yoyo: true, repeat: 7, ease: "sine.inOut" }, A("3,0.15"));
+    Rig.mouth(tl, "hk", "grin", "flat", A("3,0.3"));
+    Rig.brows(tl, "hk", "mad", A("3,0.3"));
+    Rig.look(tl, "hk", 120, 20, A("3,0.3"));
+    tl.to("#hk-mon, #hk-first, #hk-jan", { rotation: 25, y: 700, opacity: 0, duration: 0.6, ease: "power2.in", stagger: 0.1 }, A("3,0.8"));
+    // the month lights up
+    tl.fromTo("#hk-grid g", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.25, stagger: 0.015, ease: "back.out(2)" }, A("5,0.02"));
+    tl.to(".hk-hot", { attr: { fill: "#ffb35c" }, duration: 0.3, stagger: 0.06 }, A("5,0.35"));
+    tl.to(".hk-day", { opacity: 0.55, duration: 0.3 }, A("5,0.35"));
+    // the cake
+    tl.fromTo("#hk-cake", { scale: 0.4, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.5, ease: "back.out(1.8)" }, A("6,0"));
+    tl.to("#hk-flame", { scaleY: 1.2, scaleX: 0.85, svgOrigin: "0 -152", duration: 0.2, yoyo: true, repeat: 15, ease: "sine.inOut" }, A("6,0.1"));
+    Rig.blinks(tl, "hk2", A("6,0"), A("6,1") + 2);
+    Rig.squint(tl, "hk2", A("6,0.7"), 0.5);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

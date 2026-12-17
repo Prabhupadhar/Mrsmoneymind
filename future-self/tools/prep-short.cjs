@@ -1,5 +1,5 @@
 // Builds one vertical Short (1080x1920) in shorts/: cuts the film voice, writes timing + index.html.
-//   node tools/prep-short.cjs v1a|v1b|v2a|v2b|v3a|v3b|v4a|v4b|v5a|v5b|s01..s10    then: cd shorts && npx hyperframes render -o renders/<out>.mp4
+//   node tools/prep-short.cjs v1a|v1b|v2a|v2b|v3a|v3b|v4a|v4b|v5a|v5b|v6a|v6b|s01..s10    then: cd shorts && npx hyperframes render -o renders/<out>.mp4
 // VO keeps the film's line numbers, so scenes use the same data-in="line,frac" as the film.
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const root = path.join(__dirname, '..'), dir = path.join(root, 'shorts');
@@ -29,6 +29,11 @@ const SHORTS = {
          scenes: L => [['v5aneigh', 'v5a-neighbor', 0], ['v5asurvey', 'v5a-survey', L(12) - 0.2], ['v5ashield', 'v5a-shield', L(17) - 0.2]] },
   v5b: { film: 'v5-buy-time/film', out: 'v5-short2-laundry-or-cash', lines: [[30, 32], [34, 36]], still: true, head: ['1,070 moms.', O('Free laundry, or cash?')],
          scenes: L => [['v5bkenya', 'v5b-kenya', 0]] },
+  // v6: own short voice scripts (hook spoken first), made by tools/vo-film.py from v6-fresh-start/short-a|b/script.json
+  v6a: { film: 'v6-fresh-start/short-a', out: 'v6-short1-birthday-gym', lines: [[0, 7]], still: true, head: ['Birthdays = more gym.', O('Except one.')],
+         scenes: L => [['v6abday', 'v6a-birthday', 0]] },
+  v6b: { film: 'v6-fresh-start/short-b', out: 'v6-short2-new-year-145', lines: [[0, 5], [7, 7]], still: true, head: ['New year: goal contracts', O('up 145%')],
+         scenes: L => [['v6bcontracts', 'v6b-contracts', 0]] },
   // standalone Shorts: voice made by tools/vo-film.py from shorts-src/<name>/script.json
   s01: { film: 'shorts-src/s01-ten-times', out: 's01-ten-times', lines: [[0, 4]], head: ['Ten on you.', O('One on others.')], scenes: L => [['s01', 's01-ten-times', 0]] },
   s02: { film: 'shorts-src/s02-twenty-or-five', out: 's02-twenty-or-five', lines: [[0, 5]], head: ['94 of 109', O('got this wrong.')], scenes: L => [['s02', 's02-twenty-or-five', 0]] },

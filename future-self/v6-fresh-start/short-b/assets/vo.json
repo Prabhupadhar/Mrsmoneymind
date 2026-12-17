@@ -1,0 +1,50 @@
+[
+ {
+  "text": "A new year. New goal contracts: up one hundred forty-five percent.",
+  "mood": "shocked",
+  "start": 0.2,
+  "end": 4.211
+ },
+ {
+  "text": "Researchers looked at sixty-six thousand commitment contracts on a site called stickK.",
+  "mood": "neutral",
+  "start": 4.661,
+  "end": 9.473
+ },
+ {
+  "text": "You pick a goal, a deadline, and, if you dare, money you lose if you fail.",
+  "mood": "curious",
+  "start": 9.823,
+  "end": 13.839
+ },
+ {
+  "text": "New contracts jumped at the start of every week too. Sixty-three percent.",
+  "mood": "excited",
+  "start": 14.239,
+  "end": 18.219
+ },
+ {
+  "text": "And not just diets. Career goals, learning goals, money goals. Same calendar.",
+  "mood": "firm",
+  "start": 18.619,
+  "end": 23.267
+ },
+ {
+  "text": "But here's the catch: the data shows when people start. Not whether they finish.",
+  "mood": "firm",
+  "start": 23.767,
+  "end": 28.2
+ },
+ {
+  "text": "So you don't need January. Next Monday counts.",
+  "mood": "warm",
+  "start": 28.6,
+  "end": 31.399
+ },
+ {
+  "text": "Your big goal: start today, or wait for Monday?",
+  "mood": "curious",
+  "start": 31.899,
+  "end": 34.703
+ }
+]

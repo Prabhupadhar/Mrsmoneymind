@@ -1,0 +1,112 @@
+<template>
+  <style>
+    @font-face { font-family: "Hand"; src: url("assets/fonts/PatrickHand-Regular.ttf"); }
+    #root { position: absolute; inset: 0; background: #1a2b66; overflow: hidden; }
+    #ba-art { position: absolute; inset: 0; }
+    .rk { stroke: #0d0f22; stroke-linecap: round; stroke-linejoin: round; }
+    .pop { font-family: Hand; font-size: 150px; fill: #ffb35c; stroke: #0d0f22; stroke-width: 14px; paint-order: stroke; stroke-linejoin: round; }
+    .lab { font-family: Hand; font-size: 64px; fill: #f4f1ff; }
+  </style>
+  <div id="root" data-composition-id="v6abday" data-width="1080" data-height="1920">
+    <svg id="ba-art" class="clip" data-start="0" data-duration="40" viewBox="0 0 1080 1920" data-layout-allow-overflow>
+      <defs>
+        <radialGradient id="ba-bg" cx="0.5" cy="0.5" r="0.8"><stop offset="0" stop-color="#2a4a9f"/><stop offset="1" stop-color="#111c4c"/></radialGradient>
+        <g id="ba-cake">
+          <rect class="rk" x="-110" y="-20" width="220" height="100" rx="14" fill="#ff8fb1" stroke-width="9"/>
+          <path class="rk" d="M-110,10 C-80,34 -50,-4 -20,18 C10,40 40,-4 70,18 C90,32 100,4 110,12 L110,-8 C110,-20 -110,-20 -110,-8 Z" fill="#f7f3ea" stroke-width="8"/>
+          <rect class="rk" x="-9" y="-80" width="18" height="60" rx="6" fill="#9fe3ff" stroke-width="6"/>
+          <path d="M0,-118 C-16,-100 -12,-88 0,-84 C12,-88 16,-100 0,-118 Z" fill="#ffb35c"/>
+        </g>
+        <path id="ba-up" class="rk" d="M-30,40 L-30,-10 L-60,-10 L0,-70 L60,-10 L30,-10 L30,40 Z" fill="#7cf0a8" stroke-width="8"/>
+        <path id="ba-dn" class="rk" d="M-30,-40 L-30,10 L-60,10 L0,70 L60,10 L30,10 L30,-40 Z" fill="#ff5f6d" stroke-width="8"/>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#ba-bg)"/>
+      <g fill="#fff" opacity="0.06"><circle cx="160" cy="560" r="5"/><circle cx="930" cy="1400" r="6"/><circle cx="900" cy="520" r="4"/></g>
+
+      <!-- the student, at the bottom of the safe area the whole time -->
+      <g transform="translate(540,1230) scale(0.45)"><g id="ba-st"><g data-rig="kid" data-p="bas" data-o='{"mouth":"grin","brows":"up","look":[0,-60],"shirt":"#4fb3a9"}'></g></g></g>
+
+      <!-- 0 (frame 0): four birthdays, three arrows up, one question mark -->
+      <g id="ba-row" data-out="1,0.0">
+        <g transform="translate(180,840)"><g class="ba-c"><use href="#ba-cake"/></g><use href="#ba-up" y="-210"/></g>
+        <g transform="translate(420,840)"><g class="ba-c"><use href="#ba-cake"/></g><use href="#ba-up" y="-210"/></g>
+        <g transform="translate(660,840)"><g class="ba-c"><use href="#ba-cake"/></g><use href="#ba-up" y="-210"/></g>
+        <g transform="translate(900,840)"><g class="ba-c"><use href="#ba-cake"/></g><text class="pop" y="-170" text-anchor="middle" style="font-size:150px;fill:#ff5f6d">?</text></g>
+      </g>
+      <!-- 1: card swipes at the gym, 11,912 students -->
+      <g id="ba-gym" data-in="1,0.0,fade" data-out="2,0.0">
+        <g transform="translate(330,660)"><rect class="rk" x="-70" y="-130" width="140" height="260" rx="18" fill="#2b2f4a" stroke-width="10"/>
+          <circle id="ba-led" cx="0" cy="-70" r="22" fill="#ff5f6d"/><rect x="-44" y="0" width="88" height="14" rx="7" fill="#0d0f22"/></g>
+        <g transform="translate(480,700)"><g id="ba-card"><rect class="rk" x="-100" y="-62" width="200" height="124" rx="14" fill="#f7f3ea" stroke-width="8"/>
+          <rect x="-100" y="-34" width="200" height="24" fill="#0d0f22"/><circle cx="-50" cy="28" r="20" fill="#e3a63a"/></g></g>
+        <text class="pop" x="780" y="650" text-anchor="middle" style="font-size:130px" data-in="1,0.7,pop">11,912</text>
+        <text class="lab" x="780" y="740" text-anchor="middle" data-in="1,0.72,fade">students</text>
+      </g>
+      <!-- 2-3: after a birthday, +7.5% -->
+      <g id="ba-plus" data-in="2,0.0,fade" data-out="4,0.0">
+        <g transform="translate(330,660) scale(1.4)"><g id="ba-c1"><use href="#ba-cake"/></g></g>
+        <g transform="translate(760,600) scale(1.3)"><use href="#ba-up" data-in="2,0.5,pop"/></g>
+        <text class="pop" x="760" y="830" text-anchor="middle" style="font-size:130px" data-in="2,0.8,pop">+7.5%</text>
+        <text class="lab" x="540" y="470" text-anchor="middle" data-in="2,0.1,fade">more likely to go</text>
+      </g>
+      <!-- 4-6: the 21st: visits went down; their guess is speculation -->
+      <g id="ba-21" data-in="4,0.0,fade" data-out="7,0.0">
+        <g transform="translate(330,700) scale(1.4)"><g id="ba-c21">
+          <rect class="rk" x="-110" y="-20" width="220" height="100" rx="14" fill="#ff8fb1" stroke-width="9"/>
+          <path class="rk" d="M-110,10 C-80,34 -50,-4 -20,18 C10,40 40,-4 70,18 C90,32 100,4 110,12 L110,-8 C110,-20 -110,-20 -110,-8 Z" fill="#f7f3ea" stroke-width="8"/>
+          <text y="74" text-anchor="middle" style="font-family:Hand;font-size:54px;fill:#0d0f22" data-in="5,0.0,pop">21</text></g></g>
+        <g transform="translate(780,680) scale(1.3)"><use href="#ba-dn" data-in="4,0.65,pop"/></g>
+        <text class="lab" x="540" y="480" text-anchor="middle" data-in="4,0.5,fade">gym visits</text>
+        <g transform="translate(540,920) rotate(-6)"><g data-in="6,0.8,pop">
+          <rect x="-250" y="-60" width="500" height="120" rx="14" fill="none" stroke="#ff5f6d" stroke-width="12"/>
+          <text y="28" text-anchor="middle" style="font-family:Hand;font-size:80px;fill:#ff5f6d">speculation</text></g></g>
+      </g>
+      <!-- 7 + tail: A/B question for comments -->
+      <g id="ba-ab" data-in="7,0.0,fade">
+        <g transform="translate(540,560)"><g data-in="7,0.3,pop"><use href="#ba-cake" transform="scale(1.3)"/></g></g>
+        <g transform="translate(290,830)"><g data-in="7,0.4,pop">
+          <rect class="rk" x="-230" y="-80" width="460" height="160" rx="30" fill="#7cf0a8" stroke-width="10"/>
+          <text y="22" text-anchor="middle" style="font-family:Hand;font-size:64px;fill:#0d0f22">A: fresh start</text></g></g>
+        <g transform="translate(790,830)"><g data-in="7,0.7,pop">
+          <rect class="rk" x="-230" y="-80" width="460" height="160" rx="30" fill="#ffb35c" stroke-width="10"/>
+          <text y="22" text-anchor="middle" style="font-family:Hand;font-size:64px;fill:#0d0f22">B: excuse</text></g></g>
+        <text class="lab" x="540" y="1000" text-anchor="middle" style="font-size:56px" data-in="7,0.9,fade">answer in the comments</text>
+      </g>
+    </svg>
+  </div>
+  <script>
+    Rig.fill();
+    const tl = gsap.timeline({ paused: true }), A = s => Rig.at(s, "v6abday");
+    Rig.run(tl, "v6abday");
+    // motion from frame 0: cakes bounce, student hops
+    tl.fromTo(".ba-c", { y: 0 }, { y: -18, duration: 0.3, yoyo: true, repeat: 7, stagger: 0.1, ease: "sine.inOut" }, 0);
+    tl.fromTo("#ba-st", { y: 0 }, { y: -20, duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0);
+    Rig.blinks(tl, "bas", 0, 40);
+    Rig.look(tl, "bas", 60, -60, A("0,0.6"));
+    Rig.mouth(tl, "bas", "grin", "o", A("0,0.7"));
+    // swipes
+    for (let k = 0; k < 3; k++) {
+      const t = A("1,0.1") + k * 1.4;
+      tl.to("#ba-card", { x: -110, y: -40, duration: 0.3, ease: "power2.out" }, t);
+      tl.to("#ba-card", { x: 0, y: 0, duration: 0.3, ease: "power2.in" }, t + 0.35);
+      tl.set("#ba-led", { attr: { fill: "#7cf0a8" } }, t + 0.3);
+      tl.set("#ba-led", { attr: { fill: "#ff5f6d" } }, t + 0.8);
+    }
+    Rig.mouth(tl, "bas", "o", "smile", A("1,0.2"));
+    Rig.look(tl, "bas", -40, -60, A("1,0.2"));
+    Rig.mouth(tl, "bas", "smile", "grin", A("2,0.8"));
+    tl.to("#ba-st", { y: -30, duration: 0.18, yoyo: true, repeat: 3 }, A("3,0.2"));
+    // the twist
+    Rig.mouth(tl, "bas", "grin", "o", A("4,0.6"));
+    Rig.widen(tl, "bas", A("4,0.6"));
+    Rig.brows(tl, "bas", "worry", A("5,0.0"));
+    tl.fromTo("#ba-c21", { scale: 1 }, { scale: 1.12, transformOrigin: "50% 50%", duration: 0.2, yoyo: true, repeat: 1 }, A("5,0.0"));
+    Rig.brows(tl, "bas", "flat", A("6,0.2"));
+    Rig.mouth(tl, "bas", "o", "flat", A("6,0.2"));
+    // the question
+    Rig.brows(tl, "bas", "up", A("7,0.2"));
+    Rig.mouth(tl, "bas", "flat", "smile", A("7,0.2"));
+    Rig.look(tl, "bas", 0, -70, A("7,0.3"));
+    window.__timelines["v6abday"] = tl;
+  </script>
+</template>

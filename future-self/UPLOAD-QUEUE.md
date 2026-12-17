@@ -47,6 +47,8 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Sun 27 Dec | 23. Biggest bonus. WORST results. | m22 | |
 | Mon 28 Dec - Thu 21 Jan | `DECEMBER-UPLOADS.md` entries 1-25, one a day in order (dates there) | m23 onward |A: **scheduled in Studio** (owner, 4 Dec) |
 
+**Long video slot (16:00 IST):** Wed 30 Dec long video v6 "The Fresh Start Effect", then its two Shorts Thu 31 Dec and Fri 1 Jan at 16:00 (see Part 4 at the bottom). Status: built, not scheduled yet.
+
 The Metricool drafts for 7 and 8 Dec ("$45 in fees", "Show the minimum") are the same videos as
 `DECEMBER-UPLOADS.md` entries 1 and 2, so they are not repeated here.
 
@@ -501,3 +503,48 @@ Illustration only: takeout at $20 a dinner and home cooking at $5 a meal; 7 take
 
 #money #cooking #shorts
 **Tags:** takeout, cooking at home, food budget, saving money, money habits
+
+---
+# Part 4: long video v6 and its two Shorts (16:00 IST)
+Full kit, sources and fact notes: `v6-fresh-start/UPLOAD-KIT.md`, `v6-fresh-start/FACTS.md`. Set each Short's Related video to the long video.
+
+## Long video: Wed 30 Dec, 16:00 (not a Short)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/v6-fresh-start/film/renders/fresh-start-effect-v1.mp4
+**Thumbnails (Test & Compare):** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/v6-fresh-start/thumbnail-a-1280x720.png and https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/v6-fresh-start/thumbnail-b-1280x720.png
+**Title:** Why January 1st Actually Gets You Started (Every Monday Does Too)
+**Description:**
+"I'll start on Monday." Excuse, or something real? Three Wharton researchers checked years of real records: daily Google searches for "diet" in the US (3,104 days), card swipes from 11,912 students at a university gym, and 66,062 goal contracts on stickK. Searches, gym visits and new goals all jumped right after "fresh start" dates: a new week, a new month, a new year, a holiday, a birthday. At the start of a new year, new goal contracts rose 145%. Not only diet goals: career, learning and money goals followed the same calendar. And one birthday did the opposite. Then the honest part: these are records, not experiments, they show when people start, not whether they finish, and the boost fades. Plus three ways to use your next fresh start for a money goal.
+
+0:00 "I'll start on Monday"
+0:25 The diet searches
+0:56 The gym (and the 21st birthday)
+1:38 Money on the line
+2:15 The clean slate
+2:34 Fact check
+3:07 Three moves
+3:30 Your next fresh start
+
+Source
+- Dai, H., Milkman, K. L. & Riis, J. (2014). The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science 60(10): 2563-2582. https://doi.org/10.1287/mnsc.2014.1901
+
+Mrs. Money Mind explains the psychology behind everyday money decisions.
+Subscribe for a new animated story every week.
+
+This video is for education only, not financial advice.
+
+#psychology #money #newyear
+**Tags:** fresh start effect, new year resolutions, why new year resolutions, start on monday, temporal landmarks, Katy Milkman, Hengchen Dai, motivation, goal setting, commitment contract, psychology of money, money goals, saving money, behavioral economics, habits, new year new me
+
+## Thu 31 Dec, 16:00: v6a (long-video Short)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/shorts/renders/v6-short1-birthday-gym.mp4
+**Title:** Birthdays = more gym. Except one. #psychology #newyear
+**Description:**
+At a US university gym, 11,912 students' card swipes were tracked. After most birthdays, students were about 7.5% more likely to work out. After turning 21, gym visits went down (the researchers' guess, the legal drinking age, is their own speculation). Fresh start or one more excuse? Comment A or B. Full video on the channel. Source: Dai, Milkman & Riis (2014), Management Science. #freshstart #motivation #psychology #money
+**Tags:** psychology of money, fresh start effect, new year resolutions, motivation
+
+## Fri 1 Jan, 16:00: v6b (long-video Short)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/shorts/renders/v6-short2-new-year-145.mp4
+**Title:** New year: goal contracts up 145% #psychology #newyear
+**Description:**
+Across 66,062 commitment contracts on stickK, new goals jumped 145% at the start of a new year and 63% at the start of every week. Career, learning and money goals followed the same calendar. The catch: the data shows when people start, not whether they finish. Start today, or wait for Monday? Comment A or B. Full video on the channel. Source: Dai, Milkman & Riis (2014), Management Science. #newyearsresolution #goals #psychology #money
+**Tags:** psychology of money, fresh start effect, new year resolutions, goal setting

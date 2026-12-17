@@ -1,0 +1,58 @@
+<template>
+  <style>
+    @font-face { font-family: "Hand"; src: url("assets/fonts/PatrickHand-Regular.ttf"); }
+    #root { position: absolute; inset: 0; background: #1a2b66; overflow: hidden; }
+    #cl-art { position: absolute; inset: 0; }
+    .rk { stroke: #0d0f22; stroke-linecap: round; stroke-linejoin: round; }
+    .pop { font-family: Hand; font-size: 150px; fill: #ffb35c; stroke: #0d0f22; stroke-width: 14px; paint-order: stroke; stroke-linejoin: round; }
+    .lab { font-family: Hand; font-size: 56px; fill: #f4f1ff; }
+  </style>
+  <div id="root" data-composition-id="close" data-width="1920" data-height="1080">
+    <svg id="cl-art" class="clip" data-start="0" data-duration="30" viewBox="0 0 1920 1080" data-layout-allow-overflow>
+      <defs>
+        <radialGradient id="cl-bg" cx="0.5" cy="0.55" r="0.75"><stop offset="0" stop-color="#2a4a9f"/><stop offset="1" stop-color="#111c4c"/></radialGradient>
+        <linearGradient id="cl-dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a2a" stop-opacity="0"/><stop offset="1" stop-color="#ffb35c" stop-opacity="0.55"/></linearGradient>
+      </defs>
+      <rect width="1920" height="1080" fill="url(#cl-bg)"/>
+      <rect id="cl-sun" x="0" y="500" width="1920" height="580" fill="url(#cl-dawn)" opacity="0"/>
+      <!-- a starting line with a MON banner -->
+      <path d="M0,900 L1920,900" stroke="#3a4f9a" stroke-width="14"/>
+      <path d="M1100,900 L1100,1080" opacity="0.6" stroke="#f7f3ea" stroke-width="18" stroke-dasharray="30 20"/>
+      <g transform="translate(1100,250)"><g id="cl-banner">
+        <path class="rk" d="M-300,-30 L-300,600 M300,-30 L300,600" stroke-width="14"/>
+        <rect class="rk" x="-260" y="-70" width="520" height="140" rx="16" fill="#ff5f6d" stroke-width="12"/>
+        <text y="38" text-anchor="middle" style="font-family:Hand;font-size:110px;fill:#fff">MONDAY</text></g></g>
+      <!-- the neighbor, laughing, on the left -->
+      <g transform="translate(330,820) scale(0.5)"><g id="cl-nb"><g data-rig="nb" data-p="cn" data-o='{"mouth":"grin","brows":"up","happy":true}'></g></g></g>
+      <!-- you at the line -->
+      <g transform="translate(720,820) scale(0.5)"><g id="cl-kid"><g data-rig="kid" data-p="ck" data-o='{"mouth":"flat","brows":"flat","look":[-80,0]}'></g></g></g>
+      <text class="pop" x="330" y="420" text-anchor="middle" style="font-size:120px;fill:#ff5f6d" data-in="46,0.5,pop" data-out="47,0.0,pop">ha!</text>
+      <g data-in="47,0.15,fade" data-out="48,0.0">
+        <text class="lab" x="1690" y="560" text-anchor="middle" style="font-size:72px">start <tspan fill="#7cf0a8">yes</tspan></text>
+        <text class="lab" x="1690" y="680" text-anchor="middle" style="font-size:72px" data-in="47,0.55,fade">finish <tspan fill="#ffb35c">up to you</tspan></text>
+      </g>
+      <text class="pop" x="1660" y="560" text-anchor="middle" style="font-size:170px" data-in="48,0.5,pop">go.</text>
+    </svg>
+  </div>
+  <script>
+    Rig.fill();
+    const tl = gsap.timeline({ paused: true }), A = s => Rig.at(s, "close");
+    Rig.run(tl, "close");
+    tl.fromTo("#cl-banner", { y: -500 }, { y: 0, duration: 0.7, ease: "bounce.out" }, 0);
+    Rig.blinks(tl, "ck", 0, 14); Rig.blinks(tl, "cn", 0, 14, 0.7);
+    tl.to("#cl-nb", { y: -18, duration: 0.15, yoyo: true, repeat: 7, ease: "sine.inOut" }, A("46,0.5"));
+    Rig.brows(tl, "ck", "mad", A("46,0.6"));
+    // half right: the neighbor shrugs, you look up at the banner
+    Rig.mouth(tl, "cn", "grin", "smile", A("47,0.2"));
+    tl.to("#cl-nb", { rotation: -6, svgOrigin: "0 300", duration: 0.25, yoyo: true, repeat: 1 }, A("47,0.25"));
+    Rig.look(tl, "ck", 30, -60, A("47,0.3"));
+    Rig.brows(tl, "ck", "up", A("47,0.5"));
+    // the start: dawn rises, you step over the line
+    tl.to("#cl-sun", { opacity: 1, duration: 1.5 }, A("48,0.0"));
+    Rig.mouth(tl, "ck", "flat", "grin", A("48,0.3"));
+    tl.to("#cl-kid", { x: 380, duration: 0.8, ease: "power2.inOut" }, A("48,0.4"));
+    tl.to("#cl-kid", { y: -24, duration: 0.16, yoyo: true, repeat: 5 }, A("48,0.4"));
+    Rig.mouth(tl, "cn", "smile", "o", A("48,0.6"));
+    window.__timelines["close"] = tl;
+  </script>
+</template>

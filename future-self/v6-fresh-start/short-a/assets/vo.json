@@ -1,0 +1,50 @@
+[
+ {
+  "text": "Birthdays sent students to the gym. Except one.",
+  "mood": "excited",
+  "start": 0.2,
+  "end": 2.868
+ },
+ {
+  "text": "Researchers tracked every card swipe at a university gym. Almost twelve thousand students.",
+  "mood": "neutral",
+  "start": 3.318,
+  "end": 8.554
+ },
+ {
+  "text": "After most birthdays, students were about seven and a half percent more likely to work out.",
+  "mood": "curious",
+  "start": 8.904,
+  "end": 13.614
+ },
+ {
+  "text": "A new year of life. A fresh start.",
+  "mood": "warm",
+  "start": 13.963,
+  "end": 15.951
+ },
+ {
+  "text": "But after one birthday, gym visits went down.",
+  "mood": "shocked",
+  "start": 16.451,
+  "end": 19.092
+ },
+ {
+  "text": "Twenty-one.",
+  "mood": "firm",
+  "start": 19.492,
+  "end": 20.25
+ },
+ {
+  "text": "Their guess? That's when you can legally buy alcohol in the US. They admit it's speculation.",
+  "mood": "warm",
+  "start": 20.7,
+  "end": 26.188
+ },
+ {
+  "text": "So, your next birthday: fresh start, or one more excuse?",
+  "mood": "curious",
+  "start": 26.688,
+  "end": 30.006
+ }
+]
