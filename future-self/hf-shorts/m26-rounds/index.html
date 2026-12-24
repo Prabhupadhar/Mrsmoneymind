@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="voice.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>#root, html, body { background: #0c0c0c; }</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+  <svg id="art" class="clip" data-start="0" data-duration="15" viewBox="0 0 1080 1920">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121212"/><stop offset=".55" stop-color="#0c0c0c"/><stop offset="1" stop-color="#050505"/></linearGradient>
+      <radialGradient id="key" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e7c8" stop-opacity=".22"/><stop offset="1" stop-color="#f6e7c8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="red" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c0574a" stop-opacity=".25"/><stop offset="1" stop-color="#c0574a" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gold" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fff1c4"/><stop offset=".35" stop-color="#f0c25a"/><stop offset="1" stop-color="#9a6a14"/></radialGradient>
+      <radialGradient id="grey" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#b8b4ac"/><stop offset=".4" stop-color="#7d7a74"/><stop offset="1" stop-color="#3a3936"/></radialGradient>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0"/></filter>
+    </defs>
+    <rect width="1080" height="1920" fill="url(#bg)"/>
+    <g id="cam"><g id="scene"></g></g>
+    <rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+  </svg>
+</div>
+<script>
+
+window.__timelines = window.__timelines || {};
+// Illustration: New Year's Eve, 8 people (you + 7 friends), 5 rounds, $8 a drink. One pays every round: 8 x $8 x 5 = $320. One pays only for their own: $8 x 5 = $40. Starts with $400: $80 vs $360 left. The same 7 friends either way.
+var D = window.DUR, TL = 14.2, PAY = 12.5, GOLD = '#e8b54a', GREY = '#8d8a84', RED = '#c0574a', INK = '#f1ede4';
+function cl(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function sm(e0, e1, t) { var u = cl((t - e0) / (e1 - e0), 0, 1); return u * u * (3 - 2 * u); }
+function mix(a, b, u) { return a + (b - a) * u; }
+function usd(x) { return '$' + Math.round(x).toLocaleString('en-US'); }
+function usd100(x) { return '$' + (Math.round(x / 100) * 100).toLocaleString('en-US'); }
+function T(x, y, str, o) {
+  o = o || {};
+  return '<text x="' + (+x).toFixed(1) + '" y="' + (+y).toFixed(1) + '" text-anchor="' + (o.a || 'start') + '" font-family="' + (o.f || 'Inter') + '" font-weight="' + (o.w || 600) + '" font-size="' + (+(o.s || 30)).toFixed(0) + '" fill="' + (o.c || INK) + '"' +
+    (o.ls ? ' letter-spacing="' + o.ls + '"' : '') + (o.op != null ? ' opacity="' + cl(o.op, 0, 1).toFixed(2) + '"' : '') + (o.fl ? ' filter="url(#glow)"' : '') + '>' + str + '</text>';
+}
+// lane floor: key light on the gold lane (brightens at 11 s), a floor line and road dashes drifting left
+function ground(z, G, t) {
+  var s = '', sw = t * 140;
+  if (G) s += '<ellipse cx="300" cy="' + (z - 140) + '" rx="380" ry="230" fill="url(#key)" opacity="' + (.5 + .5 * sm(11, 11.6, t)).toFixed(2) + '"/>';
+  s += '<rect x="-20" y="' + (z + 2) + '" width="1120" height="3" fill="#2e2e2e"/>';
+  for (var k = -1; k < 9; k++) { var dx = ((k * 160 - sw) % 1280 + 1280) % 1280 - 100; s += '<rect x="' + dx.toFixed(1) + '" y="' + (z + 26) + '" width="70" height="5" rx="2" fill="#262626"/>'; }
+  return s;
+}
+// lane labels: name (+ right note), big line, small line; bg / sg grow a line at the twist
+function labels(z, G, o) {
+  var ly = z - 330, bg = o.bg || 0, sg = o.sg || 0, s = '';
+  s += T(60, ly, o.name, { s: 26, c: G ? GOLD : '#6d6d6d', ls: 5 });
+  if (o.right) s += T(1020, ly, o.right, { a: 'end', w: 500, s: 26, c: '#6a6a6a' });
+  s += T(60, ly + 48 + 6 * bg, o.big, { s: 40 + 12 * bg, c: o.bc || (G ? INK : '#bdb6a6') });
+  if (o.small) s += T(60, ly + 92 + 10 * bg + 8 * sg, o.small, { s: 28 + 10 * sg, c: o.sc || '#8a8a8a', w: o.sw || 600 });
+  return s;
+}
+function jar(x, z, lev, G, h) {
+  h = h || 190; var top = z - 10 - h, bot = z - 10, w = 72, wy = bot - lev * (bot - top - 16), g = '';
+  if (lev > 0) g += '<rect x="' + (x - w) + '" y="' + wy.toFixed(1) + '" width="' + 2 * w + '" height="' + (bot - wy).toFixed(1) + '" rx="10" fill="url(#gold)"' + (G ? ' filter="url(#glow)"' : '') + '/>';
+  g += '<path d="M' + (x - w - 5) + ',' + top + ' L' + (x - w - 5) + ',' + (bot - 14) + ' Q' + (x - w - 5) + ',' + (bot + 5) + ' ' + (x - w + 14) + ',' + (bot + 5) + ' L' + (x + w - 14) + ',' + (bot + 5) + ' Q' + (x + w + 5) + ',' + (bot + 5) + ' ' + (x + w + 5) + ',' + (bot - 14) + ' L' + (x + w + 5) + ',' + top + '" fill="none" stroke="' + (G ? GOLD : '#5a5a5a') + '" stroke-width="5"/>';
+  return g;
+}
+function card(x, y, col, op) {
+  return '<g opacity="' + (op == null ? 1 : op).toFixed(2) + '"><rect x="' + x + '" y="' + y + '" width="170" height="108" rx="12" fill="#262522" stroke="' + col + '" stroke-width="3"/>' +
+    '<rect x="' + x + '" y="' + (y + 20) + '" width="170" height="18" fill="#3a3936"/><rect x="' + (x + 18) + '" y="' + (y + 52) + '" width="32" height="24" rx="4" fill="#bfa25a"/>' +
+    '<rect x="' + (x + 18) + '" y="' + (y + 86) + '" width="90" height="7" rx="3" fill="#4a4844"/></g>';
+}
+// title (frame 0 hook), payoff line, tick, then the A/B question
+function head(t, H) {
+  var s = '', q = sm(PAY + .3, PAY + .8, t), p = sm(PAY, PAY + .5, t);
+  s += T(540, 560, H.tick, { a: 'middle', s: 30, c: '#bdb6a6', ls: 6, op: 1 - q });
+  s += T(540, 602, H.sub, { a: 'middle', w: 400, s: 22, c: '#6a6a6a', ls: 2, op: 1 - q });
+  if (q > 0) {
+    s += T(540, 552 + 10 * (1 - q), 'WHICH ONE ARE YOU?', { a: 'middle', s: 28, c: '#bdb6a6', ls: 6, op: q });
+    s += '<text x="540" y="' + (610 + 10 * (1 - q)).toFixed(1) + '" text-anchor="middle" font-family="Inter Display" font-weight="600" font-size="44" letter-spacing="2" opacity="' + q.toFixed(2) + '"><tspan fill="#a9a59c">' + H.qa + '</tspan><tspan fill="#6a6a6a" font-weight="300"> or </tspan><tspan fill="' + GOLD + '">' + H.qb + '?</tspan></text>';
+  }
+  s += T(540, 390, H.title, { a: 'middle', f: 'Inter Display', w: 300, s: H.ts || 58, c: INK, ls: 1 });
+  s += T(540, 468 + 14 * (1 - p), H.pay, { a: 'middle', f: 'Inter Display', w: 500, s: H.ps || 54, c: GOLD, ls: 1, op: p });
+  return s;
+}
+var RT = [.5, 2.2, 3.9, 5.6, 7.3], HR = ['8 PM', '9 PM', '10 PM', '11 PM', 'MIDNIGHT'];
+var LANES = [{ z: 1000, G: false, name: '“IT’S ON ME!”', cost: 64 }, { z: 1420, G: true, name: 'PAYS THEIR OWN', cost: 8 }];
+function glass(x, yb, lev, col, op) {
+  return '<g opacity="' + op.toFixed(2) + '"><path opacity="' + (lev > .06 ? 1 : 0) + '" d="M' + (x - 15 + 5 * (1 - lev)) + ',' + (yb - 4 - 42 * lev).toFixed(1) + ' L' + (x + 15 - 5 * (1 - lev)) + ',' + (yb - 4 - 42 * lev).toFixed(1) + ' L' + (x + 10) + ',' + (yb - 3) + ' L' + (x - 10) + ',' + (yb - 3) + ' Z" fill="' + col + '"/><path d="M' + (x - 18) + ',' + (yb - 54) + ' L' + (x - 12) + ',' + yb + ' L' + (x + 12) + ',' + yb + ' L' + (x + 18) + ',' + (yb - 54) + '" fill="none" stroke="#bdb6a6" stroke-width="3"/></g>';
+}
+function pal(x, yb, col, b) { return '<circle cx="' + x + '" cy="' + (yb - 82 + b).toFixed(1) + '" r="22" fill="' + col + '"/><path d="M' + (x - 25) + ',' + yb + ' L' + (x - 25) + ',' + (yb - 26 + b).toFixed(1) + ' Q' + (x - 25) + ',' + (yb - 54 + b).toFixed(1) + ' ' + x + ',' + (yb - 54 + b).toFixed(1) + ' Q' + (x + 25) + ',' + (yb - 54 + b).toFixed(1) + ' ' + (x + 25) + ',' + (yb - 26 + b).toFixed(1) + ' L' + (x + 25) + ',' + yb + ' Z" fill="' + col + '"/>'; }
+function build(t) {
+  var s = '', n = 0, tw = sm(9, 9.4, t), g11 = sm(11, 11.4, t), r = 0; RT.forEach(function (q) { n += sm(q, q + .4, t); if (t >= q) r++; });
+  if (t > 7.3 && t < 9) for (var f = 0; f < 3; f++) { var q = cl((t - 7.35 - f * .3) / .9, 0, 1), fx = 240 + f * 300; if (q > 0 && q < 1) for (var a = 0; a < 12; a++) { var an = a * Math.PI / 6; s += '<circle cx="' + (fx + 95 * Math.sqrt(q) * Math.cos(an)).toFixed(1) + '" cy="' + (190 + 95 * Math.sqrt(q) * Math.sin(an) + 40 * q * q).toFixed(1) + '" r="4.5" fill="' + GOLD + '" opacity="' + (1 - q).toFixed(2) + '"/>'; } }
+  for (var L = 0; L < 2; L++) {
+    var C = LANES[L], z = C.z, G = C.G, sp = C.cost * n;
+    s += ground(z, G, t) + jar(160, z, (400 - sp) / 400, G, 180);
+    // the payer (left, bright) and the same 7 friends behind a table
+    for (var k = 0; k < 8; k++) { var x = 400 + k * 84; s += pal(x, z - 70, k === 0 ? (G ? GOLD : '#d8d2c4') : '#5c5952', 4 * Math.sin(t * 3 + k * 1.3)); }
+    s += '<rect x="356" y="' + (z - 72) + '" width="694" height="14" rx="5" fill="#3b3833"/><rect x="400" y="' + (z - 58) + '" width="12" height="58" fill="#2a2825"/><rect x="976" y="' + (z - 58) + '" width="12" height="58" fill="#2a2825"/>';
+    var lv = 1; if (r > 0) lv = r === 5 && t > 8.6 ? 0 : 1 - sm(RT[r - 1] + .6, RT[r - 1] + 1.6, t) * .95;
+    for (k = 0; k < 8; k++) s += glass(400 + k * 84 + 42, z - 72, r > 0 ? lv : 0, !G ? RED : k === 0 ? GOLD : '#7d7a74', 1);
+    RT.forEach(function (q) { var e = cl((t - q) / .7, 0, 1); if (e > 0 && e < 1) s += T(mix(190, 400, e), z - 150 - 40 * Math.sin(Math.PI * e), '−$' + C.cost, { a: 'middle', s: G ? 32 : 44, c: G ? '#bdb6a6' : '#e07a6c', w: 700, op: Math.min(1, 5 * (1 - e)) }); });
+    s += labels(z, G, { name: C.name, right: G ? '$8 a round' : '$64 a round', big: 'spent ' + usd(sp), bg: G ? 0 : tw, bc: !G && tw > 0 ? RED : null, small: t < 11 ? 'has left ' + usd(400 - sp) : 'friends on Jan 1: 7', sc: t < 11 ? '#8a8a8a' : G ? GOLD : '#bdb6a6', sg: g11 * .8 });
+  }
+  return s + head(t, { tick: t < 9 ? HR[Math.max(0, r - 1)] : 'JANUARY 1', sub: '8 people, 5 rounds, $8 a drink · illustration', title: 'New Year’s Eve: “It’s on me!”', ts: 56, pay: '$320 vs $40. Same 7 friends.', qa: 'TREAT', qb: 'SPLIT' });
+}
+function draw(t) {
+  var u = sm(TL, D, t), s = build(t);
+  if (u > 0) s += '<g opacity="' + u.toFixed(3) + '"><rect x="-200" y="-200" width="1480" height="2320" fill="#0e0e0e"/>' + build(0) + '</g>';
+  document.getElementById("scene").innerHTML = s;
+  var z = 1 + .04 * (Math.min(t, TL) / TL) * (1 - u); document.getElementById("cam").setAttribute("transform", "translate(" + (540 - 540 * z).toFixed(1) + "," + (1000 - 1000 * z).toFixed(1) + ") scale(" + z.toFixed(4) + ")");
+}
+var tl = gsap.timeline({ paused: true }), clock = { t: 0 };
+tl.to(clock, { t: D, duration: D, ease: "none", onUpdate: function () { draw(clock.t); } }, 0);
+draw(0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
