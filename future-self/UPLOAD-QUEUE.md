@@ -42,10 +42,10 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Tue 22 Dec | 18. Your brain has a price alarm | m17-phone (15 s) | |
 | Wed 23 Dec | 19. $4,000 up front. Their students scored HIGHER. | m18-eggs (15 s) | |
 | Thu 24 Dec | 20. A woman's photo. Men borrowed like rates DROPPED. | m19-cooking (15 s) | |
-| Fri 25 Dec | 21. Money day: full plates. Day 30: up to -15%. | m20 | |
-| Sat 26 Dec | 22. One do-not-disturb box. Donations: -30%. | m21 | |
-| Sun 27 Dec | 23. Biggest bonus. WORST results. | m22 | |
-| Mon 28 Dec - Thu 21 Jan | `DECEMBER-UPLOADS.md` entries 1-25, one a day in order (dates there) | m23 onward |A: **scheduled in Studio** (owner, 4 Dec) |
+| Fri 25 Dec | 21. Money day: full plates. Day 30: up to -15%. | m20-giftcards (15 s) | |
+| Sat 26 Dec | 22. One do-not-disturb box. Donations: -30%. | m21-returns (15 s) | |
+| Sun 27 Dec | 23. Biggest bonus. WORST results. | m22-atm (15 s) | |
+| Mon 28 Dec - Thu 21 Jan | `DECEMBER-UPLOADS.md` entries 1-25, one a day in order (dates there) | Mon 28 m23-carloan, Tue 29 m24-shoes, Wed 30 m25-savings, Thu 31 m26-rounds (all 15 s); m27 onward from Fri 1 Jan | A: **scheduled in Studio** (owner, 4 Dec) |
 
 **Long video slot (16:00 IST):** Wed 30 Dec long video v6 "The Fresh Start Effect", then its two Shorts Thu 31 Dec and Fri 1 Jan at 16:00 (see Part 4 at the bottom). Status: built, not scheduled yet.
 
@@ -503,6 +503,83 @@ Illustration only: takeout at $20 a dinner and home cooking at $5 a meal; 7 take
 
 #money #cooking #shorts
 **Tags:** takeout, cooking at home, food budget, saving money, money habits
+
+## Fri 25 Dec, 18:00: m20-giftcards (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m20-giftcards/m20-giftcards.mp4
+**Title:** $200 in gift cards. Free? They cost one of them $140. #money
+**Description:**
+Same four $50 gift cards, same $200 of their own cash. One spends "just a bit more" with every card: $35 extra, four times. One buys only what the card covers. Out of pocket: $140 vs $0. Which one are you? EXTRA or EXACT? Send this to someone who just got a gift card.
+
+Illustration only: four $50 gift cards; $85 spent with each card ($35 of own cash x 4 = $140, so $60 of $200 left) vs $50 spent with each card ($0 of own cash). Not financial advice.
+
+#money #giftcards #shorts
+**Tags:** gift cards, holiday money, impulse spending, saving money, money habits
+
+## Sat 26 Dec, 18:00: m21-returns (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m21-returns/m21-returns.mp4
+**Title:** Gifts that don't fit? Day 31: $0 vs $260 back. #money
+**Description:**
+Same six gifts that don't fit. One says "maybe later" and leaves them in the closet. One returns them one by one. Then the 30-day window closes: $0 vs $260 back. Which one are you? LATER or RETURN? Send this to someone with a gift still in the bag.
+
+Illustration only: six gifts ($40, $55, $30, $65, $25 and $45 = $260) and a 30-day return window with full refunds. Real return rules vary, and some shops give store credit. Not financial advice.
+
+#money #christmas #shorts
+**Tags:** returning gifts, holiday returns, procrastination, saving money, money habits
+
+## Sun 27 Dec, 18:00: m22-atm (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m22-atm/m22-atm.mp4
+**Title:** It's only a $5 fee, right? 1 year: $520. #money
+**Description:**
+Same cash, twice a week. One uses the nearest ATM and pays a $5 fee every time. One walks to their own bank's ATM and pays nothing. One year later: $520 in fees vs $0. Which one are you? CLOSEST or WALK? Send this to someone who always says "it's only $5".
+
+Illustration only: two withdrawals a week for 52 weeks (104) with a $5 fee each time ($520) vs a no-fee ATM. Real fees vary by bank and country. Not financial advice.
+
+#money #fees #shorts
+**Tags:** ATM fees, bank fees, small expenses, saving money, money habits
+
+## Mon 28 Dec, 18:00: m23-carloan (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m23-carloan/m23-carloan.mp4
+**Title:** Lower payment. Better deal? It cost $3,357 more. #money
+**Description:**
+Same $25,000 car loan, same 8% rate. One picks the low payment: $438 a month for 6 years. One picks the high payment: $783 a month for 3 years. Interest paid: $6,560 vs $3,203. Which one are you? LOW or SHORT? Send this to someone shopping for a car.
+
+Illustration only: a $25,000 loan at 8% a year with fixed monthly payments, 72 months vs 36 months; interest $6,560 vs $3,203, a difference of $3,357. Real rates vary, and shorter loans need more room in the monthly budget. Not financial advice.
+
+#money #carloan #shorts
+**Tags:** car loan, monthly payment, loan interest, debt, money habits
+
+## Tue 29 Dec, 18:00: m24-shoes (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m24-shoes/m24-shoes.mp4
+**Title:** $40 shoes, or $160 shoes? 5 years: $400 vs $160. #money
+**Description:**
+One buys the cheap pair, and buys it again every time it falls apart. One buys the good pair once. Five years later: 10 pairs vs 1, and $400 vs $160 spent. Which one are you? CHEAP or GOOD? Send this to someone whose shoes are already falling apart.
+
+Illustration only: $40 shoes that last 6 months (10 pairs in 5 years = $400) vs $160 shoes that last 5 years. A higher price doesn't always mean longer-lasting shoes. Not financial advice.
+
+#money #shopping #shorts
+**Tags:** cost per use, buy it for life, cheap vs quality, saving money, money habits
+
+## Wed 30 Dec, 18:00: m25-savings (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m25-savings/m25-savings.mp4
+**Title:** Is your money asleep? 10 years: +$10 vs +$4,802. #money
+**Description:**
+Same $10,000, never touched. One leaves it in an old account that pays 0.01% a year. One moves it to an account that pays 4%. Ten years later: $10,010 vs $14,802. Which one are you? ASLEEP or WORKING? Send this to someone who has never checked their savings rate.
+
+Illustration only: $10,000 for 10 years with interest added once a year, at a fixed 0.01% vs a fixed 4%. Real rates change over time; taxes and inflation are not counted. Not financial advice.
+
+#money #savings #shorts
+**Tags:** savings account, interest rate, compound interest, saving money, money habits
+
+## Thu 31 Dec, 18:00: m26-rounds (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m26-rounds/m26-rounds.mp4
+**Title:** New Year's Eve: "It's on me!" $320 vs $40. #money #newyear
+**Description:**
+Same party, same 7 friends. One says "it's on me!" for every round. One pays for their own. By midnight: $320 vs $40 spent. On January 1, both still have the same 7 friends. Which one are you? TREAT or SPLIT? Send this to the friend who always grabs the bill.
+
+Illustration only: 8 people, 5 rounds, $8 a drink ($64 a round, $320 in total) vs $8 a round ($40 in total), starting with $400. Not financial advice.
+
+#money #newyear #shorts
+**Tags:** new years eve, splitting the bill, social pressure spending, saving money, money habits
 
 ---
 # Part 4: long video v6 and its two Shorts (16:00 IST)
