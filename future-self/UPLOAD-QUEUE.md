@@ -45,9 +45,10 @@ nothing posts twice. Mark each row **done** here once it is scheduled in Studio.
 | Fri 25 Dec | 21. Money day: full plates. Day 30: up to -15%. | m20-giftcards (15 s) | |
 | Sat 26 Dec | 22. One do-not-disturb box. Donations: -30%. | m21-returns (15 s) | |
 | Sun 27 Dec | 23. Biggest bonus. WORST results. | m22-atm (15 s) | |
-| Mon 28 Dec - Thu 21 Jan | `DECEMBER-UPLOADS.md` entries 1-25, one a day in order (dates there) | Mon 28 m23-carloan, Tue 29 m24-shoes, Wed 30 m25-savings, Thu 31 m26-rounds (all 15 s); m27 onward from Fri 1 Jan | A: **scheduled in Studio** (owner, 4 Dec) |
+| Mon 28 Dec - Thu 21 Jan | `DECEMBER-UPLOADS.md` entries 1-25, one a day in order (dates there) | Mon 28 m23-carloan, Tue 29 m24-shoes, Wed 30 m25-savings, Thu 31 m26-rounds, Fri 1 Jan m27-dollar, Sat 2 m28-storage, Sun 3 m29-renttoown, Mon 4 m30-mortgage, Tue 5 m31-renewal, Wed 6 m32-latefees, Thu 7 m33-tools (all 15 s); m34 onward from Fri 8 Jan | A: **scheduled in Studio** (owner, 4 Dec) |
 
 **Long video slot (16:00 IST):** Wed 30 Dec long video v6 "The Fresh Start Effect", then its two Shorts Thu 31 Dec and Fri 1 Jan at 16:00 (see Part 4 at the bottom). Status: built, not scheduled yet.
+Wed 13 Jan long video v7 "Why Your Old Stuff Feels Worth More Than It Is", then its two Shorts Thu 14 Jan and Fri 15 Jan at 16:00 (Part 5 at the bottom). Status: built, not scheduled yet.
 
 The Metricool drafts for 7 and 8 Dec ("$45 in fees", "Show the minimum") are the same videos as
 `DECEMBER-UPLOADS.md` entries 1 and 2, so they are not repeated here.
@@ -581,6 +582,83 @@ Illustration only: 8 people, 5 rounds, $8 a drink ($64 a round, $320 in total) v
 #money #newyear #shorts
 **Tags:** new years eve, splitting the bill, social pressure spending, saving money, money habits
 
+## Fri 1 Jan, 18:00: m27-dollar (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m27-dollar/m27-dollar.mp4
+**Title:** $1 this week, $2 next week. 1 year: $0 vs $1,378. #money
+**Description:**
+Week 1: put away $1. Week 2: $2. Week 3: $3. One says "I'll start later". One starts this week and adds $1 more every week. After 52 weeks: $0 vs $1,378. Which one are you? LATER or THIS WEEK? Send this to someone you want to do it with.
+
+Illustration only: $1 in week 1 rising by $1 a week to $52 in week 52 adds up to $1,378; no interest counted. The last weeks are the hardest ($50, $51, $52). Not financial advice.
+
+#money #savingmoney #shorts
+**Tags:** 52 week challenge, saving money, new year savings, money challenge, money habits
+
+## Sat 2 Jan, 18:00: m28-storage (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m28-storage/m28-storage.mp4
+**Title:** Store it, or sell it? 3 years: -$4,320 vs +$800. #money
+**Description:**
+Same boxes, worth $800. One pays $120 a month to keep them in storage. One sells them in month 1. Three years later: $4,320 paid vs $800 in hand. Which one are you? STORE or SELL? Send this to someone with a storage unit.
+
+Illustration only: a $120 a month storage unit for 36 months ($4,320) holding things that would sell for $800. Prices vary, and some things are worth keeping. Not financial advice.
+
+#money #declutter #shorts
+**Tags:** storage unit, declutter, selling stuff, saving money, money habits
+
+## Sun 3 Jan, 18:00: m29-renttoown (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m29-renttoown/m29-renttoown.mp4
+**Title:** TV today, or in 25 weeks? Same TV: $1,560 vs $500. #money
+**Description:**
+Same TV, same $20 a week. One takes it home today on rent-to-own and pays for 78 weeks. One saves for 25 weeks, then buys it. Total: $1,560 vs $500. Which one are you? TODAY or WAIT? Send this to someone who hates waiting.
+
+Illustration only: rent-to-own at $20 a week for 78 weeks ($1,560) vs a $500 cash price; the saver keeps putting away $20 a week and has $1,060 left. Real contracts vary. Not financial advice.
+
+#money #debt #shorts
+**Tags:** rent to own, buy now pay later, saving money, impulse buying, money habits
+
+## Mon 4 Jan, 18:00: m30-mortgage (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m30-mortgage/m30-mortgage.mp4
+**Title:** $150 extra on the mortgage? 5 years sooner. #money
+**Description:**
+Same $300,000 home loan, same 6% rate. One pays the regular $1,799 a month. One adds $150. The second is done in 24 years 7 months instead of 30, and pays $73,708 less interest. Which one are you? REGULAR or EXTRA? Send this to someone with a mortgage.
+
+Illustration only: $300,000 over 30 years at a fixed 6%, interest $347,515 vs $273,807 with $150 extra every month from the start. Some loans charge for early repayment, and other uses of the money may suit you better. Not financial advice.
+
+#money #mortgage #shorts
+**Tags:** mortgage, extra payment, pay off mortgage early, loan interest, money habits
+
+## Tue 5 Jan, 18:00: m31-renewal (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m31-renewal/m31-renewal.mp4
+**Title:** Auto-renew, or shop around? 5 years: $7,326 vs $6,000. #money
+**Description:**
+Same car, same insurance. One lets it auto-renew while the price climbs 10% a year. One compares every year and keeps paying $1,200. Five years later: $7,326 vs $6,000. Which one are you? RENEW or COMPARE? Send this to someone who never checks the renewal price.
+
+Illustration only: $1,200 a year rising 10% at every renewal vs staying at $1,200. Real prices vary, and comparing does not always find a lower one. Not financial advice.
+
+#money #insurance #shorts
+**Tags:** car insurance, auto renewal, compare prices, saving money, money habits
+
+## Wed 6 Jan, 18:00: m32-latefees (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m32-latefees/m32-latefees.mp4
+**Title:** Forgot a bill again? 1 year: $360 vs $0. #money
+**Description:**
+One says "I'll pay it later" and forgets one bill a month: $30 late fee, every time. One turned on autopay. A year later: $360 vs $0 in late fees. Which one are you? LATER or AUTOPAY? Send this to the friend who always forgets.
+
+Illustration only: one $30 late fee a month for 12 months = $360. Fees vary; with autopay, keep enough in the account and still check your bills. Not financial advice.
+
+#money #bills #shorts
+**Tags:** late fees, autopay, paying bills, saving money, money habits
+
+## Thu 7 Jan, 18:00: m33-tools (15 s)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/hf-shorts/m33-tools/m33-tools.mp4
+**Title:** Buy the tool, or borrow it? 6 jobs: $480 vs $15. #money
+**Description:**
+Six small jobs at home. One buys an $80 tool for each and uses it once. One borrows from the neighbor and says thanks with a $15 pizza. Total: $480 vs $15. Which one are you? BUY or BORROW? Send this to your neighbor.
+
+Illustration only: six tools at $80 each, each used once, vs borrowing them and one $15 pizza. If you use a tool often, buying can make sense. Not financial advice.
+
+#money #diy #shorts
+**Tags:** borrow or buy, tools, neighbors, saving money, money habits
+
 ---
 # Part 4: long video v6 and its two Shorts (16:00 IST)
 Full kit, sources and fact notes: `v6-fresh-start/UPLOAD-KIT.md`, `v6-fresh-start/FACTS.md`. Set each Short's Related video to the long video.
@@ -625,3 +703,50 @@ At a US university gym, 11,912 students' card swipes were tracked. After most bi
 **Description:**
 Across 66,062 commitment contracts on stickK, new goals jumped 145% at the start of a new year and 63% at the start of every week. Career, learning and money goals followed the same calendar. The catch: the data shows when people start, not whether they finish. Start today, or wait for Monday? Comment A or B. Full video on the channel. Source: Dai, Milkman & Riis (2014), Management Science. #newyearsresolution #goals #psychology #money
 **Tags:** psychology of money, fresh start effect, new year resolutions, goal setting
+
+---
+# Part 5: long video v7 and its two Shorts (16:00 IST)
+Full kit, sources and fact notes: `v7-your-stuff/UPLOAD-KIT.md`, `v7-your-stuff/FACTS.md`. Set each Short's Related video to the long video.
+
+## Long video: Wed 13 Jan, 16:00 (not a Short)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/v7-your-stuff/film/renders/your-stuff-v1.mp4
+**Thumbnails (Test & Compare):** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/v7-your-stuff/thumbnail-a-1280x720.png and https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/v7-your-stuff/thumbnail-b-1280x720.png
+**Title:** Why Your Old Stuff Feels Worth More Than It Is
+**Description:**
+You want $200 for your old bike. Your neighbor offers $80. Maybe neither of you is lying. In a famous 1990 experiment, half a class was handed a free coffee mug. The typical owner wanted $5.25 for it, and the typical buyer offered $2.75 or less. Eleven trades were expected; four, one, two and two happened. In another test, sellers wanted $7.12 for a mug that people choosing between a mug and cash valued at $3.12. Then the honest part: these were students and cheap goods, and a 2003 study at a sports card show found that people who trade a lot barely show the effect. Plus three ways to price your own stuff fairly.
+
+0:00 Your $200 bike
+0:24 The mug market
+1:07 Who's the weird one?
+1:41 Mug or chocolate?
+2:07 The pull of "mine"
+2:32 Fact check
+3:10 Three moves
+3:35 Back to the bike
+
+Sources
+- Kahneman, D., Knetsch, J. L. & Thaler, R. H. (1990). Experimental Tests of the Endowment Effect and the Coase Theorem. Journal of Political Economy 98(6): 1325-1348. https://doi.org/10.1086/261737
+- Knetsch, J. L. (1989). The Endowment Effect and Evidence of Nonreversible Indifference Curves. American Economic Review 79: 1277-1284 (as reported in the 1990 paper).
+- List, J. A. (2003). Does Market Experience Eliminate Market Anomalies? Quarterly Journal of Economics 118(1): 41-71.
+
+The bike is a made-up example. Mrs. Money Mind explains the psychology behind everyday money decisions.
+Subscribe for a new animated story every week.
+
+This video is for education only, not financial advice.
+
+#psychology #money #endowmenteffect
+**Tags:** endowment effect, loss aversion, Kahneman, Thaler, behavioral economics, psychology of money, selling used stuff, how to price used items, why we overvalue our things, declutter, mug experiment, money psychology, decision making, cognitive bias, free trial
+
+## Thu 14 Jan, 16:00: v7a (long-video Short)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/shorts/renders/v7-short1-mug-or-chocolate.mp4
+**Title:** Mug or chocolate? Whatever came first WON. #psychology #money
+**Description:**
+Researchers gave one class a coffee mug and offered to swap it for a Swiss chocolate bar: 89% kept the mug. Another class got the chocolate first: only 10% went for the mug. Same two things. What are you keeping? Comment A or B. Full video on the channel. Source: Knetsch (1989), reported in Kahneman, Knetsch & Thaler (1990), Journal of Political Economy. #endowmenteffect #psychology #money
+**Tags:** psychology of money, endowment effect, loss aversion, behavioral economics
+
+## Fri 15 Jan, 16:00: v7b (long-video Short)
+**Video:** https://raw.githubusercontent.com/Prabhupadhar/Mrsmoneymind/claude/loving-turing-6gvkvm/future-self/shorts/renders/v7-short2-swap-your-gift.mp4
+**Title:** Swap your free gift? 3 of 44 said yes. #psychology #money
+**Description:**
+At a sports card show, visitors got a free collectible and could swap it for another one. Of those who rarely trade, 3 of 44 swapped. Of those who trade 6 or more times a month, 14 of 30 did. Your old stuff: sell it or keep it? Comment A or B. Full video on the channel. Source: List (2003), Quarterly Journal of Economics. #endowmenteffect #psychology #money
+**Tags:** psychology of money, endowment effect, decluttering, behavioral economics
