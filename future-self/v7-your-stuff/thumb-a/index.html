@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280, height=720" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/rig.js"></script>
+    <style>
+      @font-face { font-family: "Hand"; src: url("assets/fonts/PatrickHand-Regular.ttf"); }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1280px; height: 720px; overflow: hidden; background: #111c4c; }
+      #root { width: 100%; height: 100%; position: relative; }
+      #art { position: absolute; inset: 0; }
+      .rk { stroke: #0d0f22; stroke-linecap: round; stroke-linejoin: round; }
+      .big { font-family: Hand; stroke: #0d0f22; stroke-width: 18px; paint-order: stroke; stroke-linejoin: round; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1280" data-height="720">
+      <svg id="art" class="clip" data-start="0" data-duration="1" viewBox="0 0 1280 720" data-layout-allow-overflow>
+        <defs>
+          <radialGradient id="bg" cx="0.7" cy="0.6" r="0.8"><stop offset="0" stop-color="#2d4fa8"/><stop offset="1" stop-color="#0b1236"/></radialGradient>
+          <radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity="0.85"/><stop offset="0.5" stop-color="#ff8a2a" stop-opacity="0.35"/><stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1280" height="720" fill="url(#bg)"/>
+        <circle cx="650" cy="450" r="330" fill="url(#glow)"/><g transform="translate(620,470) rotate(0) scale(1.75)"><g ><path class="rk" d="M70,-50 C150,-60 150,60 66,50" fill="none" stroke-width="34"/><path d="M70,-50 C150,-60 150,60 66,50" fill="none" stroke="#ff8a2a" stroke-width="16"/><path class="rk" d="M-80,-90 L80,-90 L72,84 Q70,100 52,100 L-52,100 Q-70,100 -72,84 Z" fill="#ff8a2a" stroke-width="10"/><ellipse class="rk" cx="0" cy="-90" rx="80" ry="18" fill="#7a3a12" stroke-width="8"/></g></g><g transform="translate(220,560) scale(0.62)"><g id="tkw"><g id="tkb"><g data-rig="kid" data-p="tk" data-o='{"mouth": "grin", "brows": "up", "look": [70, -20]}'></g></g></g></g><g transform="translate(1075,570) scale(0.58)"><g id="tnw"><g id="tnb"><g data-rig="nb" data-p="tn" data-o='{"mouth": "o", "brows": "worry", "look": [-80, 0]}'></g></g></g></g><text x="330" y="160" text-anchor="middle" class="big" style="font-size:170px;fill:#ffb35c">“$7!”</text><text x="950" y="160" text-anchor="middle" class="big" style="font-size:170px;fill:#9fe3ff">“$3?”</text>
+      </svg>
+    </div>
+    <script>
+      Rig.fill();
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

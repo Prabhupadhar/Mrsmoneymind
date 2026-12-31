@@ -87,7 +87,7 @@ paper after reading it in full: if it does not, rewrite the hook to what the pap
 | H14 | Dilemma | "Drive 20 minutes to save $5? Depends on the price." | People drove to save $5 on a cheap item, not on an expensive one | Tversky & Kahneman 1981, Science | used: P10 |
 | H15 | Science-honest | "Scientists repeated a famous happiness study. Awkward." | The $5 experiment's replications were mixed: real effect, smaller than headlines | Aknin et al. 2020 JPSP; Kim et al. 2022 PLoS ONE | verified |
 | H16 | Contrarian | "Checking your investments made them poorer." | Frequent feedback made people take less risk and earn less | Thaler, Tversky, Kahneman & Schwartz 1997, QJE | to verify |
-| H17 | Gift | "Give someone a mug. Its price doubles." | Endowment effect: owners asked about twice what buyers offered | Kahneman, Knetsch & Thaler 1990, JPE | to verify |
+| H17 | Gift | "Give someone a mug. Its price doubles." | Endowment effect: owners asked about twice what buyers offered | Kahneman, Knetsch & Thaler 1990, JPE | used: P04, and long video v7 (read in full) |
 | H18 | Shocking number | "Men traded 45% more. It cost them." | Overconfidence: more trading, lower net returns | Barber & Odean 2001, QJE | to verify |
 | H19 | Story | "They paid full price. So they sat through it." | Full-price season-ticket buyers went to more plays: sunk cost | Arkes & Blumer 1985, OBHDP | to verify |
 | H20 | Quiz | "Only 1 in 3 get these 3 money questions right." | The 'Big Three' financial literacy questions (interest, inflation, diversification) | Lusardi & Mitchell 2011 / 2014, JEL | used: h07-quiz |
@@ -146,7 +146,7 @@ When fewer than 10 items are left, add 10 new ideas from peer-reviewed money-psy
 |---|---|---|---|
 | 2026-12-09 | Buy Time, Not Things | Whillans et al. 2017 (+ Lok & Dunn 2022, Whillans & West 2022 in the fact check) | scheduled 2026-12-09 16:00 (`v5-buy-time/`); Shorts v5a 10 Dec, v5b 11 Dec 16:00 |
 | 2026-12-30 | Why January 1st Actually Gets You Started (Every Monday Does Too) (retitled: the paper shows when people start, not whether they succeed) | Dai, Milkman & Riis 2014 (read in full) | built 2026-12-17 (`v6-fresh-start/`), in UPLOAD-QUEUE Part 4 for 30 Dec 16:00; Shorts v6a 31 Dec, v6b 1 Jan 16:00 |
-| 2027-01-13 | Why You Can't Sell Your Old Stuff | Kahneman, Knetsch & Thaler 1990 | to verify |
+| 2027-01-13 | Why Your Old Stuff Feels Worth More Than It Is (retitled: owners could sell, they just asked for more) | Kahneman, Knetsch & Thaler 1990; List 2003 in the fact check (both read in full) | built 2026-12-31 (`v7-your-stuff/`), in UPLOAD-QUEUE Part 5 for 13 Jan 16:00; Shorts v7a 14 Jan, v7b 15 Jan 16:00 |
 | 2027-01-27 | You Paid, So You Suffer | Arkes & Blumer 1985 | to verify |
 | 2027-02-10 | Trips Beat Things | Van Boven & Gilovich 2003; Kumar et al. 2014 | to verify |
 | 2027-02-24 | Do Lottery Winners Get Happier? | Lindqvist, Östling & Cesarini 2020 | to verify |

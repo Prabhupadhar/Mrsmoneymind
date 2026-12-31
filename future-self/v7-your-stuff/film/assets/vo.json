@@ -1,0 +1,296 @@
+[
+ {
+  "text": "Okay. Quick one.",
+  "mood": "curious",
+  "start": 0.3,
+  "end": 1.435
+ },
+ {
+  "text": "You're selling your old bike online. What's it worth?",
+  "mood": "curious",
+  "start": 1.785,
+  "end": 4.432
+ },
+ {
+  "text": "Two hundred dollars, easy. It's a great bike.",
+  "mood": "excited",
+  "start": 4.882,
+  "end": 7.451
+ },
+ {
+  "text": "Your neighbor looks at it. And offers you eighty.",
+  "mood": "firm",
+  "start": 7.951,
+  "end": 10.501
+ },
+ {
+  "text": "You're insulted. He thinks you're crazy.",
+  "mood": "neutral",
+  "start": 10.901,
+  "end": 12.951
+ },
+ {
+  "text": "But here's the strange part: maybe neither of you is lying.",
+  "mood": "shocked",
+  "start": 13.451,
+  "end": 16.653
+ },
+ {
+  "text": "In one famous experiment, all it took was a free coffee mug.",
+  "mood": "curious",
+  "start": 17.103,
+  "end": 20.706
+ },
+ {
+  "text": "Let's talk about why your own stuff feels worth more.",
+  "mood": "warm",
+  "start": 21.156,
+  "end": 24.044
+ },
+ {
+  "text": "Nineteen ninety. Three researchers publish a very simple experiment. With coffee mugs.",
+  "mood": "neutral",
+  "start": 25.244,
+  "end": 30.584
+ },
+ {
+  "text": "In one class at Cornell, every other student got a mug, to keep. Six dollars at the campus bookstore.",
+  "mood": "neutral",
+  "start": 31.034,
+  "end": 37.142
+ },
+ {
+  "text": "The others got a good look, and a chance to buy one with their own money.",
+  "mood": "curious",
+  "start": 37.542,
+  "end": 41.205
+ },
+ {
+  "text": "Then everyone filled in a form. At this price, would you sell? At this price, would you buy?",
+  "mood": "neutral",
+  "start": 41.655,
+  "end": 46.652
+ },
+ {
+  "text": "Now, who got a mug was just a matter of where you sat. So about half the mugs should change hands.",
+  "mood": "firm",
+  "start": 47.102,
+  "end": 52.661
+ },
+ {
+  "text": "Eleven trades expected. They got four. Then one. Then two. Then two.",
+  "mood": "shocked",
+  "start": 53.161,
+  "end": 57.772
+ },
+ {
+  "text": "The typical owner wanted five twenty-five. The typical buyer? Two seventy-five, or less. For the same mug.",
+  "mood": "excited",
+  "start": 58.272,
+  "end": 64.759
+ },
+ {
+  "text": "And four rounds of practice didn't close the gap.",
+  "mood": "firm",
+  "start": 65.209,
+  "end": 67.637
+ },
+ {
+  "text": "So who's the weird one here? The seller, or the buyer?",
+  "mood": "curious",
+  "start": 68.837,
+  "end": 71.652
+ },
+ {
+  "text": "They tested that too. Seventy-seven students, three groups.",
+  "mood": "neutral",
+  "start": 72.102,
+  "end": 75.35
+ },
+ {
+  "text": "Sellers got a mug, and named their price. Buyers could buy one.",
+  "mood": "neutral",
+  "start": 75.75,
+  "end": 79.404
+ },
+ {
+  "text": "And the third group, the choosers, got a simple choice: a mug, or cash?",
+  "mood": "curious",
+  "start": 79.804,
+  "end": 83.715
+ },
+ {
+  "text": "Think about it. Sellers and choosers face the same decision. Go home with a mug, or go home with money.",
+  "mood": "firm",
+  "start": 84.215,
+  "end": 90.33
+ },
+ {
+  "text": "Buyers: two eighty-seven. Choosers: three twelve.",
+  "mood": "neutral",
+  "start": 90.83,
+  "end": 93.926
+ },
+ {
+  "text": "Sellers? Seven dollars and twelve cents.",
+  "mood": "shocked",
+  "start": 94.426,
+  "end": 96.794
+ },
+ {
+  "text": "So buyers weren't being cheap. Owners just didn't want to let go.",
+  "mood": "warm",
+  "start": 97.294,
+  "end": 101.13
+ },
+ {
+  "text": "Maybe you're thinking: fine, but that's about money. So take the money out.",
+  "mood": "curious",
+  "start": 102.33,
+  "end": 106.186
+ },
+ {
+  "text": "Another study gave one class a mug, then offered to swap it for a Swiss chocolate bar. Eighty-nine percent stuck with the mug.",
+  "mood": "neutral",
+  "start": 106.636,
+  "end": 113.925
+ },
+ {
+  "text": "A second class got the chocolate first. Now only ten percent went for the mug.",
+  "mood": "shocked",
+  "start": 114.425,
+  "end": 118.859
+ },
+ {
+  "text": "And a class that could simply pick? Fifty-six percent took the mug.",
+  "mood": "neutral",
+  "start": 119.309,
+  "end": 122.979
+ },
+ {
+  "text": "Same two things. Most people just kept whatever they were handed first.",
+  "mood": "firm",
+  "start": 123.429,
+  "end": 127.43
+ },
+ {
+  "text": "Why? The researchers' answer is loss aversion. Giving something up weighs more than getting it.",
+  "mood": "curious",
+  "start": 128.63,
+  "end": 133.852
+ },
+ {
+  "text": "To your neighbor, the bike is a nice extra. To you, it's a loss.",
+  "mood": "warm",
+  "start": 134.302,
+  "end": 138.006
+ },
+ {
+  "text": "And it was instant. You don't need years of memories. It just has to be yours.",
+  "mood": "whisper",
+  "start": 138.456,
+  "end": 145.704
+ },
+ {
+  "text": "When they traded tokens, worth a fixed amount of cash, the gap disappeared. Nobody falls in love with a token.",
+  "mood": "excited",
+  "start": 146.204,
+  "end": 152.523
+ },
+ {
+  "text": "Now, honesty time.",
+  "mood": "warm",
+  "start": 153.623,
+  "end": 155.02
+ },
+ {
+  "text": "These were mostly students, with mugs, pens and chocolate. Not houses. Not bikes.",
+  "mood": "firm",
+  "start": 155.42,
+  "end": 160.566
+ },
+ {
+  "text": "And the researchers doubted that experience would fix it. That part has been challenged.",
+  "mood": "neutral",
+  "start": 161.016,
+  "end": 165.744
+ },
+ {
+  "text": "In a study from two thousand three, an economist gave out collectibles at a sports card show, then offered a swap.",
+  "mood": "neutral",
+  "start": 166.194,
+  "end": 172.889
+ },
+ {
+  "text": "Visitors who rarely traded? Three out of forty-four swapped. Frequent traders? Fourteen out of thirty.",
+  "mood": "shocked",
+  "start": 173.339,
+  "end": 179.451
+ },
+ {
+  "text": "For the experienced ones, he couldn't detect the effect anymore.",
+  "mood": "firm",
+  "start": 179.901,
+  "end": 183.293
+ },
+ {
+  "text": "And economists still argue about what causes the gap.",
+  "mood": "neutral",
+  "start": 183.693,
+  "end": 186.592
+ },
+ {
+  "text": "So: a real pull. Not a life sentence.",
+  "mood": "warm",
+  "start": 187.042,
+  "end": 189.645
+ },
+ {
+  "text": "So here's how to use it.",
+  "mood": "warm",
+  "start": 190.745,
+  "end": 192.182
+ },
+ {
+  "text": "One. Flip the question. Not: what would I sell this for? Ask: if I didn't own it, what would I pay for it today?",
+  "mood": "curious",
+  "start": 192.632,
+  "end": 198.964
+ },
+ {
+  "text": "Two. Let strangers set the price. Look up what the same thing actually sold for. Not what people are asking.",
+  "mood": "firm",
+  "start": 199.464,
+  "end": 206.023
+ },
+ {
+  "text": "Three. Careful with free trials. Once it feels like yours, giving it back can feel like a loss. So decide before you start.",
+  "mood": "warm",
+  "start": 206.523,
+  "end": 214.437
+ },
+ {
+  "text": "So. Your bike. Two hundred dollars?",
+  "mood": "curious",
+  "start": 215.437,
+  "end": 217.478
+ },
+ {
+  "text": "Would you pay two hundred for it? Today? For that bike?",
+  "mood": "firm",
+  "start": 217.928,
+  "end": 220.917
+ },
+ {
+  "text": "Yeah. Maybe call your neighbor back.",
+  "mood": "whisper",
+  "start": 221.517,
+  "end": 223.762
+ },
+ {
+  "text": "Subscribe, and tell me: what's the one thing you could never sell?",
+  "mood": "warm",
+  "start": 224.362,
+  "end": 227.748
+ }
+]

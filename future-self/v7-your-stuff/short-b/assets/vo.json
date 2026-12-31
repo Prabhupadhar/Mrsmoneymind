@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Swap your free gift? Three out of forty-four said yes.",
+  "mood": "excited",
+  "start": 0.2,
+  "end": 3.198
+ },
+ {
+  "text": "At a sports card show, a researcher handed visitors a collectible. Then he offered to swap it for another one, about as popular.",
+  "mood": "neutral",
+  "start": 3.648,
+  "end": 11.478
+ },
+ {
+  "text": "If owning it didn't matter, about half should swap.",
+  "mood": "curious",
+  "start": 11.878,
+  "end": 14.308
+ },
+ {
+  "text": "But of the people who rarely trade, three out of forty-four did.",
+  "mood": "firm",
+  "start": 14.708,
+  "end": 18.232
+ },
+ {
+  "text": "And the regulars, who trade six or more times a month? Fourteen out of thirty.",
+  "mood": "shocked",
+  "start": 18.732,
+  "end": 23.104
+ },
+ {
+  "text": "The more they traded, the less they clung to it.",
+  "mood": "warm",
+  "start": 23.554,
+  "end": 25.949
+ },
+ {
+  "text": "So, that old stuff in your closet: sell it, or keep it forever?",
+  "mood": "curious",
+  "start": 26.449,
+  "end": 29.939
+ }
+]

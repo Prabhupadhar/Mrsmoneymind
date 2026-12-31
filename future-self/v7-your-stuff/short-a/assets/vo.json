@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Mug or chocolate? Whatever came first, won.",
+  "mood": "excited",
+  "start": 0.2,
+  "end": 2.661
+ },
+ {
+  "text": "Researchers gave one class a coffee mug. Then they offered a swap: a Swiss chocolate bar.",
+  "mood": "neutral",
+  "start": 3.111,
+  "end": 8.394
+ },
+ {
+  "text": "Eighty-nine percent stuck with the mug.",
+  "mood": "firm",
+  "start": 8.744,
+  "end": 10.639
+ },
+ {
+  "text": "So people just prefer mugs, right?",
+  "mood": "curious",
+  "start": 10.989,
+  "end": 12.823
+ },
+ {
+  "text": "But another class got the chocolate first. Only ten percent went for the mug.",
+  "mood": "shocked",
+  "start": 13.323,
+  "end": 17.395
+ },
+ {
+  "text": "Same two things. But once it's yours, giving it up feels like a loss.",
+  "mood": "warm",
+  "start": 17.845,
+  "end": 22.175
+ },
+ {
+  "text": "So, what are you keeping? The mug, or the chocolate?",
+  "mood": "curious",
+  "start": 22.675,
+  "end": 25.404
+ }
+]

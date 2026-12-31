@@ -1,0 +1,9 @@
+[
+ ["Mug or chocolate? Whatever came first, won.", 0.2, 1.0, "excited"],
+ ["Researchers gave one class a coffee mug. Then they offered a swap: a Swiss chocolate bar.", 0.45, 1.0, "neutral"],
+ ["Eighty-nine percent stuck with the mug.", 0.35, 1.0, "firm"],
+ ["So people just prefer mugs, right?", 0.35, 1.0, "curious"],
+ ["But another class got the chocolate first. Only ten percent went for the mug.", 0.5, 1.0, "shocked"],
+ ["Same two things. But once it's yours, giving it up feels like a loss.", 0.45, 1.0, "warm"],
+ ["So, what are you keeping? The mug, or the chocolate?", 0.5, 1.0, "curious"]
+]

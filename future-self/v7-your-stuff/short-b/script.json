@@ -1,0 +1,9 @@
+[
+ ["Swap your free gift? Three out of forty-four said yes.", 0.2, 1.0, "excited"],
+ ["At a sports card show, a researcher handed visitors a collectible. Then he offered to swap it for another one, about as popular.", 0.45, 1.0, "neutral"],
+ ["If owning it didn't matter, about half should swap.", 0.4, 1.0, "curious"],
+ ["But of the people who rarely trade, three out of forty-four did.", 0.4, 1.0, "firm"],
+ ["And the regulars, who trade six or more times a month? Fourteen out of thirty.", 0.5, 1.0, "shocked"],
+ ["The more they traded, the less they clung to it.", 0.45, 1.0, "warm"],
+ ["So, that old stuff in your closet: sell it, or keep it forever?", 0.5, 1.0, "curious"]
+]

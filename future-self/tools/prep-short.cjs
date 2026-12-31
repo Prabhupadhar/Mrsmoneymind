@@ -1,5 +1,5 @@
 // Builds one vertical Short (1080x1920) in shorts/: cuts the film voice, writes timing + index.html.
-//   node tools/prep-short.cjs v1a|v1b|v2a|v2b|v3a|v3b|v4a|v4b|v5a|v5b|v6a|v6b|s01..s10    then: cd shorts && npx hyperframes render -o renders/<out>.mp4
+//   node tools/prep-short.cjs v1a|v1b|v2a|v2b|v3a|v3b|v4a|v4b|v5a|v5b|v6a|v6b|v7a|v7b|s01..s10    then: cd shorts && npx hyperframes render -o renders/<out>.mp4
 // VO keeps the film's line numbers, so scenes use the same data-in="line,frac" as the film.
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const root = path.join(__dirname, '..'), dir = path.join(root, 'shorts');
@@ -34,6 +34,11 @@ const SHORTS = {
          scenes: L => [['v6abday', 'v6a-birthday', 0]] },
   v6b: { film: 'v6-fresh-start/short-b', out: 'v6-short2-new-year-145', lines: [[0, 5], [7, 7]], still: true, head: ['New year: goal contracts', O('up 145%')],
          scenes: L => [['v6bcontracts', 'v6b-contracts', 0]] },
+  // v7: own short voice scripts (v7-your-stuff/short-a|b); scenes written by v7-your-stuff/tools/scenes.py
+  v7a: { film: 'v7-your-stuff/short-a', out: 'v7-short1-mug-or-chocolate', lines: [[0, 6]], still: true, head: ['Mug or chocolate?', O('Whatever came first won.')],
+         scenes: L => [['v7aswap', 'v7a-swap', 0]] },
+  v7b: { film: 'v7-your-stuff/short-b', out: 'v7-short2-swap-your-gift', lines: [[0, 6]], still: true, head: ['Swap your free gift?', O('3 of 44 said yes.')],
+         scenes: L => [['v7btrade', 'v7b-trade', 0]] },
   // standalone Shorts: voice made by tools/vo-film.py from shorts-src/<name>/script.json
   s01: { film: 'shorts-src/s01-ten-times', out: 's01-ten-times', lines: [[0, 4]], head: ['Ten on you.', O('One on others.')], scenes: L => [['s01', 's01-ten-times', 0]] },
   s02: { film: 'shorts-src/s02-twenty-or-five', out: 's02-twenty-or-five', lines: [[0, 5]], head: ['94 of 109', O('got this wrong.')], scenes: L => [['s02', 's02-twenty-or-five', 0]] },
